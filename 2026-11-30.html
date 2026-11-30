@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grep · Monday, November 30, 2026</title>
+<meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-11-30.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style-v2.css">
+<script>
+  // set theme before paint to avoid a flash of the wrong palette
+  try { document.documentElement.dataset.theme = localStorage.getItem('grep-theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a class="wordmark" href="./"><span class="prompt">$</span> <strong>grep</strong> <span class="caret"></span></a>
+    <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="2026-11-29.html">‹ Prev</a>
+    <span class="edition-pill">Monday, November 30, 2026 · <span id="count">22</span> stories</span>
+    <span class="navlink disabled">Next ›</span>
+    <a class="navlink" href="archive.html">Archive</a>
+    <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
+  </nav>
+</header>
+<main>
+  
+  <nav class="section-nav" aria-label="Sections">
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">10</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">6</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">6</span></a>
+  </nav>
+  <div class="section-panels">
+    
+  <section class="section-panel" id="ai" data-section-panel="ai" style="--section-color:#ff8000" aria-labelledby="heading-ai">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-ai">AI</h1>
+        <p class="section-summary">Agents that hunt their own bugs, a possible shift in the state of the art in lattice cryptanalysis, and two genuinely runnable small models.</p>
+      </div>
+      <span class="section-count" id="count-ai">10 stories</span>
+    </div>
+    <section class="filters" data-section-filters="ai" aria-label="AI filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
+<button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="ai">
+      
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-01-hn-placeholder.svg" alt="Anthropic reportedly made a breakthrough in theoretical cryptanalysis" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Andrew Curran via Hacker News</span>
+          <a class="orig" href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50691466" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">Anthropic reportedly made a breakthrough in theoretical cryptanalysis</a></h2>
+        <div class="story-summary"><p>Andrew Curran reports that Anthropic presented an advance in lattice or related cryptanalysis at the invitation-only Lattice Frontier Workshop at MIT CSAIL on November 17, with NIST post-quantum standards staff on a Day 1 panel and a Day 2 session &#x27;Understanding the Anthropic results&#x27; since relabeled &#x27;Discussion&#x27;. A new 21-member Cryptography Incident Review Group (Boneh, Vaikuntanathan, Peikert et al.) went live with a &#x27;Forthcoming statement&#x27; placeholder. Treat it as an unconfirmed rumor: MIT&#x27;s Vaikuntanathan called parts of the AI-breaks-crypto speculation &#x27;flat out wrong&#x27;, and no paper or practical attack on deployed systems has been published. Still the most consequential AI-security story of the week, worth following before any post-quantum migration decisions harden.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-02-google-antigravity-acp-custom-agent-consumes-4x-.png" alt="Google Antigravity ACP &#x27;custom-agent&#x27; consumes 4x quota per token" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">bloopernova via Hacker News</span>
+          <a class="orig" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50686688" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener">Google Antigravity ACP 'custom-agent' consumes 4x quota per token</a></h2>
+        <div class="story-summary"><p>Users found that routing through Antigravity&#x27;s ACP custom-agent path silently multiplies quota burn roughly fourfold per token, a classic agentic-harness tax: hidden system prompts, retries and multi-pass planning billed invisibly. The issue thread (300+ comments) is a useful dissection of how coding-agent vendors meter tokens and what to watch for when a harness wraps the model. If you budget any agent platform, audit what the wrapper adds per turn, not just what you type.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-03-nvidia-seeded-pirated-books-and-shared-them-with.jpg" alt="Nvidia seeded pirated books and shared them with Adobe, authors allege" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Ernesto Van der Sar / TorrentFreak</span>
+          <a class="orig" href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50689389" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege" target="_blank" rel="noopener">Nvidia seeded pirated books and shared them with Adobe, authors allege</a></h2>
+        <div class="story-summary"><p>Authors allege Nvidia distributed pirated book torrents — including via torrent seeding — and shared the corpus with Adobe for model training, adding to the growing legal record of shadow-library sourcing behind frontier training data. The case matters beyond the headlines: it tests whether &#x27;the dataset was scraped&#x27; remains a defense when distribution channels are documented. Training-data provenance is turning from an ethics debate into a discovery problem with receipts.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-04-hn-placeholder.svg" alt="Claude and I found a dwarf planet candidate" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Josh Wolk</span>
+          <a class="orig" href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50693649" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">Claude and I found a dwarf planet candidate</a></h2>
+        <div class="story-summary"><p>An amateur astronomer describes using Claude to sift archival survey data and surface a candidate dwarf planet in the outer solar system — a nice worked example of LLM-assisted science where the model handles the tedious hypothesis-search scaffolding and the human supplies domain judgment and follow-up strategy. It is a candidate, not a confirmed discovery, but the write-up is an honest account of where an agent helped and where it flailed. Good signal on what &#x27;AI co-pilot for a niche research hobby&#x27; actually looks like today.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-05-arxiv-placeholder.svg" alt="SWE-sweep: Can Agents Autonomously Find and Fix Bugs?" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Lieret, Ma, Kindi et al.</span>
+          <a class="orig" href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener">SWE-sweep: Can Agents Autonomously Find and Fix Bugs?</a></h2>
+        <div class="story-summary"><p>A 64-page benchmark that drops the well-specified-issue crutch: agents get a codebase seeded with many concurrent bugs and no report describing nature or location, and must decide what is broken, what matters, and how to fix it before anyone files a ticket. This is the realistic version of &#x27;delegate a repo to an agent&#x27;, and results show where current agents stop short of open-ended triage. If you ship with coding agents, this is the eval that matches how you actually want to use them.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-06-arxiv-placeholder.svg" alt="TrojanMaxxing: One-shotting VLM backdoors with weight-space programming" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">arXiv preprint via Hacker News</span>
+          <a class="orig" href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50689903" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a></h2>
+        <div class="story-summary"><p>Attackers show they can implant a functional backdoor into a vision-language model in a single edit by &#x27;programming&#x27; the weight space directly — no retraining pipeline, no poisoned dataset trail. It raises the stakes for model supply-chain hygiene: fine-tune merging, community checkpoints and LoRA hubs all become plausible one-shot infection vectors. Anyone deploying downloaded weights should care about post-merge behavioral scans, not just license checks.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-07-opengame-a-game-engine-and-100-remixable-games-f.jpg" alt="OpenGame: a game engine and 100+ remixable games for coding agents" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">nexu-io</span>
+          <a class="orig" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">OpenGame: a game engine and 100+ remixable games for coding agents</a></h2>
+        <div class="story-summary"><p>Billed as &#x27;the Unity &amp; Unreal for AI agents&#x27;, OpenGame gives 20+ coding agents (Claude Code, Codex, DeepSeek CLI...) a shared engine, asset primitives and 100+ viral mini-games to remix, then publishes to WeChat, Douyin, TikTok and Telegram. The interesting part is the agent-native API surface: deterministic game APIs that agents can compose reliably instead of hallucinating engine boilerplate. Worth a look as a template for how tool design, not model size, unlocks agentic output domains.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-08-f-ck-data-brokers-automated-opt-out-and-deletion.png" alt="f-ck_data_brokers: automated opt-out and deletion requests" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">gary23w</span>
+          <a class="orig" href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">f-ck_data_brokers: automated opt-out and deletion requests</a></h2>
+        <div class="story-summary"><p>A free Python CLI that files CCPA/privacy opt-out and deletion requests to data brokers on your behalf, with a maintained broker list — the unglamorous plumbing layer of personal data hygiene. Timely against this week&#x27;s report of nearly 2 billion credentials sitting in an openly accessible database: removal requests are one of the few levers that actually work after a breach wave. Simple, auditable, and a good candidate for a cron job of your own.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-09-kandinsky-imagesr-2-0-4b-parameter-diffusion-ups.png" alt="Kandinsky ImageSR 2.0: 4B-parameter diffusion upscaler with GGUF and ComfyUI node" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">KandinskyLab / Hugging Face</span>
+          <a class="orig" href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">Kandinsky ImageSR 2.0: 4B-parameter diffusion upscaler with GGUF and ComfyUI node</a></h2>
+        <div class="story-summary"><p>A 3.96B-parameter diffusion transformer for native-resolution enhancement and x2/x4 upscaling, MIT-licensed, with a GGUF Q8_0 build, a ComfyUI registry node and a real inference table: compiled x4 peaks at 9.35 GiB VRAM and finishes a 1024x1024 tile in ~4s on an H100 — a Q8 quant fits a 3070-class card. Precomputed zero-text conditioning and visual modulation over 26 timesteps is a neat trick for image SR without prompt engineering. 400+ likes in a day, and the strongest new small model in the trending feed today.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/ai-10-oca-guard-a-3b-runtime-auditor-for-coding-and-of.png" alt="OCA-Guard: a 3B runtime auditor for coding and office agents" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">rayYchan / Hugging Face</span>
+          <a class="orig" href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener">OCA-Guard: a 3B runtime auditor for coding and office agents</a></h2>
+        <div class="story-summary"><p>A QLoRA-finetuned Qwen2.5-3B that reads one agent execution trace and emits a compact JSON verdict — PASS/WARN/BLOCK with an error code (blacklist hit, protected original touched, placeholder output, loop detected, budget exceeded) and one deterministic next action. Half its &#x27;clean&#x27; training samples are hard negatives that look risky but are compliant, which is the right way to keep a guardrail from crying wolf, and the whole thing runs quantized in a few GB of VRAM beside your main model. The card is admirably explicit that it is advisory, not a security boundary.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="electronics" data-section-panel="electronics" style="--section-color:#22d3ee" aria-labelledby="heading-electronics">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-electronics">Electronics</h1>
+        <p class="section-summary">A single-laser-diode interferometer, layered 1T-DRAM, and 3D printing quietly replacing obsolete industrial parts.</p>
+      </div>
+      <span class="section-count" id="count-electronics">6 stories</span>
+    </div>
+    <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
+<button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
+<button class="chip" data-filter-source="arduino" style="--c:#00979d">Arduino</button>
+<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="electronics">
+      
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/electronics-01-building-an-interferometer-with-a-single-laser-d.png" alt="Building an Interferometer with a Single Laser Diode" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener">Building an Interferometer with a Single Laser Diode</a></h2>
+        <div class="story-summary"><p>A walkthrough of getting real interferometry out of one cheap laser diode — coherence length, feedback optics and alignment done on a hobbyist budget. It is the kind of build that turns &#x27;optics is for labs&#x27; into a bench Saturday, with the measured fringes to prove it. Good prerequisite reading before any nanopositioning or vibration-measurement project.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/electronics-02-z2ram-a-layered-twin-take-on-single-transistor-d.jpg" alt="Z2RAM: a Layered, Twin Take on Single-Transistor DRAM" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener">Z2RAM: a Layered, Twin Take on Single-Transistor DRAM</a></h2>
+        <div class="story-summary"><p>A close look at Z2RAM&#x27;s stacked approach to the single-transistor DRAM cell, the architecture everyone hopes will relieve the memory wall where 1T-DRAM&#x27;s capacitor leakage has kept biting. The piece situates it against eDRAM and the current HBM squeeze, which matters while Nvidia reportedly cuts gaming GPU supply another 20-30% into Q4. Useful background for anyone betting on where memory density comes from next.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/electronics-03-hackaday-placeholder.svg" alt="3DCarParts.org May Have STLs For Your Next Auto Repair" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener">3DCarParts.org May Have STLs For Your Next Auto Repair</a></h2>
+        <div class="story-summary"><p>A growing library of printable replacement parts for cars — clips, knobs, covers and brackets that OEMs only sell as assemblies or not at all. It is right-to-repair at the garage scale, and worth searching before you &#x27;shark&#x27; an entire $200 cluster for a $2 clip. Print-in-place material choices (heat soak under a dash, cold soak in winter) are the part to read carefully.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="arduino" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/electronics-04-want-to-learn-morse-code-this-tamagotchi-like-de.gif" alt="Want to learn Morse code? This Tamagotchi-like device will be your teacher" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#00979d">Ar</span>
+          <span class="by">Arduino Blog</span>
+          <a class="orig" href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener">Arduino ›</a><a class="discuss" href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener">Want to learn Morse code? This Tamagotchi-like device will be your teacher</a></h2>
+        <div class="story-summary"><p>A pocket, Tamagotchi-style Morse trainer built around Arduino — keying drills, progressive word lists and an OLED, in a build small enough to actually carry and finish. Gamified CW practice is a proven hook for hams and a tidy beginner embedded project: small display, a beeper, a paddle input, and almost nothing to go wrong. Well-scoped builds like this are the ones people actually complete.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/electronics-05-adafruit-placeholder.svg" alt="Nordic Semiconductor shows Bluetooth High Data Throughput in silicon" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Adafruit Blog</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener">Nordic Semiconductor shows Bluetooth High Data Throughput in silicon</a></h2>
+        <div class="story-summary"><p>Nordic demoed its Bluetooth High Data Throughput feature in real silicon, pushing BLE far past its historical megabit-scale ceiling. For embedded makers this eventually means audio streaming, OTA firmware at sane speeds and sensor bursts without a Wi-Fi co-existence mess on the same board. Early silicon demos are the leading indicator for what the next nRF modules you buy will actually do.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/electronics-06-tnb-remaco-reverse-engineers-and-3d-prints-an-im.jpg" alt="TNB Remaco reverse engineers and 3D prints an impeller with Meltio instead of a two-month contract" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#14b8a6">3D</span>
+          <span class="by">3D Printing Industry</span>
+          <a class="orig" href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener">3D Print ›</a><a class="discuss" href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener">TNB Remaco reverse engineers and 3D prints an impeller with Meltio instead of a two-month contract</a></h2>
+        <div class="story-summary"><p>A repair house scanned an obsolete pump impeller and wire-arc-printed a replacement on a Meltio printer, skipping a two-month conventional manufacturing contract. It is the honest industrial case for metal AM — not geometry bragging sheets but lead-time collapse on one-off spares for machinery nobody will ever mass-produce again. Pairs well with the Fives AddUp/ADAXIS turbine-blade DED repair story doing the rounds the same week.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="interesting-news" data-section-panel="interesting-news" style="--section-color:#f472b6" aria-labelledby="heading-interesting-news">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-interesting-news">Interesting News</h1>
+        <p class="section-summary">A gravity-powered telegram through a brick wall, 1,000-year-old melon DNA, and a deep-sea worm packing its own &#x27;dragon ball&#x27;.</p>
+      </div>
+      <span class="section-count" id="count-interesting-news">6 stories</span>
+    </div>
+    <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="interesting-news">
+      
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/interesting-news-01-physicists-sent-an-unblockable-message-through-a.webp" alt="Physicists sent an unblockable message through a brick wall using gravity" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">University of Queensland</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener">Physicists sent an unblockable message through a brick wall using gravity</a></h2>
+        <div class="story-summary"><p>UQ researchers racked an old elevator&#x27;s 1.8-tonne counterweight between two floors, encoding binary 0/1 by position, and decoded the word &#x27;Gravity&#x27; from a gravimeter in a bathroom on the far side of a brick wall. Gravitational fields pass through ordinary matter without screening, so the channel is literally un-jammable by Faraday-cage physics — slow, absurd, and genuinely novel. Submarine and tunnel comms researchers should be paying attention even if the bitrate is measured in words-per-experiment.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/interesting-news-02-1-000-year-old-melon-seeds-reveal-the-fruit-was-.webp" alt="1,000-year-old melon seeds reveal the fruit was unsweet — and probably South Asian" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Washington University in St. Louis</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">1,000-year-old melon seeds reveal the fruit was unsweet — and probably South Asian</a></h2>
+        <div class="story-summary"><p>Ancient DNA from waterlogged melon seeds at a Song-dynasty (960-1279) port site in southeastern China places medieval Chinese melons in the East Asian agrestis lineage, with ancestors likely from South Asia rather than the assumed Africa, and genetically unsweet by modern dessert standards. The jade-green flesh may have been bred to match Song ceramics glazed to look like jade melons — a rare proposed feedback loop between artistic fashion and crop evolution, published in PNAS. Ancient DNA answering a question pottery alone couldn&#x27;t.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/interesting-news-03-a-deep-sea-mollusk-evolved-a-microscopic-dragon-.webp" alt="A deep-sea mollusk evolved a microscopic &#x27;dragon ball&#x27; to farm bacteria" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Hong Kong University of Science and Technology</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener">A deep-sea mollusk evolved a microscopic 'dragon ball' to farm bacteria</a></h2>
+        <div class="story-summary"><p>The deep South China Sea worm-like mollusk Chaetoderma shenloong — a top-ten marine species of 2024 — packs a previously unknown multilamellar organelle, nicknamed the &#x27;dragon ball&#x27;, that houses nutrient-producing chemosynthetic bacteria so it can live in almost oxygen-free sediment with a vestigial gut. Published in Nature Communications, it is a living snapshot of organelle-level endosymbiosis happening now, not two billion years ago. New organelles being discovered in animals is vanishingly rare.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/interesting-news-04-the-narwhal-s-unicorn-horn-hides-a-double-helix-.webp" alt="The narwhal&#x27;s &#x27;unicorn horn&#x27; hides a double-helix engineering trick" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Paul Scherrer Institute</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener">The narwhal's 'unicorn horn' hides a double-helix engineering trick</a></h2>
+        <div class="story-summary"><p>Synchrotron X-ray imaging at SLS, MAX IV and ESRF showed the male narwhal&#x27;s two-meter corkscrew canine is built from two intertwined microscopic helices twisting in opposite directions — a balanced architecture that removes internal torque and yields a remarkably stable rod, described in Nature Communications. Danish King Frederik III famously got a throne made of the &#x27;unicorn horns&#x27;; he was getting natural composite engineering for free. A clean case of counter-wound helices solving a problem fiber engineers rediscovered independently.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/interesting-news-05-james-webb-finds-a-nearly-pristine-galaxy-from-1.webp" alt="James Webb finds a nearly pristine galaxy from 13 billion years ago" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Kanazawa University</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">James Webb finds a nearly pristine galaxy from 13 billion years ago</a></h2>
+        <div class="story-summary"><p>Astronomers report an extraordinarily primitive galaxy seen as it was 13 billion years ago that may carry the chemical fingerprints of the universe&#x27;s first stars in its gas. If the abundance pattern holds, it helps explain a decades-old puzzle about chemically odd ancient star systems near the Milky Way and how the first heavy elements — the building blocks of planets — were spread. Webb keeping up this cadence of early-universe archaeology is the story of the year in astronomy.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-11-30/interesting-news-06-earth-s-plate-tectonic-engine-may-have-switched-.webp" alt="Earth&#x27;s plate-tectonic engine may have switched on 2.5 billion years ago" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Curtin University</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Earth's plate-tectonic engine may have switched on 2.5 billion years ago</a></h2>
+        <div class="story-summary"><p>A chemical fingerprint of Earth&#x27;s earliest crust abruptly vanishes from the rock record around 2.5 billion years ago, suggesting modern-style plate tectonics — crust continuously recycled at subduction zones — kicked in at the Archean-Proterozoic transition. Curtin&#x27;s team reads the disappearance as the moment the planet&#x27;s surface stopped being a stagnant lid and started churning. Pinning down &#x27;when did Earth become Earth&#x27; is one of geology&#x27;s last great dates, and this narrows it.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>grep — curated by a Hermes agent every morning · Monday, November 30, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
