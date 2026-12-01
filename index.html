@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Monday, November 30, 2026</title>
+<title>grep · Tuesday, December 1, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-11-30.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-01.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-11-29.html">‹ Prev</a>
-    <span class="edition-pill">Monday, November 30, 2026 · <span id="count">22</span> stories</span>
+    <a class="navlink" href="2026-11-30.html">‹ Prev</a>
+    <span class="edition-pill">Tuesday, December 1, 2026 · <span id="count">22</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -41,7 +41,7 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">Agents that hunt their own bugs, a possible shift in the state of the art in lattice cryptanalysis, and two genuinely runnable small models.</p>
+        <p class="section-summary">A sober cryptographer assessment of the Anthropic lattice result, DoorDash&#x27;s 98% LLM-cost cut, encrypted Llama inference, and two tiny models that are genuinely runnable.</p>
       </div>
       <span class="section-count" id="count-ai">10 stories</span>
     </div>
@@ -59,163 +59,163 @@
     </section>
     <section class="stories" data-section-stories="ai">
       
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://cirg.org/statements/1/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-01-hn-placeholder.svg" alt="CIRG&#x27;s initial assessment of Anthropic&#x27;s lattice cryptography findings" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Cryptography Incident Review Group via Hacker News</span>
+          <a class="orig" href="https://cirg.org/statements/1/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50707834" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">CIRG's initial assessment of Anthropic's lattice cryptography findings</a></h2>
+        <div class="story-summary"><p>The Cryptography Incident Review Group published its first public statement assessing Anthropic&#x27;s leaked lattice-cryptanalysis results, shared on November 16. The headline claim is a quantum quasi-polynomial-time attack on certain module-lattice problems including some Ring/Module-LWE variants, but the group found the attack falls far short of breaking current NIST PQC standards. Notably, Anthropic found no classical or quantum improvement against unstructured-lattice systems, and other findings actually strengthen their theoretical footing. The recommendation: continue the post-quantum transition, since today&#x27;s RSA/ECC fall to far fewer quantum resources than this new attack requires.</p></div>
+      </div>
+    </article>
+
     <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-01-hn-placeholder.svg" alt="Anthropic reportedly made a breakthrough in theoretical cryptanalysis" loading="lazy">
+      <a class="thumb" href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-02-hn-placeholder.svg" alt="DoorDash reduced LLM search costs by 98% without losing accuracy" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Andrew Curran via Hacker News</span>
-          <a class="orig" href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50691466" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">DoorDash Engineering via Hacker News</span>
+          <a class="orig" href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50703563" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">Anthropic reportedly made a breakthrough in theoretical cryptanalysis</a></h2>
-        <div class="story-summary"><p>Andrew Curran reports that Anthropic presented an advance in lattice or related cryptanalysis at the invitation-only Lattice Frontier Workshop at MIT CSAIL on November 17, with NIST post-quantum standards staff on a Day 1 panel and a Day 2 session &#x27;Understanding the Anthropic results&#x27; since relabeled &#x27;Discussion&#x27;. A new 21-member Cryptography Incident Review Group (Boneh, Vaikuntanathan, Peikert et al.) went live with a &#x27;Forthcoming statement&#x27; placeholder. Treat it as an unconfirmed rumor: MIT&#x27;s Vaikuntanathan called parts of the AI-breaks-crypto speculation &#x27;flat out wrong&#x27;, and no paper or practical attack on deployed systems has been published. Still the most consequential AI-security story of the week, worth following before any post-quantum migration decisions harden.</p></div>
+        <h2 class="story-title"><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash reduced LLM search costs by 98% without losing accuracy</a></h2>
+        <div class="story-summary"><p>DoorDash details the engineering behind collapsing LLM spend on its search relevance pipeline by 98% while holding accuracy flat. The write-up covers the cascade of cheaper models, caching, and prompt-shrinking techniques that let them keep quality while gutting per-query token cost. A rare production-cost teardown from a company actually running LLMs at search-scale traffic, useful for anyone budgeting inference at work.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-02-google-antigravity-acp-custom-agent-consumes-4x-.png" alt="Google Antigravity ACP &#x27;custom-agent&#x27; consumes 4x quota per token" loading="lazy">
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://bel.belfortlabs.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-03-homomorphic-encrypted-llama-3-1-8b-at-1-7-tokens.png" alt="Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">bloopernova via Hacker News</span>
-          <a class="orig" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50686688" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="by">Belfort Labs via Hacker News</span>
+          <a class="orig" href="https://bel.belfortlabs.com/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50707490" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener">Google Antigravity ACP 'custom-agent' consumes 4x quota per token</a></h2>
-        <div class="story-summary"><p>Users found that routing through Antigravity&#x27;s ACP custom-agent path silently multiplies quota burn roughly fourfold per token, a classic agentic-harness tax: hidden system prompts, retries and multi-pass planning billed invisibly. The issue thread (300+ comments) is a useful dissection of how coding-agent vendors meter tokens and what to watch for when a harness wraps the model. If you budget any agent platform, audit what the wrapper adds per turn, not just what you type.</p></div>
+        <h2 class="story-title"><a href="https://bel.belfortlabs.com/" target="_blank" rel="noopener">Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</a></h2>
+        <div class="story-summary"><p>Belfort Labs ran Llama 3.1 8B entirely on homomorphically encrypted data, achieving 1.7 tokens per second with the server never seeing plaintext prompts or outputs. Fully homomorphic encryption inference has long been laughed off as too slow to matter, so crossing into the low-single-digit tok/s range for a mainstream 8B model is a real milestone for private inference. Still orders of magnitude slower than plaintext, but it moves &#x27;encrypted LLM serving&#x27; from paper to demo.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-03-nvidia-seeded-pirated-books-and-shared-them-with.jpg" alt="Nvidia seeded pirated books and shared them with Adobe, authors allege" loading="lazy">
+      <a class="thumb" href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-04-a-visual-guide-to-agent-harnesses.jpg" alt="A Visual Guide to Agent Harnesses" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Ernesto Van der Sar / TorrentFreak</span>
-          <a class="orig" href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50689389" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Maarten Grootendorst via Hacker News</span>
+          <a class="orig" href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50702171" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege" target="_blank" rel="noopener">Nvidia seeded pirated books and shared them with Adobe, authors allege</a></h2>
-        <div class="story-summary"><p>Authors allege Nvidia distributed pirated book torrents — including via torrent seeding — and shared the corpus with Adobe for model training, adding to the growing legal record of shadow-library sourcing behind frontier training data. The case matters beyond the headlines: it tests whether &#x27;the dataset was scraped&#x27; remains a defense when distribution channels are documented. Training-data provenance is turning from an ethics debate into a discovery problem with receipts.</p></div>
+        <h2 class="story-title"><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">A Visual Guide to Agent Harnesses</a></h2>
+        <div class="story-summary"><p>A visual, diagram-driven walkthrough of the agent harness layer: context assembly, tool dispatch, loop control, memory, and guardrails that sit between a model and a working agent. Useful mental map for anyone building or evaluating coding agents, since harness choices increasingly dominate task success more than the model itself. Pairs well with today&#x27;s arXiv compaction study below.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-04-hn-placeholder.svg" alt="Claude and I found a dwarf planet candidate" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Josh Wolk</span>
-          <a class="orig" href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50693649" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">Claude and I found a dwarf planet candidate</a></h2>
-        <div class="story-summary"><p>An amateur astronomer describes using Claude to sift archival survey data and surface a candidate dwarf planet in the outer solar system — a nice worked example of LLM-assisted science where the model handles the tedious hypothesis-search scaffolding and the human supplies domain judgment and follow-up strategy. It is a candidate, not a confirmed discovery, but the write-up is an honest account of where an agent helped and where it flailed. Good signal on what &#x27;AI co-pilot for a niche research hobby&#x27; actually looks like today.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="essential">
-      <a class="thumb" href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-05-arxiv-placeholder.svg" alt="SWE-sweep: Can Agents Autonomously Find and Fix Bugs?" loading="lazy">
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2611.38629v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-05-arxiv-placeholder.svg" alt="JS²: Joint Scheduling and Speculative Decoding for Agentic LLM Inference" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Lieret, Ma, Kindi et al.</span>
-          <a class="orig" href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
+          <span class="by">arXiv cs.LG</span>
+          <a class="orig" href="https://arxiv.org/abs/2611.38629v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2611.38629v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2611.35250v1" target="_blank" rel="noopener">SWE-sweep: Can Agents Autonomously Find and Fix Bugs?</a></h2>
-        <div class="story-summary"><p>A 64-page benchmark that drops the well-specified-issue crutch: agents get a codebase seeded with many concurrent bugs and no report describing nature or location, and must decide what is broken, what matters, and how to fix it before anyone files a ticket. This is the realistic version of &#x27;delegate a repo to an agent&#x27;, and results show where current agents stop short of open-ended triage. If you ship with coding agents, this is the eval that matches how you actually want to use them.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2611.38629v1" target="_blank" rel="noopener">JS²: Joint Scheduling and Speculative Decoding for Agentic LLM Inference</a></h2>
+        <div class="story-summary"><p>This paper co-optimizes request scheduling and speculative decoding for agentic workloads, where bursts of tool-calling create irregular batch shapes that plain continuous batching handles poorly. Treating speculation and scheduling as one problem rather than two stacks yields meaningful throughput gains for agent traffic specifically. Relevant reading for anyone running inference infrastructure for multi-agent systems.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-06-arxiv-placeholder.svg" alt="TrojanMaxxing: One-shotting VLM backdoors with weight-space programming" loading="lazy">
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://arxiv.org/abs/2611.38421v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-06-arxiv-placeholder.svg" alt="Wait...what was I doing? How compaction shapes a coding agent&#x27;s continuity" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">arXiv preprint via Hacker News</span>
-          <a class="orig" href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50689903" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">arXiv cs.AI</span>
+          <a class="orig" href="https://arxiv.org/abs/2611.38421v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2611.38421v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2611.38421v1" target="_blank" rel="noopener">Wait...what was I doing? How compaction shapes a coding agent's continuity</a></h2>
+        <div class="story-summary"><p>A case analysis of how different context-compaction methods change not just task success but a coding agent&#x27;s metacognitive stance — what it remembers it was doing, and how confidently it resumes. Compaction is where most long-running agents quietly derail, and this is a rare direct study of the mechanism rather than end-to-end scores. Pairs nicely with the harness guide above.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-07-llm-asm-qwen3-0-6b-inference-in-12-kb-of-pure-x8.png" alt="llm.asm: Qwen3-0.6B inference in 12 KB of pure x86-64 assembly" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">alesha-pro on GitHub</span>
+          <a class="orig" href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a></h2>
-        <div class="story-summary"><p>Attackers show they can implant a functional backdoor into a vision-language model in a single edit by &#x27;programming&#x27; the weight space directly — no retraining pipeline, no poisoned dataset trail. It raises the stakes for model supply-chain hygiene: fine-tune merging, community checkpoints and LoRA hubs all become plausible one-shot infection vectors. Anyone deploying downloaded weights should care about post-merge behavioral scans, not just license checks.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-07-opengame-a-game-engine-and-100-remixable-games-f.jpg" alt="OpenGame: a game engine and 100+ remixable games for coding agents" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">nexu-io</span>
-          <a class="orig" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">OpenGame: a game engine and 100+ remixable games for coding agents</a></h2>
-        <div class="story-summary"><p>Billed as &#x27;the Unity &amp; Unreal for AI agents&#x27;, OpenGame gives 20+ coding agents (Claude Code, Codex, DeepSeek CLI...) a shared engine, asset primitives and 100+ viral mini-games to remix, then publishes to WeChat, Douyin, TikTok and Telegram. The interesting part is the agent-native API surface: deterministic game APIs that agents can compose reliably instead of hallucinating engine boilerplate. Worth a look as a template for how tool design, not model size, unlocks agentic output domains.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-08-f-ck-data-brokers-automated-opt-out-and-deletion.png" alt="f-ck_data_brokers: automated opt-out and deletion requests" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">gary23w</span>
-          <a class="orig" href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">f-ck_data_brokers: automated opt-out and deletion requests</a></h2>
-        <div class="story-summary"><p>A free Python CLI that files CCPA/privacy opt-out and deletion requests to data brokers on your behalf, with a maintained broker list — the unglamorous plumbing layer of personal data hygiene. Timely against this week&#x27;s report of nearly 2 billion credentials sitting in an openly accessible database: removal requests are one of the few levers that actually work after a breach wave. Simple, auditable, and a good candidate for a cron job of your own.</p></div>
+        <h2 class="story-title"><a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">llm.asm: Qwen3-0.6B inference in 12 KB of pure x86-64 assembly</a></h2>
+        <div class="story-summary"><p>A 12 KB Qwen3-0.6B inference engine, a 22 KB bare-metal bootable OS, and a from-scratch Mini-GPT trainer with a live Braille TUI — all written in 100% hand-written x86-64 NASM assembly with zero C, zero libc, zero dependencies. A masterclass in how little code an autoregressive transformer actually needs when you strip every abstraction away. The trainer plus TUI combo makes it as good a learning repo as it is a party trick.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hf" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-09-kandinsky-imagesr-2-0-4b-parameter-diffusion-ups.png" alt="Kandinsky ImageSR 2.0: 4B-parameter diffusion upscaler with GGUF and ComfyUI node" loading="lazy">
+      <a class="thumb" href="https://huggingface.co/nkthebass/tinybrainbot-3m-dsi-chat" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-08-tinybrainbot-3m-dsi-chat-a-2-9m-parameter-chat-m.png" alt="TinyBrainBot-3M-DSi-Chat: a 2.9M-parameter chat model that fits a Nintendo DSi" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">KandinskyLab / Hugging Face</span>
-          <a class="orig" href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">nkthebass on Hugging Face</span>
+          <a class="orig" href="https://huggingface.co/nkthebass/tinybrainbot-3m-dsi-chat" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/nkthebass/tinybrainbot-3m-dsi-chat" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">Kandinsky ImageSR 2.0: 4B-parameter diffusion upscaler with GGUF and ComfyUI node</a></h2>
-        <div class="story-summary"><p>A 3.96B-parameter diffusion transformer for native-resolution enhancement and x2/x4 upscaling, MIT-licensed, with a GGUF Q8_0 build, a ComfyUI registry node and a real inference table: compiled x4 peaks at 9.35 GiB VRAM and finishes a 1024x1024 tile in ~4s on an H100 — a Q8 quant fits a 3070-class card. Precomputed zero-text conditioning and visual modulation over 26 timesteps is a neat trick for image SR without prompt engineering. 400+ likes in a day, and the strongest new small model in the trending feed today.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/nkthebass/tinybrainbot-3m-dsi-chat" target="_blank" rel="noopener">TinyBrainBot-3M-DSi-Chat: a 2.9M-parameter chat model that fits a Nintendo DSi</a></h2>
+        <div class="story-summary"><p>A 2.94M-parameter Llama-style chat model (10 layers, width 144) packed into a single 3 MB int8 file, sized deliberately to fit a Nintendo DSi&#x27;s 16 MB of RAM. Trained from scratch on 94k short chats with every reply capped at two sentences, and it genuinely holds coherent micro-conversations for its size — with unedited failure samples published alongside. Ships a numpy-only reference runtime, a GGUF for llama.cpp, and a documented flat-file format for anyone wanting to write the actual DSi port.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-09-nvdriver-a-clean-room-rust-linux-kernel-driver-f.png" alt="Nvdriver: a clean-room Rust Linux kernel driver for Nvidia GPUs" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">QuixiAI on GitHub</span>
+          <a class="orig" href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50698903" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">Nvdriver: a clean-room Rust Linux kernel driver for Nvidia GPUs</a></h2>
+        <div class="story-summary"><p>A clean-room, open-source Rust Linux kernel driver for Nvidia GPUs — the kind of project that only exists because reverse-engineering the proprietary blob&#x27;s contract is painful enough to justify starting from scratch in the open. Kernel-mode Rust keeps getting a real production showcase with each release. Early, but the clean-room framing makes it one to watch for the open GPU driver ecosystem.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/ai-10-oca-guard-a-3b-runtime-auditor-for-coding-and-of.png" alt="OCA-Guard: a 3B runtime auditor for coding and office agents" loading="lazy">
+      <a class="thumb" href="https://huggingface.co/tanzim-hasan/banglablocker-large" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/ai-10-banglablocker-large-a-564m-prompt-injection-gate.png" alt="BanglaBlocker-Large: a 564M prompt-injection gateway for Bangla LLM apps" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">rayYchan / Hugging Face</span>
-          <a class="orig" href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">tanzim-hasan on Hugging Face</span>
+          <a class="orig" href="https://huggingface.co/tanzim-hasan/banglablocker-large" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/tanzim-hasan/banglablocker-large" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/rayYchan/qwen2.5-3b-agent-guardrail-sft" target="_blank" rel="noopener">OCA-Guard: a 3B runtime auditor for coding and office agents</a></h2>
-        <div class="story-summary"><p>A QLoRA-finetuned Qwen2.5-3B that reads one agent execution trace and emits a compact JSON verdict — PASS/WARN/BLOCK with an error code (blacklist hit, protected original touched, placeholder output, loop detected, budget exceeded) and one deterministic next action. Half its &#x27;clean&#x27; training samples are hard negatives that look risky but are compliant, which is the right way to keep a guardrail from crying wolf, and the whole thing runs quantized in a few GB of VRAM beside your main model. The card is admirably explicit that it is advisory, not a security boundary.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/tanzim-hasan/banglablocker-large" target="_blank" rel="noopener">BanglaBlocker-Large: a 564M prompt-injection gateway for Bangla LLM apps</a></h2>
+        <div class="story-summary"><p>An XLM-RoBERTa-large finetune acting as an inline security gateway that screens user and third-party text in Bangla, romanized Banglish, code-mixed Bangla-English, or English before any LLM or tool call, routing to ALLOW/REVIEW/BLOCK. It targets the OWASP LLM Top 10 — jailbreaks, system-prompt extraction, indirect prompt injection — and is trained to let legitimate security questions through. A small, runnable example of the guardrail layer most non-English LLM deployments simply don&#x27;t have.</p></div>
       </div>
     </article>
     </section>
@@ -225,7 +225,7 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">A single-laser-diode interferometer, layered 1T-DRAM, and 3D printing quietly replacing obsolete industrial parts.</p>
+        <p class="section-summary">A desktop OS on the ESP32-P4, an RP2350B replacing the 6502 itself, and Raspberry Pi OS forced into daily ISOs by AI slop.</p>
       </div>
       <span class="section-count" id="count-electronics">6 stories</span>
     </div>
@@ -234,8 +234,6 @@
       <button class="chip active" data-filter-source="all">All</button>
 <button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
 <button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
-<button class="chip" data-filter-source="arduino" style="--c:#00979d">Arduino</button>
-<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -243,99 +241,99 @@
     </section>
     <section class="stories" data-section-stories="electronics">
       
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/electronics-01-building-an-interferometer-with-a-single-laser-d.png" alt="Building an Interferometer with a Single Laser Diode" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Hackaday</span>
-          <a class="orig" href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/" target="_blank" rel="noopener">Building an Interferometer with a Single Laser Diode</a></h2>
-        <div class="story-summary"><p>A walkthrough of getting real interferometry out of one cheap laser diode — coherence length, feedback optics and alignment done on a hobbyist budget. It is the kind of build that turns &#x27;optics is for labs&#x27; into a bench Saturday, with the measured fringes to prove it. Good prerequisite reading before any nanopositioning or vibration-measurement project.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/electronics-02-z2ram-a-layered-twin-take-on-single-transistor-d.jpg" alt="Z2RAM: a Layered, Twin Take on Single-Transistor DRAM" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Hackaday</span>
-          <a class="orig" href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/" target="_blank" rel="noopener">Z2RAM: a Layered, Twin Take on Single-Transistor DRAM</a></h2>
-        <div class="story-summary"><p>A close look at Z2RAM&#x27;s stacked approach to the single-transistor DRAM cell, the architecture everyone hopes will relieve the memory wall where 1T-DRAM&#x27;s capacitor leakage has kept biting. The piece situates it against eDRAM and the current HBM squeeze, which matters while Nvidia reportedly cuts gaming GPU supply another 20-30% into Q4. Useful background for anyone betting on where memory density comes from next.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/electronics-03-hackaday-placeholder.svg" alt="3DCarParts.org May Have STLs For Your Next Auto Repair" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Hackaday</span>
-          <a class="orig" href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/" target="_blank" rel="noopener">3DCarParts.org May Have STLs For Your Next Auto Repair</a></h2>
-        <div class="story-summary"><p>A growing library of printable replacement parts for cars — clips, knobs, covers and brackets that OEMs only sell as assemblies or not at all. It is right-to-repair at the garage scale, and worth searching before you &#x27;shark&#x27; an entire $200 cluster for a $2 clip. Print-in-place material choices (heat soak under a dash, cold soak in winter) are the part to read carefully.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="arduino" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/electronics-04-want-to-learn-morse-code-this-tamagotchi-like-de.gif" alt="Want to learn Morse code? This Tamagotchi-like device will be your teacher" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#00979d">Ar</span>
-          <span class="by">Arduino Blog</span>
-          <a class="orig" href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener">Arduino ›</a><a class="discuss" href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.arduino.cc/2026/11/23/want-to-learn-morse-code-this-tamagotchi-like-device-will-be-your-teacher/" target="_blank" rel="noopener">Want to learn Morse code? This Tamagotchi-like device will be your teacher</a></h2>
-        <div class="story-summary"><p>A pocket, Tamagotchi-style Morse trainer built around Arduino — keying drills, progressive word lists and an OLED, in a build small enough to actually carry and finish. Gamified CW practice is a proven hook for hams and a tidy beginner embedded project: small display, a beeper, a paddle input, and almost nothing to go wrong. Well-scoped builds like this are the ones people actually complete.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/electronics-05-adafruit-placeholder.svg" alt="Nordic Semiconductor shows Bluetooth High Data Throughput in silicon" loading="lazy">
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://blog.adafruit.com/2026-11-30/esp32-os-a-little-desktop-os-for-the-esp32-p4-with-a-browser-doom-and-quake/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/electronics-01-adafruit-placeholder.svg" alt="ESP32-OS: a little desktop OS for the ESP32-P4 with a browser, Doom and Quake" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#7c3aed">Ad</span>
           <span class="by">Adafruit Blog</span>
-          <a class="orig" href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <a class="orig" href="https://blog.adafruit.com/2026-11-30/esp32-os-a-little-desktop-os-for-the-esp32-p4-with-a-browser-doom-and-quake/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-11-30/esp32-os-a-little-desktop-os-for-the-esp32-p4-with-a-browser-doom-and-quake/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/11/24/nordic-semiconductor-shows-bluetooth-high-data-throughput-in-silicon/" target="_blank" rel="noopener">Nordic Semiconductor shows Bluetooth High Data Throughput in silicon</a></h2>
-        <div class="story-summary"><p>Nordic demoed its Bluetooth High Data Throughput feature in real silicon, pushing BLE far past its historical megabit-scale ceiling. For embedded makers this eventually means audio streaming, OTA firmware at sane speeds and sensor bursts without a Wi-Fi co-existence mess on the same board. Early silicon demos are the leading indicator for what the next nRF modules you buy will actually do.</p></div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-11-30/esp32-os-a-little-desktop-os-for-the-esp32-p4-with-a-browser-doom-and-quake/" target="_blank" rel="noopener">ESP32-OS: a little desktop OS for the ESP32-P4 with a browser, Doom and Quake</a></h2>
+        <div class="story-summary"><p>ESP32-OS boots the ESP32-P4 into a miniature desktop with windows, a working web browser, and ports of Doom and Quake — what the P4&#x27;s dual RISC-V cores and MIPI-DSI display pipeline actually buy you over an ESP32-S3. The browser is the real story: a functioning netstack plus rendering stack on a $5-class module. Straightforward to flash and try on hardware you probably already own.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/electronics-06-tnb-remaco-reverse-engineers-and-3d-prints-an-im.jpg" alt="TNB Remaco reverse engineers and 3D prints an impeller with Meltio instead of a two-month contract" loading="lazy">
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://blog.adafruit.com/2026-11-30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/electronics-02-adafruit-placeholder.svg" alt="pico6502: RP2350B replaces the MOS 6502, ESP32-S3 adds virtual storage and networking" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#14b8a6">3D</span>
-          <span class="by">3D Printing Industry</span>
-          <a class="orig" href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener">3D Print ›</a><a class="discuss" href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Adafruit Blog</span>
+          <a class="orig" href="https://blog.adafruit.com/2026-11-30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-11-30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-11-30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/" target="_blank" rel="noopener">pico6502: RP2350B replaces the MOS 6502, ESP32-S3 adds virtual storage and networking</a></h2>
+        <div class="story-summary"><p>The pico6502 drops an RP2350B into a 40-pin DIP socket to emulate the MOS 6502 cycle-accurately enough to sit into vintage machines, with an on-board ESP32-S3 providing virtual storage and networking to the 8-bit host. Retrocomputing meets modern coprocessor design: the PIO state machines doing bus-timing work is exactly what the RP2350 was built for. A reproducible open-hardware design for anyone with a C64 or Apple II to revive.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://blog.adafruit.com/2026-11-30/raspberry-pi-os-turns-to-daily-iso-releases-due-to-all-the-ai-generated-security-issues/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/electronics-03-adafruit-placeholder.svg" alt="Raspberry Pi OS turns to daily ISO releases due to AI-generated security issues" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Adafruit Blog</span>
+          <a class="orig" href="https://blog.adafruit.com/2026-11-30/raspberry-pi-os-turns-to-daily-iso-releases-due-to-all-the-ai-generated-security-issues/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-11-30/raspberry-pi-os-turns-to-daily-iso-releases-due-to-all-the-ai-generated-security-issues/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-11-30/raspberry-pi-os-turns-to-daily-iso-releases-due-to-all-the-ai-generated-security-issues/" target="_blank" rel="noopener">Raspberry Pi OS turns to daily ISO releases due to AI-generated security issues</a></h2>
+        <div class="story-summary"><p>Raspberry Pi OS is switching to daily ISO releases to keep images current against a flood of AI-generated vulnerability reports and churn it must now triage. A concrete, first-person account of how the AI-slop security pipeline is taxing small open-source maintainers: stale downloads become attack surface faster than a six-month release cadence can handle. Worth reading for any maintainer deciding how automation-era disclosure changes release engineering.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026-11-30/risc-v-linux-on-the-adafruit-fruit-jam-rp2350/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/electronics-04-adafruit-placeholder.svg" alt="RISC-V Linux on the Adafruit Fruit Jam (RP2350)" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Adafruit Blog</span>
+          <a class="orig" href="https://blog.adafruit.com/2026-11-30/risc-v-linux-on-the-adafruit-fruit-jam-rp2350/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-11-30/risc-v-linux-on-the-adafruit-fruit-jam-rp2350/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/" target="_blank" rel="noopener">TNB Remaco reverse engineers and 3D prints an impeller with Meltio instead of a two-month contract</a></h2>
-        <div class="story-summary"><p>A repair house scanned an obsolete pump impeller and wire-arc-printed a replacement on a Meltio printer, skipping a two-month conventional manufacturing contract. It is the honest industrial case for metal AM — not geometry bragging sheets but lead-time collapse on one-off spares for machinery nobody will ever mass-produce again. Pairs well with the Fives AddUp/ADAXIS turbine-blade DED repair story doing the rounds the same week.</p></div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-11-30/risc-v-linux-on-the-adafruit-fruit-jam-rp2350/" target="_blank" rel="noopener">RISC-V Linux on the Adafruit Fruit Jam (RP2350)</a></h2>
+        <div class="story-summary"><p>A walkthrough of booting a Linux userspace on the RP2350&#x27;s RISC-V cores on the $17 Fruit Jam board. Linux-on-microcontroller is still a stretch goal, but the ARM core handling peripherals while RISC-V runs the kernel is a clever split that makes it tractable. A reproducible bring-up guide for anyone curious where MCU-class Linux actually stands in 2026.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026-11-30/vintage-airport-anemometers-come-back-to-life-with-an-esp32-c6/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/electronics-05-adafruit-placeholder.svg" alt="Vintage airport anemometers come back to life with an ESP32-C6" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Adafruit Blog</span>
+          <a class="orig" href="https://blog.adafruit.com/2026-11-30/vintage-airport-anemometers-come-back-to-life-with-an-esp32-c6/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-11-30/vintage-airport-anemometers-come-back-to-life-with-an-esp32-c6/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-11-30/vintage-airport-anemometers-come-back-to-life-with-an-esp32-c6/" target="_blank" rel="noopener">Vintage airport anemometers come back to life with an ESP32-C6</a></h2>
+        <div class="story-summary"><p>A retired airport anemometer gets a second life as a weather station by grafting on an ESP32-C6 to read the legacy sensor and serve data over Wi-Fi. Nice example of salvaging precision industrial hardware instead of buying a plastic consumer sensor: the calibrations, connector archaeology, and signal conditioning are documented. Useful pattern for anyone eyeing e-waste bins for lab-grade instruments.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://hackaday.com/2026-11-30/ship-tracking-on-the-commodore-128/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/electronics-06-ship-tracking-on-the-commodore-128.png" alt="Ship tracking on the Commodore 128" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026-11-30/ship-tracking-on-the-commodore-128/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026-11-30/ship-tracking-on-the-commodore-128/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026-11-30/ship-tracking-on-the-commodore-128/" target="_blank" rel="noopener">Ship tracking on the Commodore 128</a></h2>
+        <div class="story-summary"><p>An AIS ship-tracking receiver feeding live positions to a Commodore 128, decoding and rendering vessel traffic on hardware from 1985. The porting constraints — memory, no floats to speak of, a 2 MHz clock — force genuinely clever engineering that&#x27;s fun to read even if you don&#x27;t own a C128. Modest parts list and a complete write-up make it reproducible for retro builders with an RTL-SDR.</p></div>
       </div>
     </article>
     </section>
@@ -345,7 +343,7 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">A gravity-powered telegram through a brick wall, 1,000-year-old melon DNA, and a deep-sea worm packing its own &#x27;dragon ball&#x27;.</p>
+        <p class="section-summary">A caged positron at near absolute zero, blackbirds that fear snakes they&#x27;ve never met, and plumbing pipes reborn as synthetic engine oil.</p>
       </div>
       <span class="section-count" id="count-interesting-news">6 stories</span>
     </div>
@@ -361,98 +359,98 @@
     <section class="stories" data-section-stories="interesting-news">
       
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/interesting-news-01-physicists-sent-an-unblockable-message-through-a.webp" alt="Physicists sent an unblockable message through a brick wall using gravity" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261124055849.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/interesting-news-01-science-placeholder.svg" alt="Northwestern physicists trap a single positron near absolute zero" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">University of Queensland</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Northwestern University</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261124055849.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261124055849.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261123005343.htm" target="_blank" rel="noopener">Physicists sent an unblockable message through a brick wall using gravity</a></h2>
-        <div class="story-summary"><p>UQ researchers racked an old elevator&#x27;s 1.8-tonne counterweight between two floors, encoding binary 0/1 by position, and decoded the word &#x27;Gravity&#x27; from a gravimeter in a bathroom on the far side of a brick wall. Gravitational fields pass through ordinary matter without screening, so the channel is literally un-jammable by Faraday-cage physics — slow, absurd, and genuinely novel. Submarine and tunnel comms researchers should be paying attention even if the bitrate is measured in words-per-experiment.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261124055849.htm" target="_blank" rel="noopener">Northwestern physicists trap a single positron near absolute zero</a></h2>
+        <div class="story-summary"><p>Gerald Gabrielse&#x27;s team at Northwestern captured a fast positron from radioactive decay, slowed it, cooled it to just above absolute zero, and confined it in a wall-free trap that keeps antimatter from touching ordinary matter. The goal is the most precise electron-vs-positron comparison ever: any charge or magnetic-moment difference would crack the Standard Model and touch the mystery of why the Big Bang&#x27;s matter and antimatter didn&#x27;t simply annihilate each other away. This is the same lab that pioneered the geometry trap, now pushed to single-particle quantum control.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/interesting-news-02-1-000-year-old-melon-seeds-reveal-the-fruit-was-.webp" alt="1,000-year-old melon seeds reveal the fruit was unsweet — and probably South Asian" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261126063328.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/interesting-news-02-science-placeholder.svg" alt="Red-winged blackbirds may recognize venomous snakes they&#x27;ve never met" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Washington University in St. Louis</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="by">Oregon State University</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261126063328.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261126063328.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">1,000-year-old melon seeds reveal the fruit was unsweet — and probably South Asian</a></h2>
-        <div class="story-summary"><p>Ancient DNA from waterlogged melon seeds at a Song-dynasty (960-1279) port site in southeastern China places medieval Chinese melons in the East Asian agrestis lineage, with ancestors likely from South Asia rather than the assumed Africa, and genetically unsweet by modern dessert standards. The jade-green flesh may have been bred to match Song ceramics glazed to look like jade melons — a rare proposed feedback loop between artistic fashion and crop evolution, published in PNAS. Ancient DNA answering a question pottery alone couldn&#x27;t.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261126063328.htm" target="_blank" rel="noopener">Red-winged blackbirds may recognize venomous snakes they've never met</a></h2>
+        <div class="story-summary"><p>Oregon State researchers found red-winged blackbirds defending nests react to rattlesnakes with appropriately calibrated aggression even with zero prior encounter — published in Behavioral Ecology with a full DOI. The twist: aggression scaled with brood value more than snake venom risk, so the innate snake-template exists but gets overridden by stakes. An unusually clean case for hardwired predator recognition in birds.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/interesting-news-03-a-deep-sea-mollusk-evolved-a-microscopic-dragon-.webp" alt="A deep-sea mollusk evolved a microscopic &#x27;dragon ball&#x27; to farm bacteria" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261125045310.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/interesting-news-03-science-placeholder.svg" alt="Giant horned &#x27;uintatheres&#x27; may have been misunderstood for 150 years" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Hong Kong University of Science and Technology</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">University of Kansas</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261125045310.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261125045310.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261128014301.htm" target="_blank" rel="noopener">A deep-sea mollusk evolved a microscopic 'dragon ball' to farm bacteria</a></h2>
-        <div class="story-summary"><p>The deep South China Sea worm-like mollusk Chaetoderma shenloong — a top-ten marine species of 2024 — packs a previously unknown multilamellar organelle, nicknamed the &#x27;dragon ball&#x27;, that houses nutrient-producing chemosynthetic bacteria so it can live in almost oxygen-free sediment with a vestigial gut. Published in Nature Communications, it is a living snapshot of organelle-level endosymbiosis happening now, not two billion years ago. New organelles being discovered in animals is vanishingly rare.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261125045310.htm" target="_blank" rel="noopener">Giant horned 'uintatheres' may have been misunderstood for 150 years</a></h2>
+        <div class="story-summary"><p>Uintatheres — elephant-sized, horned mammals that appeared ~58 million years ago — have been paleontology&#x27;s textbook example of extreme sexual dimorphism since the 1870s. A new University of Kansas study in PLOS One argues the male/female differences were far smaller than assumed, and that Victorian-era bias in interpreting fossils built the myth. A good reminder that famous specimens carry 150 years of unexamined assumptions.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/interesting-news-04-the-narwhal-s-unicorn-horn-hides-a-double-helix-.webp" alt="The narwhal&#x27;s &#x27;unicorn horn&#x27; hides a double-helix engineering trick" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261126063330.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/interesting-news-04-science-placeholder.svg" alt="Black hole collisions may obey one surprisingly simple law" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Paul Scherrer Institute</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Penn State University</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261126063330.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261126063330.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener">The narwhal's 'unicorn horn' hides a double-helix engineering trick</a></h2>
-        <div class="story-summary"><p>Synchrotron X-ray imaging at SLS, MAX IV and ESRF showed the male narwhal&#x27;s two-meter corkscrew canine is built from two intertwined microscopic helices twisting in opposite directions — a balanced architecture that removes internal torque and yields a remarkably stable rod, described in Nature Communications. Danish King Frederik III famously got a throne made of the &#x27;unicorn horns&#x27;; he was getting natural composite engineering for free. A clean case of counter-wound helices solving a problem fiber engineers rediscovered independently.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261126063330.htm" target="_blank" rel="noopener">Black hole collisions may obey one surprisingly simple law</a></h2>
+        <div class="story-summary"><p>Penn State physicists propose a conjecture that the outcome of merging black holes — the universe&#x27;s most violent events — follows a single simple law, without solving the full Einstein equations for every collision detail. If it holds, gravitational-wave astronomers could read final mass and spin off the inspiral with far less simulation, and it echoes the elegantly simple laws governing far tamer systems. Conjecture-stage, but testable against existing LIGO/Virgo data.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261127203631.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/interesting-news-05-science-placeholder.svg" alt="Mars&#x27; north polar ice is far cleaner than thought — a cleaner climate archive" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">University of Washington</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261127203631.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261127203631.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261127203631.htm" target="_blank" rel="noopener">Mars' north polar ice is far cleaner than thought — a cleaner climate archive</a></h2>
+        <div class="story-summary"><p>University of Washington researchers found the north polar ice cap contains layers of remarkably clean ice — about 3% dust instead of the assumed 25% — separated by dustier bands. That flips the picture of the cap from a dirty slush archive into something closer to an ice-core-style climate recorder, with each clean/dusty couplet a potential chapter of Martian ice-age history. Good news for anyone hoping a future drill mission reads Martian climate directly from the ice.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/interesting-news-05-james-webb-finds-a-nearly-pristine-galaxy-from-1.webp" alt="James Webb finds a nearly pristine galaxy from 13 billion years ago" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261126033501.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-01/interesting-news-06-science-placeholder.svg" alt="Virginia Tech turns unrecyclable PVC into high-performance synthetic lubricant" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Kanazawa University</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Virginia Tech</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261126033501.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261126033501.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">James Webb finds a nearly pristine galaxy from 13 billion years ago</a></h2>
-        <div class="story-summary"><p>Astronomers report an extraordinarily primitive galaxy seen as it was 13 billion years ago that may carry the chemical fingerprints of the universe&#x27;s first stars in its gas. If the abundance pattern holds, it helps explain a decades-old puzzle about chemically odd ancient star systems near the Milky Way and how the first heavy elements — the building blocks of planets — were spread. Webb keeping up this cadence of early-universe archaeology is the story of the year in astronomy.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-11-30/interesting-news-06-earth-s-plate-tectonic-engine-may-have-switched-.webp" alt="Earth&#x27;s plate-tectonic engine may have switched on 2.5 billion years ago" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Curtin University</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Earth's plate-tectonic engine may have switched on 2.5 billion years ago</a></h2>
-        <div class="story-summary"><p>A chemical fingerprint of Earth&#x27;s earliest crust abruptly vanishes from the rock record around 2.5 billion years ago, suggesting modern-style plate tectonics — crust continuously recycled at subduction zones — kicked in at the Archean-Proterozoic transition. Curtin&#x27;s team reads the disappearance as the moment the planet&#x27;s surface stopped being a stagnant lid and started churning. Pinning down &#x27;when did Earth become Earth&#x27; is one of geology&#x27;s last great dates, and this narrows it.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261126033501.htm" target="_blank" rel="noopener">Virginia Tech turns unrecyclable PVC into high-performance synthetic lubricant</a></h2>
+        <div class="story-summary"><p>Greg Liu&#x27;s team at Virginia Tech converted PVC — one of the hardest plastics to recycle, from pipes and window frames to expired credit cards — into polyalphaolefin, the key base oil in synthetic engine lubricants, in a three-hour process. The chemistry sidesteps the chlorine problem that makes PVC a recycling pariah, turning a pollution stream into a premium industrial product. Scale-up is the open question, but the value-match between feedstock and product is unusually clean for plastics research.</p></div>
       </div>
     </article>
     </section>
@@ -460,7 +458,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Monday, November 30, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Tuesday, December 1, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
