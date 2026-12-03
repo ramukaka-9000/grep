@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Wednesday, December 2, 2026</title>
+<title>grep · Thursday, December 3, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-02.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-03.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-12-01.html">‹ Prev</a>
-    <span class="edition-pill">Wednesday, December 2, 2026 · <span id="count">23</span> stories</span>
+    <a class="navlink" href="2026-12-02.html">‹ Prev</a>
+    <span class="edition-pill">Thursday, December 3, 2026 · <span id="count">20</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -31,9 +31,9 @@
 <main>
   
   <nav class="section-nav" aria-label="Sections">
-    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">11</span></a>
-<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">6</span></a>
-<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">6</span></a>
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">10</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">5</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">5</span></a>
   </nav>
   <div class="section-panels">
     
@@ -41,14 +41,15 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">Amazon Ergo leads the open-weights coding pack, Astral&#x27;s ty hits 1.0 at OpenAI scale, a gateway measures what a 5-minute cache TTL really costs, and one startup&#x27;s near-death story exposes the wall between eval traffic and &#x27;distillation&#x27;.</p>
+        <p class="section-summary">The NSA&#x27;s PQC deadline lands with serious engineering commentary, agents go from writing patches to building specialized serving engines, and two genuinely small models ship.</p>
       </div>
-      <span class="section-count" id="count-ai">11 stories</span>
+      <span class="section-count" id="count-ai">10 stories</span>
     </div>
     <section class="filters" data-section-filters="ai" aria-label="AI filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
 <button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
 <button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
 <button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
 <button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
@@ -60,178 +61,162 @@
     <section class="stories" data-section-stories="ai">
       
     <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="essential">
-      <a class="thumb" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-01-hn-placeholder.svg" alt="Amazon Ergo: a fast, cost-effective open-weights model" loading="lazy">
+      <a class="thumb" href="https://words.filippo.io/nsa-advisory/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-01-what-to-make-of-the-nsa-advisory.jpg" alt="What to Make of the NSA Advisory" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Amazon Frontier Model Research via Hacker News</span>
-          <a class="orig" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50718402" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Filippo Valsorda</span>
+          <a class="orig" href="https://words.filippo.io/nsa-advisory/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50734452" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Amazon Ergo: a fast, cost-effective open-weights model</a></h2>
-        <div class="story-summary"><p>Amazon released Ergo, a fully open-weights agentic reasoning model aimed squarely at software engineering and enterprise agent work. It ranks #1 among U.S. open-weights models on all seven reported coding benchmarks — 74.2 on DeepSWE (second only to Kimi K3.1 Pro overall) and 31.5 on FrontierSWE v2 — and beats the previous proprietary generation (GPT-5.5, Opus 4.8) on Amazon&#x27;s held-out internal FMR-Bench of real tasks from retail to chip design. Amazon pitches it as one of the fastest and lowest-cost models available, which is the correct read of the current market: capability parity is converging and serving economics are the new battlefield. The weights release makes this the most credible big-tech challenge to the Chinese open-weights leaders yet.</p></div>
+        <h2 class="story-title"><a href="https://words.filippo.io/nsa-advisory/" target="_blank" rel="noopener">What to Make of the NSA Advisory</a></h2>
+        <div class="story-summary"><p>Filippo&#x27;s measured read of the NSA&#x27;s &#x27;migrate now&#x27; advisory on the same day it dropped (1,689 points on the primary source). He separates what actually changes for operators — hybrid key exchange you probably already have, inventory of TLS stacks, and crypto-agility — from the harvest-now-decrypt-later fear that drives the urgency. The most useful piece for deciding what a normal team should do this quarter versus what belongs on a two-year plan. Pair it with argmin&#x27;s Cryptopocalypse for the incentives angle on why the panic cycle keeps misfiring.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-02-ty-1-0-an-extremely-fast-python-type-checker-and.png" alt="ty 1.0: an extremely fast Python type checker and language server" loading="lazy">
+      <a class="thumb" href="https://www.argmin.net/p/cryptopocalypse" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-02-cryptopocalypse.jpg" alt="Cryptopocalypse" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Charlie Marsh, Astral via Hacker News</span>
-          <a class="orig" href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50717444" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Brian Christian (argmin)</span>
+          <a class="orig" href="https://www.argmin.net/p/cryptopocalypse" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50716305" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">ty 1.0: an extremely fast Python type checker and language server</a></h2>
-        <div class="story-summary"><p>Astral&#x27;s Rust type checker reached 1.0 with production credentials: ty is now the default checker at OpenAI across many millions of lines of Python, where migration brought a median 24x speedup and 73% lower peak memory. It benchmarked fastest on 16 of 18 ecosystem projects (1.46x over Pyrefly by geomean) and its PyPI downloads grew 29x year-over-year, with FastAPI and tox among adopters. For any Python codebase that has mypy in CI, this is the toolchain-shift announcement of the week — and the incrementality-first architecture is what makes the language-server numbers interesting too.</p></div>
+        <h2 class="story-title"><a href="https://www.argmin.net/p/cryptopocalypse" target="_blank" rel="noopener">Cryptopocalypse</a></h2>
+        <div class="story-summary"><p>Brian Christian on the sociology of the post-quantum migration: why a threat with no attacker yet produces so much theater, who benefits from urgency versus complacency, and what the transition actually looks like in the plumbing of real systems. Published the same week as the NSA advisory and the WireGuard v2 post-quantum announcement, it reads as the context layer under both. Useful mental models for anyone who has to explain PQC deadlines to non-security engineers without sounding apocalyptic.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-03-claude-s-5-minute-prompt-cache-vs-gpt-s-30-minut.png" alt="Claude&#x27;s 5-minute prompt cache vs GPT&#x27;s 30-minute: the cost of pauses" loading="lazy">
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-03-anthropic-and-openai-should-release-their-secret.jpg" alt="Anthropic and OpenAI should release their secret internal models" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Requesty via Hacker News</span>
-          <a class="orig" href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50717029" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Dwarkesh Patel</span>
+          <a class="orig" href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50735572" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank" rel="noopener">Anthropic and OpenAI should release their secret internal models</a></h2>
+        <div class="story-summary"><p>Dwarkesh argues the gap between frontier labs&#x27; internal agentic models and what they ship publicly is now the most important missing datapoint in the AI safety and capability-forecasting debate. If internal models are meaningfully ahead, every external benchmark, alignment test, and capability eval is measuring the wrong artifact. A concrete proposal — release older internal snapshots on delay — with the counterarguments engaged. 376 HN comments argue both sides of whether that gap even exists.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="other" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-04-other-placeholder.svg" alt="Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#22d3ee">WB</span>
+          <span class="by">Jason A. Donenfeld</span>
+          <a class="orig" href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50736464" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener">Claude's 5-minute prompt cache vs GPT's 30-minute: the cost of pauses</a></h2>
-        <div class="story-summary"><p>Across 30 days of real coding-agent traffic, 23.1% of total Claude spend went to rebuilding prompt caches that expired while the developer was away, versus 9.3% on GPT models — and the entire gap comes from the default TTL: 5 minutes versus 30, at identical read/write multipliers. A single 8-minute coffee break on a 210k-token Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write, and that happens on 81% of pauses in that window. The fix they validate is a max_tokens=0 keep-alive ping every ~4.5 minutes during idle, cutting Claude bills 8-9% net. Numbers any agent-harness builder should steal this week.</p></div>
+        <h2 class="story-title"><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" target="_blank" rel="noopener">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></h2>
+        <div class="story-summary"><p>WireGuard&#x27;s annual status post lands as this week&#x27;s PQC story in practice: v2 with post-quantum hybrid key exchange is being specced and shipped, and the project treats the NSA advisory timeline as a engineering deadline, not a talking point. Jason also recounts the ongoing collaboration with DeepMind&#x27;s AI-discovered faster quantum algorithms thread, which makes this a rare primary-source look at how open-source maintainers absorb both a cryptographic transition and machine-discovered theory. The whole ecosystem&#x27;s PQ migration is visible from this one mailing-list post.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="essential">
-      <a class="thumb" href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-04-anthropic-suspended-us-in-the-busiest-week-of-th.webp" alt="Anthropic suspended us in the busiest week of the year" loading="lazy">
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2612.02898" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-05-arxiv-placeholder.svg" alt="μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Weli via Hacker News</span>
-          <a class="orig" href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50716345" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Ding, Su et al. (NVIDIA / U. Toronto)</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.02898" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.02898" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" target="_blank" rel="noopener">Anthropic suspended us in the busiest week of the year</a></h2>
-        <div class="story-summary"><p>A startup running an AI support agent for e-commerce merchants had Claude Opus 5.5 silently suspended for its whole organization during the post-Black Friday peak — the only explanation a one-line API error. The flagged traffic was its own eval suite: thousands of near-identical scripted support conversations that an automated system read as distillation, despite a detailed response and offers of code, logs, and a call going unanswered for a week. The engineering lesson is the part that went right: every call had a fallback on a different model family, so no merchant noticed. A concrete, first-person case for multi-provider architecture as table stakes, and for the gap between &#x27;you are not training on outputs&#x27; and proving it to an automated policy.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.02898" target="_blank" rel="noopener">μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines</a></h2>
+        <div class="story-summary"><p>NVIDIA and Toronto flip the generality trade-off of vLLM/SGLang: given one model, one GPU, one use case, coding agents build a from-scratch serving engine in ~3 days, applying cross-layer kernel fusions no human team budget would cover. The result hits up to 1.72x throughput per GPU over the best published vLLM numbers on H100. The interesting claim isn&#x27;t the speedup — it&#x27;s that abstraction layers exist because human expertise is scarce, and agents remove that constraint. A concrete datapoint for how agentic software factories will reshape inference infrastructure.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="other" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.cloudflare.com/open-clairic/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-05-clairic-and-clairic-flash-are-now-open-weight-fr.png" alt="Clairic and Clairic-flash are now open-weight from Cloudflare&#x27;s new &#x27;superintelligence&#x27; team" loading="lazy">
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.03088" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-06-arxiv-placeholder.svg" alt="PQCImplement-Bench: Can LLMs Implement NIST Post-Quantum Standards in Production Crypto Libraries?" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">Cloudflare Blog</span>
-          <a class="orig" href="https://blog.cloudflare.com/open-clairic/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50710269" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Dip et al.</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.03088" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.03088" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://blog.cloudflare.com/open-clairic/" target="_blank" rel="noopener">Clairic and Clairic-flash are now open-weight from Cloudflare's new 'superintelligence' team</a></h2>
-        <div class="story-summary"><p>Cloudflare — now styling its research group a &#x27;neolab&#x27; — shipped an redesigned Clairic extraction model plus Clairic-flash, a compact 9B version, with full weights on Hugging Face. The interesting architecture choice is parallel slot autoregressive generation: each extraction field writes its own tokens and stops at its own end marker, all fields advancing in one serving batch, which is why table/receipt extraction jumps (their tracked-customer eval goes 1,033/1,263 to a perfect 1,263/1,263 over the preview). Special heads handle estimates, dates, and arithmetic, and every answer keeps typed confidence scores and character spans. A genuinely different design point between &#x27;one big generative model&#x27; and structured output.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.03088" target="_blank" rel="noopener">PQCImplement-Bench: Can LLMs Implement NIST Post-Quantum Standards in Production Crypto Libraries?</a></h2>
+        <div class="story-summary"><p>Timed to the week of the NSA advisory: 15 tasks from 14 real merged PRs across nine repos and seven languages, asking coding agents to implement ML-KEM/ML-DSA/SLH-DSA (FIPS 203-205) inside production cryptographic libraries. Two independent oracles grade patches — repo tests and NIST validation vectors — separating &#x27;works here&#x27; from &#x27;conforms to the standard&#x27;. Best model reaches only 29% on validation vectors, a sober number for anyone hoping agents can staff the migration backlog.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="other" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-06-how-neo4j-built-a-graph-database-in-20-years-and.png" alt="How Neo4j built a graph database in 20 years and 10 weeks" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">GDB-Engines Blog via Hacker News</span>
-          <a class="orig" href="https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50611496" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/" target="_blank" rel="noopener">How Neo4j built a graph database in 20 years and 10 weeks</a></h2>
-        <div class="story-summary"><p>After swyx told Neo4j&#x27;s CEO on a podcast that graph databases are overkill for agent memory, Neo4j took the bait and shipped Relate: an embedded, in-memory property graph in Rust that fits in a single file, aimed directly at AI agent memory and sandboxes. The post is a good study in how 20 years of accumulated graph-engine internals compress into 10 weeks once the constraints change — no server, no cluster, one process. Worth reading for anyone wiring memory into agents who keeps feeling the pull between &#x27;just put it in context&#x27; and &#x27;just use SQLite&#x27;.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="other" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-07-cellgemma-an-open-model-that-predicts-how-cells-.png" alt="CellGemma: an open model that predicts how cells respond to treatments" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">Google DeepMind</span>
-          <a class="orig" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50717614" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener">CellGemma: an open model that predicts how cells respond to treatments</a></h2>
-        <div class="story-summary"><p>DeepMind released CellGemma, an open foundation model for predicting human cellular responses to candidate drugs, and — crucially — validated it in the wet lab: with academic partners its predictions identified candidate drugs that sensitize previously resistant tumor cells to CAR T immunotherapy. Virtual screening of thousands of drugs and gene targets is the pitch, but the lab-verified hit is what separates this from the usual announcement. As with the earlier perturbation models, an open-weights biology model that generates testable hypotheses is the capability worth watching.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://github.com/readmet3xt-lab/foxhound" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-08-foxhound-a-compatibility-layer-running-xbox-seri.png" alt="foxhound: a compatibility layer running Xbox Series (GDK) executables on Windows" loading="lazy">
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/Root0ne/gguf-radar" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-07-gguf-radar-scans-llm-model-files-for-hidden-malw.png" alt="gguf-radar: scans LLM model files for hidden malware without running them" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">readmet3xt-lab on GitHub</span>
-          <a class="orig" href="https://github.com/readmet3xt-lab/foxhound" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/readmet3xt-lab/foxhound" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Root0ne</span>
+          <a class="orig" href="https://github.com/Root0ne/gguf-radar" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/Root0ne/gguf-radar" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://github.com/readmet3xt-lab/foxhound" target="_blank" rel="noopener">foxhound: a compatibility layer running Xbox Series (GDK) executables on Windows</a></h2>
-        <div class="story-summary"><p>A Rust compatibility layer that takes console GDK executables and runs them on PC: console Direct3D 12 and GPU shaders translated to PC D3D12/DXIL, plus reimplementations of the console&#x27;s memory, file, audio and input APIs. It has been developed against a single title so far and ships with no game files — the honest scope note matters. As systems programming showcases go this is close to the hardest kind: you cannot fake console GPU semantics, and the translation-layer literature it accumulates will outlive the legal fight around it.</p></div>
+        <h2 class="story-title"><a href="https://github.com/Root0ne/gguf-radar" target="_blank" rel="noopener">gguf-radar: scans LLM model files for hidden malware without running them</a></h2>
+        <div class="story-summary"><p>A supply-chain tool for the local-model era: inspects GGUF files statically for poisoned chat templates, injected instructions, and hidden payloads — no inference, no deserialization of the model — then can rebuild a clean copy. 626 stars within a week of creation, which tells you how much anxiety there is about random Hugging Face checkpoints running on personal GPUs. Practical for anyone who downloads quantized models and wants a check that doesn&#x27;t require trusting the artifact to inspect it.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-09-img-auto-parallax-an-img-drop-in-that-gives-any-.png" alt="img-auto-parallax: an &lt;img&gt; drop-in that gives any photo depth on-device" loading="lazy">
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/finiteloop/truss" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-08-truss-a-programming-language-optimized-for-agent.png" alt="Truss: a programming language optimized for agent-written software" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">antfu on GitHub</span>
-          <a class="orig" href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">finiteloop</span>
+          <a class="orig" href="https://github.com/finiteloop/truss" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50733838" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener">img-auto-parallax: an &lt;img&gt; drop-in that gives any photo depth on-device</a></h2>
-        <div class="story-summary"><p>A Web Component that replaces a plain &lt;img&gt; and runs an on-device monocular depth-estimation model via WebGPU/WGSL (with graceful fallback) to give the photo a parallax depth effect — no server, no preprocessing, no per-image assets. It&#x27;s a compact demonstration that classical CV-model inference is now a routine in-browser capability: the depth model, the WGSL pipeline, and the progressive reveal all fit in a drop-in tag. Useful pattern to crib from for any on-device inference UI.</p></div>
+        <h2 class="story-title"><a href="https://github.com/finiteloop/truss" target="_blank" rel="noopener">Truss: a programming language optimized for agent-written software</a></h2>
+        <div class="story-summary"><p>What does a language look like if the primary author is an agent rather than a human? Truss (Rust-based, 605 stars since Nov 30) bets on machine-legible types, explicit effects, and verification-friendly constructs that let agents catch their own mistakes in-loop instead of shipping plausible-looking bugs to human review. Worth reading even if you never use it: the design choices make explicit which language features exist for human comprehension versus correctness, and which of those agents actually need.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-09-mitra-sanskrit-ocr-a-1-4b-surya-ocr-2-fine-tune-.png" alt="mitra-sanskrit-ocr: a ~1.4B Surya-OCR-2 fine-tune that beats Google Cloud Vision on printed Sanskrit" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">buddhist-nlp</span>
+          <a class="orig" href="https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr" target="_blank" rel="noopener">mitra-sanskrit-ocr: a ~1.4B Surya-OCR-2 fine-tune that beats Google Cloud Vision on printed Sanskrit</a></h2>
+        <div class="story-summary"><p>A drop-in Surya-OCR-2 fine-tune for printed Sanskrit at 1.37GB — quantized it fits a 3060 — trained on 37,000 pages from 346 archive.org editions using a clever three-way vote (base OCR / second OCR / human-typed e-text) with disagreement spans masked out of the loss. Against an independent human-typed reference it posts 2.40% phoneme error versus 3.23% for Google Cloud Vision and 3.92% for Chandra-OCR-2, with English/Japanese performance preserved via replay data. The training-data recipe is the real takeaway: pseudo-label correction without manual transcription.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://huggingface.co/buddhist-nlp/mmbert-tibetan-wylie-base" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-10-mmbert-tibetan-wylie-a-modernbert-backbone-pretr.png" alt="mmBERT-Tibetan-Wylie: a ModernBERT backbone pretrained on 2.4B tokens of Classical Tibetan" loading="lazy">
+      <a class="thumb" href="https://huggingface.co/relaxml/loot-170M-owt" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/ai-10-loot-a-170m-masked-diffusion-language-model-that.png" alt="LOOT: a 170M masked-diffusion language model that self-corrects (NeurIPS 2026)" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">buddhist-nlp on Hugging Face</span>
-          <a class="orig" href="https://huggingface.co/buddhist-nlp/mmbert-tibetan-wylie-base" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/buddhist-nlp/mmbert-tibetan-wylie-base" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Zalouk et al. (Cornell / RelaxML)</span>
+          <a class="orig" href="https://huggingface.co/relaxml/loot-170M-owt" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/relaxml/loot-170M-owt" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/buddhist-nlp/mmbert-tibetan-wylie-base" target="_blank" rel="noopener">mmBERT-Tibetan-Wylie: a ModernBERT backbone pretrained on 2.4B tokens of Classical Tibetan</a></h2>
-        <div class="story-summary"><p>A 307M-parameter ModernBERT encoder continued on 2.4 billion tokens of Tibetan in Wylie (EWTS) transliteration, built as a backbone for Classical Tibetan segmentation, POS tagging and NER — tasks where no usable Unicode-native tokenizer existed, so the team sidestepped it by working entirely in romanization. The downstream evaluation is refreshingly honest: a tagger fine-tuned from it beats both a dictionary-based segmenter and a fine-tuned Qwen3.5-9B on 100 held-out items, with the annotation caveats stated plainly. A model card that shows what rigorous low-resource NLP looks like.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://huggingface.co/aidansmyth95/nanoVLM-MobileCLIP-S0-flame27m-grounded-presence-counting-v2" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/ai-11-nanovlm-grounded-presence-counting-a-40m-paramet.png" alt="nanoVLM grounded presence-counting: a 40M-parameter vision-language model" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">aidansmyth95 on Hugging Face</span>
-          <a class="orig" href="https://huggingface.co/aidansmyth95/nanoVLM-MobileCLIP-S0-flame27m-grounded-presence-counting-v2" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/aidansmyth95/nanoVLM-MobileCLIP-S0-flame27m-grounded-presence-counting-v2" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://huggingface.co/aidansmyth95/nanoVLM-MobileCLIP-S0-flame27m-grounded-presence-counting-v2" target="_blank" rel="noopener">nanoVLM grounded presence-counting: a 40M-parameter vision-language model</a></h2>
-        <div class="story-summary"><p>A 40.2M-parameter image-to-text model fine-tuned from the ~750-line nanoVLM recipe, pairing a MobileCLIP-S0 image encoder with a small causal LM for grounded object presence and counting. At 40M params F32 this is VLM experimentation at its most tractable — trainable and evaluable on any laptop, small enough to reason about end to end. The nanoVLM lineage (SigLIP encoder + SmolLM-style decoder) is the current best starting point for anyone wanting to understand how a VLM actually fuses modalities rather than just calling one.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/relaxml/loot-170M-owt" target="_blank" rel="noopener">LOOT: a 170M masked-diffusion language model that self-corrects (NeurIPS 2026)</a></h2>
+        <div class="story-summary"><p>The Leave-One-Out Transformer predicts every token from surrounding context only, independently of whatever currently occupies that position — which is exactly what masked-diffusion samplers need to iterate on their own drafts. The NeurIPS 2026 paper ships runnable 0.2B-parameter checkpoints trained on OpenWebText, trivially CPU-runnable, so the mechanism is inspectable rather than locked behind a lab API. A clean, small artifact for anyone trying to understand why diffusion LMs keep beating autoregressive baselines at equal scale on infilling tasks.</p></div>
       </div>
     </article>
     </section>
@@ -241,17 +226,17 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">Open-source ST-Link-compatible debug firmware, a six-day TCP/IP-over-LoRa field day at 162 km, and a growing bench set of genuinely useful KiCad/STM32 tools.</p>
+        <p class="section-summary">ESP32s do weird and wonderful things — a 5 GHz Home Assistant camera, a nation simulated across seven boards — plus Debian on the VENTUNO Q and a 100x faster metal-print simulator.</p>
       </div>
-      <span class="section-count" id="count-electronics">6 stories</span>
+      <span class="section-count" id="count-electronics">5 stories</span>
     </div>
     <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
-<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
 <button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
 <button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
-<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="arduino" style="--c:#00979d">Arduino</button>
+<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -260,98 +245,82 @@
     <section class="stories" data-section-stories="electronics">
       
     <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://blog.adafruit.com/2026-12-01/st-said-no-so-they-wrote-an-open-source-st-link-compatible-firmware/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/electronics-01-adafruit-placeholder.svg" alt="ST said no, so they wrote open-source ST-Link compatible firmware" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Adafruit Blog (STM32World)</span>
-          <a class="orig" href="https://blog.adafruit.com/2026-12-01/st-said-no-so-they-wrote-an-open-source-st-link-compatible-firmware/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-12-01/st-said-no-so-they-wrote-an-open-source-st-link-compatible-firmware/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-12-01/st-said-no-so-they-wrote-an-open-source-st-link-compatible-firmware/" target="_blank" rel="noopener">ST said no, so they wrote open-source ST-Link compatible firmware</a></h2>
-        <div class="story-summary"><p>STM32World released Hybridlink, open-source firmware for the Jolt Connect and Streamline Connect debug probes after ST declined to support them properly. One firmware build presents itself as an ST-Link/V2-1 so STM32CubeIDE treats it as a genuine ST debugger, and the same firmware switches over USB to a CMSIS-DAP probe for everything that isn&#x27;t STM32. Two debugger identities in one probe with a USB mode switch is exactly the kind of vendor-shaped hole open firmware exists to fill; if you debug STM32s, this is worth a $20 probe and an afternoon.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="other" data-tier-group="must" data-tier="essential">
-      <a class="thumb" href="https://m17project.org/2026-11-27/tcp-ip-over-the-air-with-linht/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/electronics-02-other-placeholder.svg" alt="TCP/IP over the air with LinHT: Doom-worthy packet radio at 162 km" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">M17 Project</span>
-          <a class="orig" href="https://m17project.org/2026-11-27/tcp-ip-over-the-air-with-linht/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50687515" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://m17project.org/2026-11-27/tcp-ip-over-the-air-with-linht/" target="_blank" rel="noopener">TCP/IP over the air with LinHT: Doom-worthy packet radio at 162 km</a></h2>
-        <div class="story-summary"><p>Three hams wanted to play Doom over their open-source LinHT SDR handhelds; six days later two laptops exchanged IP packets over a 161.7 km path between Brno and the Alps. The result is FART (Fast Amateur Radio Transport): a from-scratch CSMA-style MAC and modem on the SX1255 transceiver in the 70 cm band, thirteen modulation profiles across 25/110 kHz channels, exposed to Linux as an ordinary network interface. The daily build log — simulator, cable tests, 1 km on handheld antennas, then 160+ km — is a masterclass in what an open-source SDR stack buys you: a custom radio protocol in a week.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.adafruit.com/2026-12-01/a-portable-visible-light-spectrometer-built-with-an-stm32-and-a-tcd1304-ccd/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/electronics-03-adafruit-placeholder.svg" alt="A portable visible-light spectrometer on an STM32 and a TCD1304 CCD" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Adafruit Blog (Curious Scientist)</span>
-          <a class="orig" href="https://blog.adafruit.com/2026-12-01/a-portable-visible-light-spectrometer-built-with-an-stm32-and-a-tcd1304-ccd/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-12-01/a-portable-visible-light-spectrometer-built-with-an-stm32-and-a-tcd1304-ccd/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-12-01/a-portable-visible-light-spectrometer-built-with-an-stm32-and-a-tcd1304-ccd/" target="_blank" rel="noopener">A portable visible-light spectrometer on an STM32 and a TCD1304 CCD</a></h2>
-        <div class="story-summary"><p>Curious Scientist&#x27;s portable spectrometer feeds light through a fiber, diffracts it off a grating, and reads the wavelength-positioned spectrum on a TCD1304 linear CCD — the same sensor line that powered decades of cheap spectrophotometers — driven by an STM32 with onboard display. This is the bench instrument you can actually build: known sensor, known optical geometry, and the wavelength calibration that makes it a measuring instrument rather than a rainbow lamp.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.adafruit.com/2026-12-01/kitherm/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/electronics-04-adafruit-placeholder.svg" alt="KiTherm: open-source 3D thermal analysis for KiCad boards" loading="lazy">
+      <a class="thumb" href="https://blog.adafruit.com/2026-12-02/5-ghz-home-assistant-camera-prototype-with-esp32-p4-and-c5/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/electronics-01-adafruit-placeholder.svg" alt="A 5 GHz Home Assistant camera prototype on ESP32-P4 + ESP32-C5" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#7c3aed">Ad</span>
           <span class="by">Adafruit Blog</span>
-          <a class="orig" href="https://blog.adafruit.com/2026-12-01/kitherm/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-12-01/kitherm/" target="_blank" rel="noopener">Discuss ›</a>
+          <a class="orig" href="https://blog.adafruit.com/2026-12-02/5-ghz-home-assistant-camera-prototype-with-esp32-p4-and-c5/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-12-02/5-ghz-home-assistant-camera-prototype-with-esp32-p4-and-c5/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-12-02/5-ghz-home-assistant-camera-prototype-with-esp32-p4-and-c5/" target="_blank" rel="noopener">A 5 GHz Home Assistant camera prototype on ESP32-P4 + ESP32-C5</a></h2>
+        <div class="story-summary"><p>A working prototype streaming camera video over 5 GHz Wi-Fi from the new ESP32-C5 radio paired with the P4&#x27;s image pipeline, integrated as a Home Assistant device — the first generation of Espressif boards where an ESP camera can escape the 2.4 GHz congestion that makes every existing DIY camera fight for airtime. Worth studying for the board-to-board architecture (P4 for compute/sensor, C5 for the radio) if you&#x27;re planning any streaming or recording ESP32 build. The band that finally makes battery-saver + decent framerate coexist.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026-12-02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/electronics-02-adafruit-placeholder.svg" alt="Microcontrôland: a fictional country simulated by 7 ESP32 microcontrollers" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Adafruit Blog</span>
+          <a class="orig" href="https://blog.adafruit.com/2026-12-02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026-12-02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-12-01/kitherm/" target="_blank" rel="noopener">KiTherm: open-source 3D thermal analysis for KiCad boards</a></h2>
-        <div class="story-summary"><p>KiTherm reads copper pours, vias, and component geometry straight from KiCad design files and computes per-component board temperatures in 3D, exported from its author&#x27;s hand-rolled thermal script for a power-electronics design. Board-level thermal analysis normally means paying for Simcenter Flotherm or hand-waving from datasheet junction numbers, so a KiCad-native open-source path is a real gap filled — worth vetting against a board whose heat you already measured.</p></div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026-12-02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" target="_blank" rel="noopener">Microcontrôland: a fictional country simulated by 7 ESP32 microcontrollers</a></h2>
+        <div class="story-summary"><p>Seven ESP32s, each responsible for part of a fictional nation&#x27;s state — weather, economy, demographics, events — gossiping with each other and rendering the result in the real world. Distributed-systems design squeezed into hobby-scale hardware: how do you partition state, keep clocks honest, and make failure interesting when each node costs the price of a sandwich? A genuinely creative template for anyone who has wanted an excuse to make several ESP32s cooperate on something other than sensor logging.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="arduino" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://blog.arduino.cc/2026-12-02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/electronics-03-arduino-ventuno-q-now-runs-debian-first-public-b.jpg" alt="Arduino VENTUNO Q now runs Debian: first public beta" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#00979d">Ar</span>
+          <span class="by">Arduino Blog</span>
+          <a class="orig" href="https://blog.arduino.cc/2026-12-02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/" target="_blank" rel="noopener">Arduino ›</a><a class="discuss" href="https://blog.arduino.cc/2026-12-02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.arduino.cc/2026-12-02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/" target="_blank" rel="noopener">Arduino VENTUNO Q now runs Debian: first public beta</a></h2>
+        <div class="story-summary"><p>Arduino&#x27;s most powerful board — the x86-class VENTUNO Q — now boots the real Debian experience in public beta, completing the awkward adolescence every &#x27;SBC-ish microcontroller&#x27; goes through: the moment you stop pretending an SDK is enough and just give people apt. The post promises standard Debian tooling rather than a curated fork, which is the right call for a board aimed at Linux-native embedded work. Beta status means expect rough edges on peripherals, but this is the line where VENTUNO Q becomes a small PC instead of a fancy devkit.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026-12-01/a-3d-printed-microscope-stage-for-accurate-motion/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/electronics-05-a-3d-printed-microscope-stage-for-accurate-motio.jpg" alt="A 3D-printed microscope stage for accurate motion" loading="lazy">
+      <a class="thumb" href="https://hackaday.com/2026-12-02/midi-glove-makes-gestures-into-music/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/electronics-04-midi-glove-turns-gestures-into-music-sneaky-gest.jpg" alt="MIDI Glove turns gestures into music (Sneaky Gestures V2)" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Hackaday</span>
-          <a class="orig" href="https://hackaday.com/2026-12-01/a-3d-printed-microscope-stage-for-accurate-motion/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026-12-01/a-3d-printed-microscope-stage-for-accurate-motion/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">sneak-thief via Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026-12-02/midi-glove-makes-gestures-into-music/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026-12-02/midi-glove-makes-gestures-into-music/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026-12-01/a-3d-printed-microscope-stage-for-accurate-motion/" target="_blank" rel="noopener">A 3D-printed microscope stage for accurate motion</a></h2>
-        <div class="story-summary"><p>A precision XY microscope stage built from printed parts, off-the-shelf bearings, a NEMA 11 stepper, and an M3 lead screw through printed gears, with the carriage preloaded against the drive to kill backlash. The interesting content is exactly where printed-mechanics builds live: preload geometry, gear ratios that make M3 pitch fine enough at high magnification, and what printed teeth can and cannot hold. Reproducible for anyone whose microscopy sessions are mostly fighting the stage.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026-12-02/midi-glove-makes-gestures-into-music/" target="_blank" rel="noopener">MIDI Glove turns gestures into music (Sneaky Gestures V2)</a></h2>
+        <div class="story-summary"><p>A second-revision wearable that maps finger and hand gestures to MIDI control — bend sensing, IMU orientation, and presumably a lot of calibration — into an instrument that is deliberately unobtrusive. The v2 iteration is the interesting part: you get to see what the author changed after living with the first version&#x27;s latency and false-trigger problems, which is the honest loop most wearable-MIDI projects never show. Good practical reference on gesture-to-CC mapping if you&#x27;ve ever wanted to play a synth with your hands empty.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="electronics" data-source="nasa" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/electronics-06-nasa-open-sources-bridgerna-a-foundation-model-o.jpg" alt="NASA open-sources BridgeRNA, a foundation model of gene expression" loading="lazy">
+    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-251245/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/electronics-05-fraunhofer-igd-s-shape-dithering-makes-metal-3d-.jpg" alt="Fraunhofer IGD&#x27;s Shape Dithering makes metal 3D-printing simulations up to 100x faster" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#fc3d21">NA</span>
-          <span class="by">NASA Science</span>
-          <a class="orig" href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#14b8a6">3D</span>
+          <span class="by">3D Printing Industry</span>
+          <a class="orig" href="https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-251245/" target="_blank" rel="noopener">3D Print ›</a><a class="discuss" href="https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-251245/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" target="_blank" rel="noopener">NASA open-sources BridgeRNA, a foundation model of gene expression</a></h2>
-        <div class="story-summary"><p>NASA released BridgeRNA, an open-source foundation model trained on nearly a million human and mouse biological samples, now on Hugging Face with the full codebase on GitHub. Use cases span spaceflight physiology for astronauts, patient survival outcomes, gene-condition associations, and drug sensitivity across cancer types, with an interactive portal for sample-level exploration. A government lab shipping weights-plus-code into the open-weights ecosystem — rather than a closed API — is a quietly significant precedent for public-science AI.</p></div>
+        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-251245/" target="_blank" rel="noopener">Fraunhofer IGD's Shape Dithering makes metal 3D-printing simulations up to 100x faster</a></h2>
+        <div class="story-summary"><p>Demonstrated at Formnext 2026: a parameter-free geometry-processing method that attacks the staircase artifacts voxel-based print simulations choke on, letting the physics run on simplified geometry without the resolution that normally forces overnight compute. The demo part had half its surface smoothed by software alone, and the claimed speedups reach 100x for simulation pre-processing. If it holds outside the vendor demo, print-time simulation starts being something you run per build rather than per campaign — the usual unlock for metal AM qualification.</p></div>
       </div>
     </article>
     </section>
@@ -361,14 +330,15 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">The 1181 supernova&#x27;s zombie star sits dead center under strings of cosmic pearls, WWII&#x27;s Pykrete gets a bio-inspired sequel that absorbs 70x more energy than ice, and Roald Dahl — mourned this week alongside Michael Caine — was quietly a co-inventor of a lifesaving neurosurgical valve.</p>
+        <p class="section-summary">Gaia opens half its lifetime of data on two billion stars, Europa Clipper slingshots past Earth today, and biology keeps finding structures it didn&#x27;t know were missing.</p>
       </div>
-      <span class="section-count" id="count-interesting-news">6 stories</span>
+      <span class="section-count" id="count-interesting-news">5 stories</span>
     </div>
     <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
-<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
+<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="esa" style="--c:#4f8ef7">ESA</button>
 <button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
@@ -377,99 +347,83 @@
     </section>
     <section class="stories" data-section-stories="interesting-news">
       
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="essential">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261130004243.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/interesting-news-01-science-placeholder.svg" alt="A star exploded nearly 850 years ago — and somehow survived" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="esa" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/interesting-news-01-gaia-data-release-4-the-two-billion-star-map-of-.jpg" alt="Gaia Data Release 4: the two-billion-star map of the Milky Way, all at once" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Harvard &amp; Smithsonian / ISTA via ScienceDaily</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261130004243.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261130004243.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#4f8ef7">ESA</span>
+          <span class="by">ESA</span>
+          <a class="orig" href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener">ESA ›</a><a class="discuss" href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261130004243.htm" target="_blank" rel="noopener">A star exploded nearly 850 years ago — and somehow survived</a></h2>
-        <div class="story-summary"><p>Gemini North&#x27;s sharpest look yet at Pa 30 — the remnant of the 1181 supernova, one of only five pre-telescope supernovae with historical records in Japanese, Chinese, and Arabic — reveals its firework-like streaks are chains of gas knots, each over ten times wider than Neptune&#x27;s orbit, strung like pearls. At the center sits the &#x27;zombie star&#x27; that was not fully destroyed by the blast, positioned almost perfectly where theory says a surviving white dwarf from a rare helium-shell detonation belongs. A citizen scientist found the nebula in 2013; the pairing of a medieval sky event with its confirmed culprit is a decades-old astronomical mystery closing.</p></div>
+        <h2 class="story-title"><a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener">Gaia Data Release 4: the two-billion-star map of the Milky Way, all at once</a></h2>
+        <div class="story-summary"><p>ESA released half of Gaia&#x27;s entire 11-year dataset yesterday — its first principal data release — covering ~2 billion stars in 3D plus thousands of new exoplanet candidates, the largest dormant-black-hole census found via stellar wobble, the first direct 3D geometry of the Large Magellanic Cloud&#x27;s warped disc, and the biggest binary-star and asteroid-spectra catalogues ever. It is freely queryable from the Gaia archive and dwarfs all three previous releases combined. Expect a generation of follow-on astronomy papers to start from this file, and a lot of overnight textbook revisions.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/interesting-news-02-nasa-placeholder.svg" alt="Europa Clipper slingshots past Earth today on its way to a hidden ocean" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">NASA JPL</span>
+          <a class="orig" href="https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://science.nasa.gov/mission/europa-clipper/earth-flyby" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/" target="_blank" rel="noopener">Europa Clipper slingshots past Earth today on its way to a hidden ocean</a></h2>
+        <div class="story-summary"><p>Today (Dec 3) the largest deep-space orbiter NASA has built passes within ~2,000 miles of Earth — closer than most satellites but above the ISS — for the gravity assist that, combined with its 2025 Mars flyby, buys it the velocity to reach Jupiter by April 2030. All nine science instruments switch on during the pass to calibrate against a known world: Earth, the only ocean moon they&#x27;ll ever check their gear against before Europa. Closest approach is 3:14 pm EST west of Africa, and it&#x27;s observable with large hobby telescopes from southern Europe and Africa tonight.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261129014726.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/interesting-news-02-science-placeholder.svg" alt="A forgotten WWII invention inspires &#x27;super ice&#x27; that rivals concrete" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261128014301.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/interesting-news-03-science-placeholder.svg" alt="A new organelle: the microscopic &#x27;dragon ball&#x27; farming bacteria inside a deep-sea mollusk" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Hebrew University of Jerusalem via ScienceDaily</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261129014726.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261129014726.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">HKUST (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261128014301.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261128014301.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261129014726.htm" target="_blank" rel="noopener">A forgotten WWII invention inspires 'super ice' that rivals concrete</a></h2>
-        <div class="story-summary"><p>Project Pykrete — WWII&#x27;s absurd ice-plus-pulpwood composite that a carrier made of it nearly became — gets a serious sequel: BioPykrete, made by reinforcing ice with microscopic plant crystals (nanocellulose) and an engineered protein, published in Colloids and Surfaces B. It&#x27;s roughly 10x stronger than plain ice, absorbs about 70x more energy before breaking, and deforms before failing instead of shattering — crack-arrest mechanics borrowed from bone and nacre. Cold-climate construction material is the stated target, and the origin story (Habakkuk project, 1943) is half the fun.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261128014301.htm" target="_blank" rel="noopener">A new organelle: the microscopic 'dragon ball' farming bacteria inside a deep-sea mollusk</a></h2>
+        <div class="story-summary"><p>HKUST and collaborators found a previously unknown organelle — the dracosphera, nickname &#x27;dragon ball&#x27; — inside cells of Chaetoderma shenloong, a shell-less deep-sea mollusk buried in anoxic South China Sea mud: a 10-15µm sphere wrapped in 20+ membrane layers holding 1,000+ sulfur-eating bacteria per host cell, with no nucleus and no lysosomes. It is the first evidence an animal evolved a dedicated organelle purely to house bacterial partners, which makes it a live, intermediate replay of the endosymbiosis event that created mitochondria. Published in Nature Communications; the oxygen-management explanation is still a hypothesis the authors say needs physiological validation.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261128014244.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/interesting-news-03-science-placeholder.svg" alt="Early humans collected &#x27;strange stones&#x27; 500,000 years ago — scientists may know why" loading="lazy">
+      <a class="thumb" href="https://www.nature.com/articles/s41467-026-75689-z" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/interesting-news-04-the-narwhal-s-unicorn-horn-is-built-from-two-spi.png" alt="The narwhal&#x27;s &#x27;unicorn horn&#x27; is built from two spirals twisting in opposite directions" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Tel Aviv University via ScienceDaily</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261128014244.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261128014244.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Rodriguez-Palomo et al., Nature Communications</span>
+          <a class="orig" href="https://www.nature.com/articles/s41467-026-75689-z" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.nature.com/articles/s41467-026-75689-z" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261128014244.htm" target="_blank" rel="noopener">Early humans collected 'strange stones' 500,000 years ago — scientists may know why</a></h2>
-        <div class="story-summary"><p>Tel Aviv University researchers argue that colorful pebbles, fossils, and curated flint objects carried into Qesem Cave and other Israeli sites — with no practical use and no local origin — are 500,000-year-old keepsakes: objects kept to trigger personal memories. The synthesis spans archaeology, evolutionary theory, and neuroscience, and the stakes are the interior life of Homo erectus-era people: if collecting is that old, personal memory and identity have deep biological roots rather than being a recent cultural overlay. A rare, testable hypothesis about pre-symbolic cognition.</p></div>
+        <h2 class="story-title"><a href="https://www.nature.com/articles/s41467-026-75689-z" target="_blank" rel="noopener">The narwhal's 'unicorn horn' is built from two spirals twisting in opposite directions</a></h2>
+        <div class="story-summary"><p>Using three synchrotrons (SLS, MAX IV, ESRF), an international team mapped narwhal tusk structure from nanoscale collagen fibrils up to the meter-scale left-handed helix, and found the secret is a pair of opposing spirals: left-handed in the outer cementum, right-handed in the dentin beneath, intertwined like the strands of a rope. The counter-twist explains why the tusk grows straight when every other elongated tooth in nature curves, and mechanical tests suggest it resists torsion better than either single helix. A composite-materials lesson that materials groups will be copying, plus annual growth layers that may soon record the Arctic&#x27;s climate history.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="interesting-news" data-source="other" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/interesting-news-04-other-placeholder.svg" alt="Roald Dahl&#x27;s contribution to neurosurgery: the Wade-Dahl-Till valve" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026-11-261128014306.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-03/interesting-news-05-science-placeholder.svg" alt="DNA from 1,000-year-old melon seeds at a Song-dynasty port rewrites the fruit&#x27;s route into China" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">Acta Neurochirurgica (2011), via PMC</span>
-          <a class="orig" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50681678" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Washington University in St. Louis (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026-11-261128014306.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026-11-261128014306.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/" target="_blank" rel="noopener">Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till valve</a></h2>
-        <div class="story-summary"><p>With Michael Caine&#x27;s death this week filling tributes with 1960s-80s cinema, here is a stranger cultural footnote: Roald Dahl — with a colleague whose child died of hydrocephalus — co-invented the Wade-Dahl-Till valve in the early 1960s, a one-way silicone shunt that drains excess cerebrospinal fluid from children&#x27;s brains, and which was widely installed across the UK into the 1970s. Dahl&#x27;s testing anecdote (puncturing a goat&#x27;s bladder to simulate dura and getting chased by the farmer) is the writer of the BFG inventing a medical device that likely saved thousands of children, on a kitchen-table engineering budget. The Acta Neurochirurgica paper documents the whole improbable collaboration.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="other" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/interesting-news-05-two-million-gamers-just-helped-find-inflammatory.png" alt="Two million gamers just helped find inflammatory bowel disease bacteria" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">UC San Diego / McGill University</span>
-          <a class="orig" href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50720734" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank" rel="noopener">Two million gamers just helped find inflammatory bowel disease bacteria</a></h2>
-        <div class="story-summary"><p>UC San Diego and McGill trained an AI on citizen-science data from 20,000 Borderlands 3 players — solving RNA-folding puzzles inside the game — and identified two microbial signatures of inflammatory bowel disease, linking IBD progression to levels of Alistipes and Pseudoruminococcus bacteria in the gut. It is the first biomedical discovery routed through a commercial AAA game&#x27;s population, following the Foldit lineage, and it turns an existing entertainment habit into a data-collection instrument at a scale no lab recruitment could match. Follow-up mouse and human studies are now planned to confirm mechanism.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="other" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://hugo0.com/micromorts" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-02/interesting-news-06-micromorts-visualizing-your-actual-odds-of-dying.jpg" alt="Micromorts: visualizing your actual odds of dying from everyday activities" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">hugo0 via Hacker News</span>
-          <a class="orig" href="https://hugo0.com/micromorts" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50715275" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://hugo0.com/micromorts" target="_blank" rel="noopener">Micromorts: visualizing your actual odds of dying from everyday activities</a></h2>
-        <div class="story-summary"><p>An interactive visualization of the micromort — one-in-a-million chance of death — across everyday activities: the risk you take per mile driving, per skiing run, per skydive, relative to the baseline daily mortality of just being alive at your age. The framing traces to Ron Howard&#x27;s decision theory, and the visualization makes probability feel tangible in a way per-100,000 statistics never do: most things people fear are several orders of magnitude safer than things people don&#x27;t think about at all. A useful calibration tool that happens to be a nice dataviz.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026-11-261128014306.htm" target="_blank" rel="noopener">DNA from 1,000-year-old melon seeds at a Song-dynasty port rewrites the fruit's route into China</a></h2>
+        <div class="story-summary"><p>Waterlogged seeds from the 2024 excavation of Shuomen Gugang, a Song-dynasty port in Wenzhou, yielded enough ancient DNA (5.5x and 2.1x coverage) for WashU researchers to place medieval Chinese melons in the East Asian &#x27;agrestis&#x27; lineage with ancestors likely from South Asia — probably arriving via the southern Tea Horse Road, not the Silk Road. Genome-inferred traits say these were pale-fleshed, mildly sweet vegetables, not dessert fruit, and the jade-green flesh echoed the celadon ceramics shaped like melons that the same port exported: a rare case where aesthetic taste and crop selection may have reinforced each other. Published in PNAS; one of only a handful of crops with trait-resolved ancient DNA.</p></div>
       </div>
     </article>
     </section>
@@ -477,7 +431,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Wednesday, December 2, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Thursday, December 3, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
