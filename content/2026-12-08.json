@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-08",
+  "summary": "Practical local AI dominates: tiny from-scratch tool-use and ASR models, a study of how small agents handle tool-call failures, and roofline reality checks, while makers run LoRa across the Alps and NASA releases the Roman telescope's first images.",
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI",
+      "summary": "Small-model week: a 467M from-scratch tool-use model, a zero-drift 450M ASR fine-tune, and evidence on how sub-8B agents react to failed tool calls.",
+      "stories": [
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "hn",
+          "byline": "birep (gist)",
+          "discuss_url": "https://news.ycombinator.com/item?id=50783703",
+          "tier": "must-read",
+          "summary": "A widely shared checklist (1,100 points, ~350 comments) of user-interface anti-patterns in LLM products: streaming everything into a chat box, hiding the model's uncertainty, and design habits that make agents feel flaky even when the model is fine. It reads as a practical review guide for anyone building on top of models, and the discussion adds a year's worth of field experience on what actually annoys users."
+        },
+        {
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "hn",
+          "byline": "Tencent hy-math team",
+          "discuss_url": "https://news.ycombinator.com/item?id=50784883",
+          "tier": "must-read",
+          "summary": "Tencent's hy-math project describes what it takes to make open-weight models genuinely useful to working mathematicians: verified multi-step reasoning, reference handling, and evaluation against real research workflows rather than contest problems. It lands the same week as an anonymous Lean proof of resolution of singularities and DeepMind's formal-papers collection, so the discussion about machine-checked mathematics is unusually well-timed."
+        },
+        {
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "source": "hn",
+          "byline": "potluri",
+          "discuss_url": "https://news.ycombinator.com/item?id=50783316",
+          "tier": "notable",
+          "summary": "An argument, backed by the author's own day-to-day setup, that locally hosted models crossed the usefulness threshold for real work in 2026 — with the honest caveats about where cloud models still win. The 490-comment discussion is the more valuable half: practitioners compare hardware, quantizations, and the specific tasks where local now matches rented inference."
+        },
+        {
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "source": "hn",
+          "byline": "Vitalik Buterin",
+          "discuss_url": "https://news.ycombinator.com/item?id=50792109",
+          "tier": "recommended",
+          "summary": "A worked walkthrough of recent AI-assisted mathematics on a concrete example: a multiplication algorithm running below the classic n log n barrier, explained step by step with the AI's contribution separated from the verified result. A readable case study in what 'AI does math' currently means — machine-discovered constructions that humans still have to understand and check."
+        },
+        {
+          "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+          "url": "https://arxiv.org/abs/2612.08648v1",
+          "source": "arxiv",
+          "byline": "Mohammad Abdur Rafi Farhab",
+          "discuss_url": "https://arxiv.org/abs/2612.08648v1",
+          "tier": "must-read",
+          "summary": "Across 8,593 graded episodes with 15 open-weight models from 0.36B to 8B parameters, keeping a failed tool call and its error message in context made exact repetition more likely — even when resending was incorrect, and even when the error message explicitly said what to change. Six harness conditions that differ only in how failures are shown measurably change this behavior. Directly relevant to anyone building agent loops on small local models."
+        },
+        {
+          "title": "When FLOP-based Latency Rankings Reverse Across Accelerator Generations",
+          "url": "https://arxiv.org/abs/2612.08656v1",
+          "source": "arxiv",
+          "byline": "Goutham Ganesh Kumar et al.",
+          "discuss_url": "https://arxiv.org/abs/2612.08656v1",
+          "tier": "recommended",
+          "summary": "FLOP counts are the standard hardware-independent proxy for inference cost, but this roofline analysis shows a computable crossover point where two workloads with different FLOP counts swap latency rankings — and confirms it empirically on TPU v5p with dense versus bottleneck projections across seven token counts. A short, sharp reminder that arithmetic intensity, not operation count, decides what is fast on a given machine."
+        },
+        {
+          "title": "sculta: a 1.2 MB pure-Rust headless Blender for AI agents",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "source": "github",
+          "byline": "wrong-nebula (GitHub)",
+          "discuss_url": "https://github.com/wrong-nebula/sculta",
+          "tier": "must-read",
+          "summary": "A 12.9k-star rewrite of headless Blender as a 1.2 MB pure-Rust binary: 3D B-rep modeling engine, CLI, and MCP server aimed specifically at AI agents that need to construct and inspect geometry programmatically. Whether it can really replace Blender's kernel for CAD-style work is the open question, but the design goal — agents driving a tiny, scriptable modeling engine instead of a 3 GB GUI — is exactly where tooling is heading."
+        },
+        {
+          "title": "formal-papers: machine-checked formalizations in Lean 4",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "source": "github",
+          "byline": "Google DeepMind",
+          "discuss_url": "https://github.com/google-deepmind/formal-papers",
+          "tier": "notable",
+          "summary": "DeepMind's new open collection gathers machine-checked mathematical and computer-science formalizations written in Lean 4, with proofs that compile from scratch. It is a natural companion to this week's other mathematics news — an anonymous Lean proof of resolution of singularities and AI-found constructions — and a concrete resource for anyone wanting to see what formal verification of real papers looks like."
+        },
+        {
+          "title": "castrix-tooluse-1.0-500m: a from-scratch 467M tool-use model trained on a laptop GPU",
+          "url": "https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m",
+          "source": "other",
+          "byline": "Castrix (CastrixAI)",
+          "discuss_url": "https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m",
+          "tier": "must-read",
+          "summary": "A 467M-parameter decoder-only model trained entirely from scratch — 21.25B pretraining tokens plus a tool-heavy anneal — to decide when to call web search, calculator, Python, or document search, emitting a decision token and JSON tool call per step. It was trained in about a month on a single RTX 5070 Ti laptop GPU and loads as plain Qwen3ForCausalLM under Apache-2.0. The model card is honest that it knows few facts and is a research/demo artifact, but the pipeline is fully documented and reproducible."
+        },
+        {
+          "title": "Mubit-Cohere-Transcribe-2-Nano: 450M ASR with zero-drift vocabulary adaptation",
+          "url": "https://huggingface.co/MubitLabs/Mubit-Cohere-Transcribe-2-Nano-100Vocab-ZeroDrift",
+          "source": "other",
+          "byline": "Mubit Labs",
+          "discuss_url": "https://huggingface.co/MubitLabs/Mubit-Cohere-Transcribe-2-Nano-100Vocab-ZeroDrift",
+          "tier": "recommended",
+          "summary": "A standalone 450M fine-tune of Cohere's transcribe-2.0-nano that lifts exact recall of 100 out-of-vocabulary domain terms (drug names, infrastructure tools, hardware SKUs) from 11.5% to 81.0% on unseen voices, with domain WER dropping from 20.5% to 3.7%. The notable part is the zero-drift claim, backed by numbers: LibriSpeech WER moves only +0.09pp and word-timestamp alignment stays at exact parity, where a naive fine-tune collapses to 162% WER. Apache-2.0, no adapters required."
+        },
+        {
+          "title": "MOSS-TTS-Nano-100M fine-tuned for Somali and English zero-shot TTS",
+          "url": "https://huggingface.co/ayeeyokoris/MOSS-TTS-Nano-100M-SO-EN",
+          "source": "other",
+          "byline": "ayeeyokoris (MOSS-TTS-Nano fine-tune)",
+          "discuss_url": "https://huggingface.co/ayeeyokoris/MOSS-TTS-Nano-100M-SO-EN",
+          "tier": "notable",
+          "summary": "A 117M-parameter bilingual Somali/English zero-shot voice-cloning TTS model fine-tuned from OpenMOSS's MOSS-TTS-Nano, claiming faster-than-realtime generation on plain CPUs and 48 kHz stereo output from a 3–12 second reference clip. There are no published benchmarks on the card and it loads with trust_remote_code, so treat quality claims as unverified — but a 0.1B CPU-only TTS for a low-resource language is exactly the niche tiny models serve well."
+        }
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "Electronics",
+      "summary": "A proven 3 km LoRa link to an alpine hut, single-atom NMR on a bench probe, and a die-level look at the chip inside every quiet 3D printer.",
+      "stories": [
+        {
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "source": "other",
+          "byline": "Jakob Maier",
+          "discuss_url": "https://news.ycombinator.com/item?id=50793627",
+          "tier": "must-read",
+          "summary": "A solar-powered hut in the Austrian Alps gets sensor telemetry to a dashboard 3 km away with a 868 MHz EBYTE E32 module and an ESP32-C3 per node: a Python script over a digital elevation model verified line-of-sight before any hardware was bought, and ESP-NOW aggregates sensors at the hut before the LoRa hop to a Wi-Fi-connected node publishing to MQTT. Both nodes worked from inside, near windows, through cloud — the write-up is an honest work-in-progress with the path-profile method being the reusable part."
+        },
+        {
+          "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+          "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
+          "source": "hackaday",
+          "byline": "Hackaday",
+          "discuss_url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
+          "tier": "notable",
+          "summary": "NMR usually means averaging over moles of spins, but this coverage walks through sensing and manipulating the nuclear spin of a single atom using a local probe, and what the technique makes measurable that bulk NMR cannot. A good bridge between quantum-sensing research and the kind of instrumentation a determined lab — or ambitious home lab — can reason about."
+        },
+        {
+          "title": "Cursed circuits: an incandescent gain control",
+          "url": "https://blog.adafruit.com/2026/12/07/cursed-circuits-an-incandescent-gain-control/",
+          "source": "adafruit",
+          "byline": "lcamtuf (coredump.cx, via Adafruit)",
+          "discuss_url": "https://blog.adafruit.com/2026/12/07/cursed-circuits-an-incandescent-gain-control/",
+          "tier": "notable",
+          "summary": "A miniature incandescent bulb works as an automatic gain control because a tungsten filament's resistance climbs with current — measured around 5 ohms cold and much higher hot — so the lamp silently limits signal swings with nothing but its own thermal time constant. The write-up includes the actual measurements, and the trick explains a family of vintage compressor circuits with refreshingly few parts."
+        },
+        {
+          "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
+          "url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
+          "source": "hackaday",
+          "byline": "Hackaday",
+          "discuss_url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
+          "tier": "notable",
+          "summary": "Scaling quadcopters down to insect size hits hard physics on propeller efficiency, so this flapping-wing build takes the other route and still carries its battery and electronics at roughly a paperclip's weight. The write-up covers the actuator and power trade-offs that dominate at this scale, which are the same ones any micro-drone designer fights."
+        },
+        {
+          "title": "TMC2208 stepper controller: a quick look at the silicon",
+          "url": "https://blog.adafruit.com/2026/12/07/tmc2208-stepper-motor-controller-quick-look-at-the-silicon/",
+          "source": "adafruit",
+          "byline": "electronupdate (via Adafruit)",
+          "discuss_url": "https://blog.adafruit.com/2026/12/07/tmc2208-stepper-motor-controller-quick-look-at-the-silicon/",
+          "tier": "notable",
+          "summary": "A die-level teardown video of the Trinamic TMC2208 — the chip behind the near-silent stepper drivers in most 3D printers — showing what actually fits on the silicon and walking through what it takes to drive a stepper from it. A rare look inside the part every silent printer depends on."
+        },
+        {
+          "title": "Open-source firmware for MediaTek MT7601U USB WiFi cards",
+          "url": "https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/",
+          "source": "adafruit",
+          "byline": "matik (open-mt7601u-fw, via Adafruit)",
+          "discuss_url": "https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/",
+          "tier": "notable",
+          "summary": "open-mt7601u-fw replaces the closed blob on cheap MT7601U USB WiFi adapters: the firmware handles startup, USB transfers, and radio calibration while the in-kernel Linux driver keeps association, channel selection, and rate control. Built with GCC for the Andes NDS32 core, it is a complete, auditable firmware for hardware that ships by the million — a meaningful addition to the short list of open WiFi firmware."
+        }
+      ]
+    },
+    {
+      "id": "interesting-news",
+      "title": "Interesting News",
+      "summary": "NASA's Roman telescope releases its first images, a large study links long-term melatonin to heart risk, and gorillas are caught building a living ladder.",
+      "stories": [
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "source": "nasa",
+          "byline": "NASA",
+          "discuss_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "tier": "must-read",
+          "summary": "NASA unveiled Roman's first images at the American Geophysical Union meeting on December 7: seven views including a billion-pixel mosaic of the Carina Nebula assembled in nine hours, the Milky Way's galactic heart, and — the technical standout — the Coronagraph Instrument suppressing nearly all glare from the nearby star Beta Carinae. The release also proves the technologies Roman will use to directly image planets outside our solar system."
+        },
+        {
+          "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+          "source": "science",
+          "byline": "American Heart Association (via ScienceDaily)",
+          "discuss_url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+          "tier": "must-read",
+          "summary": "In a preliminary study of more than 130,000 adults with chronic insomnia presented at the American Heart Association's Scientific Sessions, people with a year or more of documented melatonin use showed roughly 90% higher risk of heart failure over five years, plus higher hospitalization and all-cause mortality rates. The authors are careful that association is not causation — insomnia itself, and confounding by prescription patterns, remain live alternatives — but the finding is a real challenge to melatonin's 'harmless' reputation."
+        },
+        {
+          "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+          "source": "science",
+          "byline": "ScienceDaily",
+          "discuss_url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+          "tier": "notable",
+          "summary": "Combining atmospheric observations with interior models, an international team finds Neptune's deep atmosphere is significantly richer in oxygen than Uranus's — a chemical asymmetry suggesting the two ice giants did not form from the same reservoir of material. It complicates the tidy 'twin ice giants' picture and constrains where in the early solar system each planet actually assembled."
+        },
+        {
+          "title": "Two gorillas form an ingenious 'living ladder' to outsmart an electric fence",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261130075010.htm",
+          "source": "science",
+          "byline": "Tel Aviv University (via ScienceDaily; Primates)",
+          "discuss_url": "https://www.sciencedaily.com/releases/2026/12/261130075010.htm",
+          "tier": "notable",
+          "summary": "Researchers documented three separate incidents (2021, 2024, 2025) at Ramat Gan Safari where two adult female gorillas — half-sisters Amelia and Lisha — took stable, repeated roles in a 'living ladder': one braced as a platform while the other climbed her back to reach vegetation neither could get alone, published in Primates. The striking detail is that the pair rarely show close social bonds and do not reliably share the reward, making it a rare case of spontaneous role-differentiated cooperation between unrelated-ish gorillas."
+        },
+        {
+          "title": "Scientists discover fish from the 1800s still swimming in an American river",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+          "source": "science",
+          "byline": "ScienceDaily",
+          "discuss_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+          "tier": "notable",
+          "summary": "Blue suckers in Montana's Missouri River can live past 130 years, making them among North America's longest-lived vertebrates — some alive today hatched before the automobile. The catch is that such longevity can mask collapse: the same aging structure that lets old-timers linger may be concealing decades of failed reproduction, a pattern seen in other long-lived river fish."
+        },
+        {
+          "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+          "source": "science",
+          "byline": "Columbia University (via ScienceDaily)",
+          "discuss_url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+          "tier": "recommended",
+          "summary": "Columbia researchers report trapping electron waves inside a metal for the first time: despite countless available escape paths, the waves interfere destructively and stay confined, confirming a nearly century-old quantum prediction previously demonstrated only with light. Controlling electrons this way opens a route to manipulating conduction in metals that doesn't rely on band structure."
+        }
+      ]
+    }
+  ]
+}
