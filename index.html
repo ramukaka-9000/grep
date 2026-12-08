@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Monday, December 7, 2026</title>
+<title>grep · Tuesday, December 8, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-07.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-08.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-12-06.html">‹ Prev</a>
-    <span class="edition-pill">Monday, December 7, 2026 · <span id="count">21</span> stories</span>
+    <a class="navlink" href="2026-12-07.html">‹ Prev</a>
+    <span class="edition-pill">Tuesday, December 8, 2026 · <span id="count">23</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -31,7 +31,7 @@
 <main>
   
   <nav class="section-nav" aria-label="Sections">
-    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">9</span></a>
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">11</span></a>
 <a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">6</span></a>
 <a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">6</span></a>
   </nav>
@@ -41,15 +41,17 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">A joint lab statement on AI-found crypto flaws anchors a batch focused on benchmark honesty, retrieval failure modes, and what fits on tiny local hardware.</p>
+        <p class="section-summary">Small-model week: a 467M from-scratch tool-use model, a zero-drift 450M ASR fine-tune, and evidence on how sub-8B agents react to failed tool calls.</p>
       </div>
-      <span class="section-count" id="count-ai">9 stories</span>
+      <span class="section-count" id="count-ai">11 stories</span>
     </div>
     <section class="filters" data-section-filters="ai" aria-label="AI filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
 <button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
 <button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
+<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -57,147 +59,179 @@
     </section>
     <section class="stories" data-section-stories="ai">
       
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="essential">
-      <a class="thumb" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-01-anthropic-and-openai-issue-joint-statement-on-ai.jpg" alt="Anthropic and OpenAI issue joint statement on AI-found cryptography weaknesses" loading="lazy">
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-01-llm-ui-smells-and-how-to-avoid-them.png" alt="LLM UI smells and how to avoid them" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Anthropic &amp; OpenAI</span>
-          <a class="orig" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50775641" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">birep (gist)</span>
+          <a class="orig" href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50783703" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic and OpenAI issue joint statement on AI-found cryptography weaknesses</a></h2>
-        <div class="story-summary"><p>Researchers at both labs separately found weaknesses in widely deployed cryptography while testing unreleased models, reported them to the US government, and tied their statement to the NSA&#x27;s December 2 post-quantum advisory. The flaws are in the underlying mathematics, not the new NIST post-quantum standards, and both labs are accelerating their own migrations to the first half of 2027. It is a rare public signal that AI-assisted cryptanalysis has moved from benchmark to disclosed real-world findings.</p></div>
+        <h2 class="story-title"><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noopener">LLM UI smells and how to avoid them</a></h2>
+        <div class="story-summary"><p>A widely shared checklist (1,100 points, ~350 comments) of user-interface anti-patterns in LLM products: streaming everything into a chat box, hiding the model&#x27;s uncertainty, and design habits that make agents feel flaky even when the model is fine. It reads as a practical review guide for anyone building on top of models, and the discussion adds a year&#x27;s worth of field experience on what actually annoys users.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-02-the-bitter-lesson-for-agent-memory.png" alt="The bitter lesson for agent memory" loading="lazy">
+      <a class="thumb" href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-02-hn-placeholder.svg" alt="Making open-source models reliable research assistants for mathematicians" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Arjun Kumar (Hatchery)</span>
-          <a class="orig" href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50779419" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Tencent hy-math team</span>
+          <a class="orig" href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50784883" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The bitter lesson for agent memory</a></h2>
-        <div class="story-summary"><p>Instead of compressing an agent&#x27;s past into elaborate summaries, the proposal lets the agent run SQL queries and search over an immutable event log, deferring compression until a question is asked. The author reports matching or beating specialised memory systems on all major memory benchmarks, with the gap widening as model intelligence increases. The useful design question is how much of the result comes from retaining raw history versus the particular retrieval hierarchy.</p></div>
+        <h2 class="story-title"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener">Making open-source models reliable research assistants for mathematicians</a></h2>
+        <div class="story-summary"><p>Tencent&#x27;s hy-math project describes what it takes to make open-weight models genuinely useful to working mathematicians: verified multi-step reasoning, reference handling, and evaluation against real research workflows rather than contest problems. It lands the same week as an anonymous Lean proof of resolution of singularities and DeepMind&#x27;s formal-papers collection, so the discussion about machine-checked mathematics is unusually well-timed.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.potluria.com/blog/local-models-are-good-enough-now" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-03-hn-placeholder.svg" alt="Local models are good enough now" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">potluri</span>
+          <a class="orig" href="https://www.potluria.com/blog/local-models-are-good-enough-now" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50783316" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.potluria.com/blog/local-models-are-good-enough-now" target="_blank" rel="noopener">Local models are good enough now</a></h2>
+        <div class="story-summary"><p>An argument, backed by the author&#x27;s own day-to-day setup, that locally hosted models crossed the usefulness threshold for real work in 2026 — with the honest caveats about where cloud models still win. The 490-comment discussion is the more valuable half: practitioners compare hardware, quantizations, and the specific tasks where local now matches rented inference.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://tornikeo.com/your-attention-costs-100k/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-03-joint-hn-discussion-your-attention-costs-100k.png" alt="Joint HN discussion: your attention costs $100k" loading="lazy">
+      <a class="thumb" href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-04-hn-placeholder.svg" alt="What AI math is like: a look into the sub-n-log-n multiplication algorithm" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Tornike O. (tornikeo)</span>
-          <a class="orig" href="https://tornikeo.com/your-attention-costs-100k/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50772169" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Vitalik Buterin</span>
+          <a class="orig" href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50792109" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank" rel="noopener">Joint HN discussion: your attention costs $100k</a></h2>
-        <div class="story-summary"><p>A widely shared essay (1,238 points, ~490 comments) puts a dollar figure on what concentrated attention actually costs, arguing that scarce human attention—rather than compute or data—is the real bottleneck in high-stakes work. The discussion ranges from founder and researcher workflows to how AI assistants change the economics of attention. Worth reading less for the exact number than for the framing of attention as the resource to budget.</p></div>
+        <h2 class="story-title"><a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" target="_blank" rel="noopener">What AI math is like: a look into the sub-n-log-n multiplication algorithm</a></h2>
+        <div class="story-summary"><p>A worked walkthrough of recent AI-assisted mathematics on a concrete example: a multiplication algorithm running below the classic n log n barrier, explained step by step with the AI&#x27;s contribution separated from the verified result. A readable case study in what &#x27;AI does math&#x27; currently means — machine-discovered constructions that humans still have to understand and check.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://arxiv.org/abs/2612.06911v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-04-arxiv-placeholder.svg" alt="What are we actually measuring? A harness sensitivity audit for agent benchmarks" loading="lazy">
+      <a class="thumb" href="https://arxiv.org/abs/2612.08648v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-05-arxiv-placeholder.svg" alt="Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Rohith Nama, Sai Muralidhar Jayanti, Mohammad Rostami, Rahul Nama, and Subhrangshu Nandi</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.06911v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.06911v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Mohammad Abdur Rafi Farhab</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.08648v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.08648v1" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.06911v1" target="_blank" rel="noopener">What are we actually measuring? A harness sensitivity audit for agent benchmarks</a></h2>
-        <div class="story-summary"><p>Agent benchmark scores are usually read as properties of a model, but they are also properties of the harness around it. This protocol changes one harness setting at a time—19 changes in seven categories, covering retries, grounding, verification, and recovery—and counts a change only if it moves task success beyond rerun noise. It is a reusable audit for deciding whether a reported agent gain is the model or the scaffolding.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.08648v1" target="_blank" rel="noopener">Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails</a></h2>
+        <div class="story-summary"><p>Across 8,593 graded episodes with 15 open-weight models from 0.36B to 8B parameters, keeping a failed tool call and its error message in context made exact repetition more likely — even when resending was incorrect, and even when the error message explicitly said what to change. Six harness conditions that differ only in how failures are shown measurably change this behavior. Directly relevant to anyone building agent loops on small local models.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://arxiv.org/abs/2612.06892v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-05-arxiv-placeholder.svg" alt="Reranking misses the bridge: diagnosing multi-hop RAG failures" loading="lazy">
+      <a class="thumb" href="https://arxiv.org/abs/2612.08656v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-06-arxiv-placeholder.svg" alt="When FLOP-based Latency Rankings Reverse Across Accelerator Generations" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Jeewoo Yoon, Seong Choi, and Jinyoung Han (AAAI 2027)</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.06892v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.06892v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Goutham Ganesh Kumar et al.</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.08656v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.08656v1" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.06892v1" target="_blank" rel="noopener">Reranking misses the bridge: diagnosing multi-hop RAG failures</a></h2>
-        <div class="story-summary"><p>Standard cross-encoder and listwise LLM rerankers can be unstable or even harmful on multi-hop retrieval, and this paper traces why: a later-hop gold passage is relevant to an intermediate bridge entity rather than to the query surface, so relevance-based scoring demotes or drops evidence that was already in the pool. The diagnosis is confirmed causally with an oracle, and a grounded-bridge reranking fix is proposed. Directly actionable for anyone tuning RAG pipelines that chain evidence.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.08656v1" target="_blank" rel="noopener">When FLOP-based Latency Rankings Reverse Across Accelerator Generations</a></h2>
+        <div class="story-summary"><p>FLOP counts are the standard hardware-independent proxy for inference cost, but this roofline analysis shows a computable crossover point where two workloads with different FLOP counts swap latency rankings — and confirms it empirically on TPU v5p with dense versus bottleneck projections across seven token counts. A short, sharp reminder that arithmetic intensity, not operation count, decides what is fast on a given machine.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://cactuscompute.com/blog/mirage" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-06-hn-placeholder.svg" alt="Mirage: VLM, OCR, detection, segmentation, and decisions in 22 MB" loading="lazy">
+    <article class="story" data-section="ai" data-source="github" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-07-sculta-a-1-2-mb-pure-rust-headless-blender-for-a.png" alt="sculta: a 1.2 MB pure-Rust headless Blender for AI agents" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Cactus Compute (Henry Ndubuaku et al.)</span>
-          <a class="orig" href="https://cactuscompute.com/blog/mirage" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50785139" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">wrong-nebula (GitHub)</span>
+          <a class="orig" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://cactuscompute.com/blog/mirage" target="_blank" rel="noopener">Mirage: VLM, OCR, detection, segmentation, and decisions in 22 MB</a></h2>
-        <div class="story-summary"><p>A 51.3M-parameter vision model, released at about 22 MB in 2-bit quantization, performs scene description, object detection, Latin-script OCR, segmentation masks, spatial relations, and structured-decision outputs in a single pass—about 74 ms on a phone NPU. It runs locally in the browser with a live sandbox, with weights and engine binaries on Hugging Face and GitHub. A concrete demonstration of how much perception fits on consumer and edge hardware in 2026.</p></div>
+        <h2 class="story-title"><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">sculta: a 1.2 MB pure-Rust headless Blender for AI agents</a></h2>
+        <div class="story-summary"><p>A 12.9k-star rewrite of headless Blender as a 1.2 MB pure-Rust binary: 3D B-rep modeling engine, CLI, and MCP server aimed specifically at AI agents that need to construct and inspect geometry programmatically. Whether it can really replace Blender&#x27;s kernel for CAD-style work is the open question, but the design goal — agents driving a tiny, scriptable modeling engine instead of a 3 GB GUI — is exactly where tooling is heading.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://vectoral.com/blog/llm-honeypot-network" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-07-learnings-from-running-an-llm-honeypot-network.png" alt="Learnings from running an LLM honeypot network" loading="lazy">
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-08-formal-papers-machine-checked-formalizations-in-.png" alt="formal-papers: machine-checked formalizations in Lean 4" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Vectoral</span>
-          <a class="orig" href="https://vectoral.com/blog/llm-honeypot-network" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50787125" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">Google DeepMind</span>
+          <a class="orig" href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://vectoral.com/blog/llm-honeypot-network" target="_blank" rel="noopener">Learnings from running an LLM honeypot network</a></h2>
-        <div class="story-summary"><p>Decoy LiteLLM, vLLM, and Ollama servers configured to look like open inference drew 426,832 requests from 11,312 IPs in four weeks, with the first malicious request arriving within five hours. Only about 6% of addresses actually prompted a model; three quarters of traffic was inventory probing and 7.5% hunted for secrets like .env and cloud credentials. Useful empirical grounding for anyone exposing model endpoints, by choice or by accident.</p></div>
+        <h2 class="story-title"><a href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">formal-papers: machine-checked formalizations in Lean 4</a></h2>
+        <div class="story-summary"><p>DeepMind&#x27;s new open collection gathers machine-checked mathematical and computer-science formalizations written in Lean 4, with proofs that compile from scratch. It is a natural companion to this week&#x27;s other mathematics news — an anonymous Lean proof of resolution of singularities and AI-found constructions — and a concrete resource for anyone wanting to see what formal verification of real papers looks like.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://ecdlp.live/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-08-how-fast-can-you-break-an-elliptic-curve.png" alt="How fast can you break an elliptic curve?" loading="lazy">
+    <article class="story" data-section="ai" data-source="other" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-09-castrix-tooluse-1-0-500m-a-from-scratch-467m-too.png" alt="castrix-tooluse-1.0-500m: a from-scratch 467M tool-use model trained on a laptop GPU" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">grittygrease (ecdlp.live)</span>
-          <a class="orig" href="https://ecdlp.live/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50785772" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="src-tag" style="--c:#22d3ee">WB</span>
+          <span class="by">Castrix (CastrixAI)</span>
+          <a class="orig" href="https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://ecdlp.live/" target="_blank" rel="noopener">How fast can you break an elliptic curve?</a></h2>
-        <div class="story-summary"><p>A live ECDLP speedrun leaderboard runs rolling 24-hour challenges across a ladder of curves, from 36-bit warm-ups solvable in-browser to retired NIST TLS curves and the production Ed25519/P-256 line at 2^126–2^128 operations. Verified solution times are published per rung, making concrete what &#x27;hard&#x27; means in elliptic-curve terms. A hands-on companion to this week&#x27;s cryptography discussion between the AI labs.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/CastrixAI/castrix-tooluse-1.0-500m" target="_blank" rel="noopener">castrix-tooluse-1.0-500m: a from-scratch 467M tool-use model trained on a laptop GPU</a></h2>
+        <div class="story-summary"><p>A 467M-parameter decoder-only model trained entirely from scratch — 21.25B pretraining tokens plus a tool-heavy anneal — to decide when to call web search, calculator, Python, or document search, emitting a decision token and JSON tool call per step. It was trained in about a month on a single RTX 5070 Ti laptop GPU and loads as plain Qwen3ForCausalLM under Apache-2.0. The model card is honest that it knows few facts and is a research/demo artifact, but the pipeline is fully documented and reproducible.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://arxiv.org/abs/2612.07455v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/ai-09-arxiv-placeholder.svg" alt="Verified experience and shared skills for self-evolving coding agents" loading="lazy">
+    <article class="story" data-section="ai" data-source="other" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/MubitLabs/Mubit-Cohere-Transcribe-2-Nano-100Vocab-ZeroDrift" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-10-mubit-cohere-transcribe-2-nano-450m-asr-with-zer.png" alt="Mubit-Cohere-Transcribe-2-Nano: 450M ASR with zero-drift vocabulary adaptation" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Guangyuan Wang, Wei Deng, Langlin Wan, Yinling Zhang, and Shilong Liu</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.07455v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.07455v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#22d3ee">WB</span>
+          <span class="by">Mubit Labs</span>
+          <a class="orig" href="https://huggingface.co/MubitLabs/Mubit-Cohere-Transcribe-2-Nano-100Vocab-ZeroDrift" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://huggingface.co/MubitLabs/Mubit-Cohere-Transcribe-2-Nano-100Vocab-ZeroDrift" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.07455v1" target="_blank" rel="noopener">Verified experience and shared skills for self-evolving coding agents</a></h2>
-        <div class="story-summary"><p>The S-Code harness turns an agent&#x27;s verified repairs into short reusable &#x27;Experiences&#x27; that persist across sessions while model weights stay fixed, admitting a lesson only after a failing check passes and a review approval. Published skills reach other agents once two independent evaluators report qualifying results. On recurring coding and terminal tasks this raised success rates by roughly 10–12 percentage points over no memory—an engineering template for cross-session agent learning.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/MubitLabs/Mubit-Cohere-Transcribe-2-Nano-100Vocab-ZeroDrift" target="_blank" rel="noopener">Mubit-Cohere-Transcribe-2-Nano: 450M ASR with zero-drift vocabulary adaptation</a></h2>
+        <div class="story-summary"><p>A standalone 450M fine-tune of Cohere&#x27;s transcribe-2.0-nano that lifts exact recall of 100 out-of-vocabulary domain terms (drug names, infrastructure tools, hardware SKUs) from 11.5% to 81.0% on unseen voices, with domain WER dropping from 20.5% to 3.7%. The notable part is the zero-drift claim, backed by numbers: LibriSpeech WER moves only +0.09pp and word-timestamp alignment stays at exact parity, where a naive fine-tune collapses to 162% WER. Apache-2.0, no adapters required.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="other" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://huggingface.co/ayeeyokoris/MOSS-TTS-Nano-100M-SO-EN" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/ai-11-moss-tts-nano-100m-fine-tuned-for-somali-and-eng.png" alt="MOSS-TTS-Nano-100M fine-tuned for Somali and English zero-shot TTS" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#22d3ee">WB</span>
+          <span class="by">ayeeyokoris (MOSS-TTS-Nano fine-tune)</span>
+          <a class="orig" href="https://huggingface.co/ayeeyokoris/MOSS-TTS-Nano-100M-SO-EN" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://huggingface.co/ayeeyokoris/MOSS-TTS-Nano-100M-SO-EN" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/ayeeyokoris/MOSS-TTS-Nano-100M-SO-EN" target="_blank" rel="noopener">MOSS-TTS-Nano-100M fine-tuned for Somali and English zero-shot TTS</a></h2>
+        <div class="story-summary"><p>A 117M-parameter bilingual Somali/English zero-shot voice-cloning TTS model fine-tuned from OpenMOSS&#x27;s MOSS-TTS-Nano, claiming faster-than-realtime generation on plain CPUs and 48 kHz stereo output from a 3–12 second reference clip. There are no published benchmarks on the card and it loads with trust_remote_code, so treat quality claims as unverified — but a 0.1B CPU-only TTS for a low-resource language is exactly the niche tiny models serve well.</p></div>
       </div>
     </article>
     </section>
@@ -207,7 +241,7 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">Home-lab infrared optics, a mainline-Linux stereo-camera SBC, and measured power work on e-paper lead this week&#x27;s builds.</p>
+        <p class="section-summary">A proven 3 km LoRa link to an alpine hut, single-atom NMR on a bench probe, and a die-level look at the chip inside every quiet 3D printer.</p>
       </div>
       <span class="section-count" id="count-electronics">6 stories</span>
     </div>
@@ -224,99 +258,99 @@
     </section>
     <section class="stories" data-section-stories="electronics">
       
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/electronics-01-making-thermal-optics-from-sulfur-in-the-home-la.png" alt="Making thermal optics from sulfur in the home lab" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Hackaday (Tom, Extractions&amp;Ire)</span>
-          <a class="orig" href="https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/" target="_blank" rel="noopener">Making thermal optics from sulfur in the home lab</a></h2>
-        <div class="story-summary"><p>Thermal-camera lenses are the hard part: glass absorbs thermal infrared, germanium is expensive, and zinc selenide is toxic and hard to machine. This build synthesizes a sulfur-rich polymer via inverse vulcanization—a viscous liquid that cures into a lens—in a home lab, with published research grounding for mid- and long-wave IR transparency. A rare case where an exotic optical material becomes a reproducible kitchen-lab process.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="other" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/electronics-02-cubie-a7z-v2-boots-mainline-linux-7-1-with-dual-.jpg" alt="Cubie A7Z v2 boots mainline Linux 7.1 with dual 4-lane cameras" loading="lazy">
+    <article class="story" data-section="electronics" data-source="other" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/electronics-01-no-internet-no-problem-lora-for-an-off-grid-alpi.webp" alt="No Internet, No Problem: LoRa for an Off-Grid Alpine Hut" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">Tim Michals (All Things Embedded)</span>
-          <a class="orig" href="http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50791223" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="by">Jakob Maier</span>
+          <a class="orig" href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50793627" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html" target="_blank" rel="noopener">Cubie A7Z v2 boots mainline Linux 7.1 with dual 4-lane cameras</a></h2>
-        <div class="story-summary"><p>A bench bring-up of the Raspberry Pi Zero-sized Radxa Cubie A7Z v2 on mainline Linux 7.1 PREEMPT_RT: octa-core Allwinner A733, 3 TOPS NPU, and a second 4-lane MIPI CSI-2 connector that turns the board into a native stereo-camera edge-AI platform. The write-up publishes device trees, camera overlays, and a unified image, documenting board-ID auto-detection and what it took to get the ISP and cameras working upstream. A solid, reproducible reference for low-cost edge-AI vision work.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.adafruit.com/2026/12/04/anatomy-of-a-counterfeit-adventures-in-fake-microsd-cards/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/electronics-03-adafruit-placeholder.svg" alt="Anatomy of a counterfeit: adventures in fake microSD cards" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Adafruit (crowsolutions.io teardown)</span>
-          <a class="orig" href="https://blog.adafruit.com/2026/12/04/anatomy-of-a-counterfeit-adventures-in-fake-microsd-cards/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/04/anatomy-of-a-counterfeit-adventures-in-fake-microsd-cards/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/04/anatomy-of-a-counterfeit-adventures-in-fake-microsd-cards/" target="_blank" rel="noopener">Anatomy of a counterfeit: adventures in fake microSD cards</a></h2>
-        <div class="story-summary"><p>A 1 TB microSD bundled with an MP3 player turns out to be a careful forgery: the blister packaging clones SanDisk Ultra fonts and fine print, the UPC belongs to a 32 GB card, and teardown shows how the counterfeit is built. The write-up details the verification steps—capacity testing, controller inspection, packaging forensics—that any buyer can repeat. Practical consumer-hardware sleuthing with lessons for sourcing storage.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://blog.adafruit.com/2026/12/04/can-30-fps-e-paper-still-be-power-efficient/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/electronics-04-adafruit-placeholder.svg" alt="Can 30 FPS e-paper still be power efficient?" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Adafruit (Bo Made It / InkBoy)</span>
-          <a class="orig" href="https://blog.adafruit.com/2026/12/04/can-30-fps-e-paper-still-be-power-efficient/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/04/can-30-fps-e-paper-still-be-power-efficient/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/04/can-30-fps-e-paper-still-be-power-efficient/" target="_blank" rel="noopener">Can 30 FPS e-paper still be power efficient?</a></h2>
-        <div class="story-summary"><p>The InkBoy project drives e-paper at 30 FPS—enough for Game Boy games and video—with the driver and emulator published on GitHub. The interesting part is the measured power work: sleeping the processor beat running it slower, button polling at 100 Hz and an audio chip were the real drains, and every AI-assisted code change was verified on the board with a power monitor. A measured, systems-level answer to whether fast e-paper must burn battery.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/electronics-05-adafruit-placeholder.svg" alt="A pocket-sized AI voice assistant on the ESP32-C3" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Adafruit (Huy Vector, HVT Lab)</span>
-          <a class="orig" href="https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/" target="_blank" rel="noopener">A pocket-sized AI voice assistant on the ESP32-C3</a></h2>
-        <div class="story-summary"><p>A two-finger-sized talking assistant built around an ESP32-C3 with an OLED face, microphone, speaker, and rechargeable battery, set up through the open-source Xiaozhi ESP32 chatbot project with server-side speech processing. It is a compact, repeatable recipe for local-first voice hardware using parts most makers already own, and the open-source stack means the assistant&#x27;s personality and behavior are fully under your control.</p></div>
+        <h2 class="story-title"><a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" target="_blank" rel="noopener">No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</a></h2>
+        <div class="story-summary"><p>A solar-powered hut in the Austrian Alps gets sensor telemetry to a dashboard 3 km away with a 868 MHz EBYTE E32 module and an ESP32-C3 per node: a Python script over a digital elevation model verified line-of-sight before any hardware was bought, and ESP-NOW aggregates sensors at the hut before the LoRa hop to a Wi-Fi-connected node publishing to MQTT. Both nodes worked from inside, near windows, through cloud — the write-up is an honest work-in-progress with the path-profile method being the reusable part.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/electronics-06-open-firmware-for-miniware-soldering-gear.jpg" alt="Open firmware for Miniware soldering gear" loading="lazy">
+      <a class="thumb" href="https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/electronics-02-single-atom-nuclear-magnetic-resonance-with-a-lo.jpg" alt="Single Atom Nuclear Magnetic Resonance With a Local Probe" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
           <span class="by">Hackaday</span>
-          <a class="orig" href="https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/" target="_blank" rel="noopener">Discuss ›</a>
+          <a class="orig" href="https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/" target="_blank" rel="noopener">Open firmware for Miniware soldering gear</a></h2>
-        <div class="story-summary"><p>Miniware&#x27;s soldering irons and hot plates are good hardware limited by stock firmware, so this open-firmware project replaces it and unlocks the capabilities the platform already has. For anyone running TS101-style irons or Miniware hot plates, it turns a closed tool into a hackable one—consistent with the broader pattern of community firmware extending the life of otherwise excellent bench gear.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/" target="_blank" rel="noopener">Single Atom Nuclear Magnetic Resonance With a Local Probe</a></h2>
+        <div class="story-summary"><p>NMR usually means averaging over moles of spins, but this coverage walks through sensing and manipulating the nuclear spin of a single atom using a local probe, and what the technique makes measurable that bulk NMR cannot. A good bridge between quantum-sensing research and the kind of instrumentation a determined lab — or ambitious home lab — can reason about.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/07/cursed-circuits-an-incandescent-gain-control/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/electronics-03-adafruit-placeholder.svg" alt="Cursed circuits: an incandescent gain control" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">lcamtuf (coredump.cx, via Adafruit)</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/07/cursed-circuits-an-incandescent-gain-control/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/07/cursed-circuits-an-incandescent-gain-control/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/07/cursed-circuits-an-incandescent-gain-control/" target="_blank" rel="noopener">Cursed circuits: an incandescent gain control</a></h2>
+        <div class="story-summary"><p>A miniature incandescent bulb works as an automatic gain control because a tungsten filament&#x27;s resistance climbs with current — measured around 5 ohms cold and much higher hot — so the lamp silently limits signal swings with nothing but its own thermal time constant. The write-up includes the actual measurements, and the trick explains a family of vintage compressor circuits with refreshingly few parts.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/electronics-04-building-a-self-contained-paperclip-weight-flyin.jpg" alt="Building a Self-Contained Paperclip-Weight Flying Robot" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/" target="_blank" rel="noopener">Building a Self-Contained Paperclip-Weight Flying Robot</a></h2>
+        <div class="story-summary"><p>Scaling quadcopters down to insect size hits hard physics on propeller efficiency, so this flapping-wing build takes the other route and still carries its battery and electronics at roughly a paperclip&#x27;s weight. The write-up covers the actuator and power trade-offs that dominate at this scale, which are the same ones any micro-drone designer fights.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/07/tmc2208-stepper-motor-controller-quick-look-at-the-silicon/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/electronics-05-adafruit-placeholder.svg" alt="TMC2208 stepper controller: a quick look at the silicon" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">electronupdate (via Adafruit)</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/07/tmc2208-stepper-motor-controller-quick-look-at-the-silicon/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/07/tmc2208-stepper-motor-controller-quick-look-at-the-silicon/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/07/tmc2208-stepper-motor-controller-quick-look-at-the-silicon/" target="_blank" rel="noopener">TMC2208 stepper controller: a quick look at the silicon</a></h2>
+        <div class="story-summary"><p>A die-level teardown video of the Trinamic TMC2208 — the chip behind the near-silent stepper drivers in most 3D printers — showing what actually fits on the silicon and walking through what it takes to drive a stepper from it. A rare look inside the part every silent printer depends on.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/electronics-06-adafruit-placeholder.svg" alt="Open-source firmware for MediaTek MT7601U USB WiFi cards" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">matik (open-mt7601u-fw, via Adafruit)</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/" target="_blank" rel="noopener">Open-source firmware for MediaTek MT7601U USB WiFi cards</a></h2>
+        <div class="story-summary"><p>open-mt7601u-fw replaces the closed blob on cheap MT7601U USB WiFi adapters: the firmware handles startup, USB transfers, and radio calibration while the in-kernel Linux driver keeps association, channel selection, and rate control. Built with GCC for the Andes NDS32 core, it is a complete, auditable firmware for hardware that ships by the million — a meaningful addition to the short list of open WiFi firmware.</p></div>
       </div>
     </article>
     </section>
@@ -326,14 +360,14 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">Dark energy from nuclear physics, a zombie star from 1181, rainforest Homo erectus, and a giant-insect comeback headline the week.</p>
+        <p class="section-summary">NASA&#x27;s Roman telescope releases its first images, a large study links long-term melatonin to heart risk, and gorillas are caught building a living ladder.</p>
       </div>
       <span class="section-count" id="count-interesting-news">6 stories</span>
     </div>
     <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
-<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
+<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
 <button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
@@ -342,99 +376,99 @@
     </section>
     <section class="stories" data-section-stories="interesting-news">
       
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201005902.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/interesting-news-01-the-same-physics-that-holds-matter-together-coul.webp" alt="The same physics that holds matter together could be driving the universe apart" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/interesting-news-01-nasa-releases-first-images-from-nancy-grace-roma.jpg" alt="NASA Releases First Images From Nancy Grace Roman Space Telescope" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">University of British Columbia (via ScienceDaily)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201005902.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201005902.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">NASA</span>
+          <a class="orig" href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201005902.htm" target="_blank" rel="noopener">The same physics that holds matter together could be driving the universe apart</a></h2>
-        <div class="story-summary"><p>Researchers at UBC and Sheffield propose in the Astrophysical Journal that dark energy could arise from quantum chromodynamics—the established physics of the strong nuclear force—with no new particles or fitting parameters. The predicted energy scale from the QCD vacuum comes out close to the observed dark-energy scale. If it survives scrutiny, the answer to the universe&#x27;s acceleration may have been inside the Standard Model all along.</p></div>
+        <h2 class="story-title"><a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" target="_blank" rel="noopener">NASA Releases First Images From Nancy Grace Roman Space Telescope</a></h2>
+        <div class="story-summary"><p>NASA unveiled Roman&#x27;s first images at the American Geophysical Union meeting on December 7: seven views including a billion-pixel mosaic of the Carina Nebula assembled in nine hours, the Milky Way&#x27;s galactic heart, and — the technical standout — the Coronagraph Instrument suppressing nearly all glare from the nearby star Beta Carinae. The release also proves the technologies Roman will use to directly image planets outside our solar system.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/interesting-news-02-a-star-exploded-nearly-850-years-ago-but-somehow.webp" alt="A star exploded nearly 850 years ago but somehow survived" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261203012508.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/interesting-news-02-popular-sleep-supplement-linked-to-a-90-higher-r.webp" alt="Popular sleep supplement linked to a 90% higher risk of heart failure" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Institute of Science and Technology Austria (via ScienceDaily)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="by">American Heart Association (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261203012508.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261203012508.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener">A star exploded nearly 850 years ago but somehow survived</a></h2>
-        <div class="story-summary"><p>Gemini North has captured the most detailed view yet of Pa 30, the remnant of the supernova witnessed in 1181 and recorded in Japanese, Chinese, and Arabic annals. The firework-like streaks resolve into chains of gas knots, each spanning roughly ten times our solar system&#x27;s planetary region, and a surviving &#x27;zombie star&#x27; sits almost perfectly at the center. It remains the only known remnant of its kind in the Milky Way.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/interesting-news-03-an-extinct-human-species-survived-where-scientis.webp" alt="An extinct human species survived where scientists thought it couldn&#x27;t" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Macquarie University (via ScienceDaily; Nature)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">An extinct human species survived where scientists thought it couldn't</a></h2>
-        <div class="story-summary"><p>Fossilized teeth from southern China&#x27;s Guangxi region show Homo erectus survived in dense tropical rainforest into the late Middle Pleistocene, far longer and in a far less likely environment than the savanna-oriented story of early human evolution allowed. Published in Nature, the find makes our extinct relatives look remarkably adaptable and mobile, and widens the range of habitats early humans could actually occupy.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261203012508.htm" target="_blank" rel="noopener">Popular sleep supplement linked to a 90% higher risk of heart failure</a></h2>
+        <div class="story-summary"><p>In a preliminary study of more than 130,000 adults with chronic insomnia presented at the American Heart Association&#x27;s Scientific Sessions, people with a year or more of documented melatonin use showed roughly 90% higher risk of heart failure over five years, plus higher hospitalization and all-cause mortality rates. The authors are careful that association is not causation — insomnia itself, and confounding by prescription patterns, remain live alternatives — but the finding is a real challenge to melatonin&#x27;s &#x27;harmless&#x27; reputation.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261202080908.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/interesting-news-04-eagles-hunting-human-sized-baboons-could-rewrite.webp" alt="Eagles hunting human-sized baboons could rewrite the story of our evolution" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201200725.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/interesting-news-03-uranus-and-neptune-look-like-twins-but-their-ori.webp" alt="Uranus and Neptune look like twins, but their origins may be worlds apart" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">University of St Andrews (via ScienceDaily)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261202080908.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261202080908.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">ScienceDaily</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201200725.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201200725.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261202080908.htm" target="_blank" rel="noopener">Eagles hunting human-sized baboons could rewrite the story of our evolution</a></h2>
-        <div class="story-summary"><p>Skeletal remains of adult baboons bear talon punctures in the skull and characteristic rake marks on shoulder bones—direct evidence that eagles prey on primates the size of early human ancestors. Published in the American Journal of Biological Anthropology, the work revives the idea that aerial predation may have shaped the cooperative and communicative traits that define our lineage. A reminder that the sky was a genuine predator pressure, not a myth.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201200725.htm" target="_blank" rel="noopener">Uranus and Neptune look like twins, but their origins may be worlds apart</a></h2>
+        <div class="story-summary"><p>Combining atmospheric observations with interior models, an international team finds Neptune&#x27;s deep atmosphere is significantly richer in oxygen than Uranus&#x27;s — a chemical asymmetry suggesting the two ice giants did not form from the same reservoir of material. It complicates the tidy &#x27;twin ice giants&#x27; picture and constrains where in the early solar system each planet actually assembled.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/11/261130075024.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/interesting-news-05-one-of-the-world-s-largest-insects-is-making-an-.webp" alt="One of the world&#x27;s largest insects is making an incredible comeback" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261130075010.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/interesting-news-04-science-placeholder.svg" alt="Two gorillas form an ingenious &#x27;living ladder&#x27; to outsmart an electric fence" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">New Zealand Department of Conservation (via ScienceDaily)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/11/261130075024.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/11/261130075024.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Tel Aviv University (via ScienceDaily; Primates)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261130075010.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261130075010.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/11/261130075024.htm" target="_blank" rel="noopener">One of the world's largest insects is making an incredible comeback</a></h2>
-        <div class="story-summary"><p>Fifteen years of conservation breeding has seen more than 11,000 giant wētā released across 10 New Zealand locations through 45 translocations, moving wētāpunga from Nationally Endangered to Nationally Increasing status. Auckland Zoo&#x27;s communal nursery approach dramatically scaled rearing of one of the world&#x27;s heaviest insects, with iwi partners as kaitiaki of the source population. One of the most complete invertebrate recovery case studies ever documented.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261130075010.htm" target="_blank" rel="noopener">Two gorillas form an ingenious 'living ladder' to outsmart an electric fence</a></h2>
+        <div class="story-summary"><p>Researchers documented three separate incidents (2021, 2024, 2025) at Ramat Gan Safari where two adult female gorillas — half-sisters Amelia and Lisha — took stable, repeated roles in a &#x27;living ladder&#x27;: one braced as a platform while the other climbed her back to reach vegetation neither could get alone, published in Primates. The striking detail is that the pair rarely show close social bonds and do not reliably share the reward, making it a rare case of spontaneous role-differentiated cooperation between unrelated-ish gorillas.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="interesting-news" data-source="other" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.dogatekin.com/blog/zurich-cryptogram/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-07/interesting-news-06-cracking-the-cryptogram-in-a-z-rich-law-firm-s-w.jpg" alt="Cracking the cryptogram in a Zürich law firm&#x27;s window" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201200715.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/interesting-news-05-scientists-discover-fish-from-the-1800s-still-sw.webp" alt="Scientists discover fish from the 1800s still swimming in an American river" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">Doğa Tekin</span>
-          <a class="orig" href="https://www.dogatekin.com/blog/zurich-cryptogram/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50785014" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">ScienceDaily</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201200715.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201200715.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.dogatekin.com/blog/zurich-cryptogram/" target="_blank" rel="noopener">Cracking the cryptogram in a Zürich law firm's window</a></h2>
-        <div class="story-summary"><p>For 11 years, a cryptogram has sat in the window of a Zürich law firm next to a tram stop, unindexed by any search engine. This write-up cracks it by hand—frequency analysis across photographed panels, recovery of the plaintext, and identification of the artist and how the piece came to be installed. A genuinely fresh TIL: a public puzzle in plain sight that no one had documented solving.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201200715.htm" target="_blank" rel="noopener">Scientists discover fish from the 1800s still swimming in an American river</a></h2>
+        <div class="story-summary"><p>Blue suckers in Montana&#x27;s Missouri River can live past 130 years, making them among North America&#x27;s longest-lived vertebrates — some alive today hatched before the automobile. The catch is that such longevity can mask collapse: the same aging structure that lets old-timers linger may be concealing decades of failed reproduction, a pattern seen in other long-lived river fish.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201200727.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-08/interesting-news-06-tiny-flaws-in-a-strange-metal-unlock-a-century-o.webp" alt="Tiny flaws in a strange metal unlock a century-old quantum mystery" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Columbia University (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201200727.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201200727.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201200727.htm" target="_blank" rel="noopener">Tiny flaws in a strange metal unlock a century-old quantum mystery</a></h2>
+        <div class="story-summary"><p>Columbia researchers report trapping electron waves inside a metal for the first time: despite countless available escape paths, the waves interfere destructively and stay confined, confirming a nearly century-old quantum prediction previously demonstrated only with light. Controlling electrons this way opens a route to manipulating conduction in metals that doesn&#x27;t rely on band structure.</p></div>
       </div>
     </article>
     </section>
@@ -442,7 +476,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Monday, December 7, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Tuesday, December 8, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
