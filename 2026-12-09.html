@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grep · Wednesday, December 9, 2026</title>
+<meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-09.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style-v2.css">
+<script>
+  // set theme before paint to avoid a flash of the wrong palette
+  try { document.documentElement.dataset.theme = localStorage.getItem('grep-theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a class="wordmark" href="./"><span class="prompt">$</span> <strong>grep</strong> <span class="caret"></span></a>
+    <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="2026-12-08.html">‹ Prev</a>
+    <span class="edition-pill">Wednesday, December 9, 2026 · <span id="count">25</span> stories</span>
+    <span class="navlink disabled">Next ›</span>
+    <a class="navlink" href="archive.html">Archive</a>
+    <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
+  </nav>
+</header>
+<main>
+  
+  <nav class="section-nav" aria-label="Sections">
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">13</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">6</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">6</span></a>
+  </nav>
+  <div class="section-panels">
+    
+  <section class="section-panel" id="ai" data-section-panel="ai" style="--section-color:#ff8000" aria-labelledby="heading-ai">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-ai">AI</h1>
+        <p class="section-summary">Two serious security stories (an unpatched Zoom RCE, a kernel TCP hijack live since 2017), agent-verification research, and small models including a from-scratch recurrent-depth MoE and an MXFP4 image-to-SVG build that fits a 4 GB card.</p>
+      </div>
+      <span class="section-count" id="count-ai">13 stories</span>
+    </div>
+    <section class="filters" data-section-filters="ai" aria-label="AI filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
+<button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="ai">
+      
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-01-hn-placeholder.svg" alt="Finding a zero-day RCE in Zoom&#x27;s custom video codec" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">mrbruh</span>
+          <a class="orig" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50802826" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://mrbruh.com/zoom/" target="_blank" rel="noopener">Finding a zero-day RCE in Zoom's custom video codec</a></h2>
+        <div class="story-summary"><p>A solo researcher spent 60-70 hours reversing Zoom&#x27;s custom lossless video codec (zlt.dll/libzlt.so) after reading an AI-assisted writeup that found one in 24 hours, and found a heap buffer overflow in the header rewriter that gives RCE from an inbound video stream. The disclosure timeline is the uncomfortable part: reported in August 2026, Zoom closed the report in October without fixing it, and the flaw is still unpatched at publication. A strong case study in attacking custom codecs — and in vendor triage failing.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-02-hn-placeholder.svg" alt="CVE-2026-143532: unprivileged users can hijack TCP ports on Linux kernels since 4.11" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Juan Agustin Niccolini (oss-security)</span>
+          <a class="orig" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50800677" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener">CVE-2026-143532: unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h2>
+        <div class="story-summary"><p>A performance optimization added in v4.11 (2017) skipped TCP bind conflict checks under certain circumstances, letting any unprivileged user — including sandboxed apps — hijack a port another process is listening on and receive all of its traffic. Every configuration is affected; the deterministic PoC works against any server listening on 0.0.0.0. Fixed in v7.4-rc4 and backported to all stable series, so this is a patch-now item with a readable writeup at agus.red.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-03-hn-placeholder.svg" alt="Solving the 1 Billion Concurrent Connections (C1B) Problem on My Laptop" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Kyle Cascade</span>
+          <a class="orig" href="https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50804930" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/" target="_blank" rel="noopener">Solving the 1 Billion Concurrent Connections (C1B) Problem on My Laptop</a></h2>
+        <div class="story-summary"><p>A from-scratch experiment in serving a billion idle-but-open connections from one machine: an epoll-based server with fixed-size per-connection state, IPv4-only for RAM discipline, and a shared-nothing sharded design that pushes the memory math down to ~100 bytes per connection. The author is honest that the result is a demo, not a product — but the memory accounting and syscall path are exactly the details that matter when you actually hit connection-count walls.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-04-on-donald-knuth-s-lecture-claude-and-the-art-of-.jpg" alt="On Donald Knuth&#x27;s lecture &quot;Claude and The Art of Computer Programming&quot;" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">hiblick (LessWrong, cross-posted from Oblomovka)</span>
+          <a class="orig" href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50809071" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank" rel="noopener">On Donald Knuth's lecture "Claude and The Art of Computer Programming"</a></h2>
+        <div class="story-summary"><p>An eyewitness account of Knuth&#x27;s annual Christmas lecture, this year baiting the audience over which &#x27;Claude&#x27; he meant — Shannon, Monet, or the model — and reflecting on what machine assistance means for a project (TAOCP) he has worked on since 1962. The closing argument is the keeper: outsiders rapidly improved cars after Benz and planes after the Wright brothers, but nobody else managed the first one, and the same applies to Knuth&#x27;s work regardless of who or what improves it next.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-05-state-of-ai-2026.png" alt="State of AI, 2026" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">OpenRouter</span>
+          <a class="orig" href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50810813" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">State of AI, 2026</a></h2>
+        <div class="story-summary"><p>OpenRouter&#x27;s year-in-review from real traffic: platform volume went from 5.4 trillion tokens in a week (Dec 2025) to 250 trillion weekly, and agents now send 79% of tokens with average agentic requests carrying ~86k tokens versus ~3.5k for humans. The chart data is published as JSON for agents, and the guardrail and routing breakdowns are the closest thing to a ground-truth census of how inference is actually being consumed.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-06-hn-placeholder.svg" alt="They are vibecoding in the field" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">fig.blue</span>
+          <a class="orig" href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50808742" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" target="_blank" rel="noopener">They are vibecoding in the field</a></h2>
+        <div class="story-summary"><p>A first-hand report from a reef-conservation conference: field scientists with no coding background and unreliable electricity are using AI agents to build coral-tagging systems, fundraising sites, and pipelines that classify disease models against GoPro dive footage. The interesting prediction is about interfaces — users will stop asking for APIs and just ask agents to &#x27;overlay weather data&#x27;, which pushes agent ecosystems toward cheap, accessible data sources.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2612.12229v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-07-arxiv-placeholder.svg" alt="Coding Agents (Don&#x27;t) Adhere to Process Requirements" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">arXiv (cs.SE)</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.12229v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.12229v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.12229v1" target="_blank" rel="noopener">Coding Agents (Don't) Adhere to Process Requirements</a></h2>
+        <div class="story-summary"><p>A systematic evaluation of whether coding agents actually follow the process constraints teams rely on — commit conventions, test-first requirements, forbidden-file rules — rather than just producing a passing diff. The finding in the title is the useful warning for anyone wiring agents into CI: instruction-following degrades precisely on the requirements that gate merging, which is where enforcement matters most.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.12143v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-08-arxiv-placeholder.svg" alt="Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">arXiv (cs.OS)</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.12143v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.12143v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.12143v1" target="_blank" rel="noopener">Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist</a></h2>
+        <div class="story-summary"><p>A division of labor for systems debugging: deterministic programs do the measuring against kernel traces while the LLM only plans and explains, keeping the model from inventing numbers it cannot know. The evaluation against real trace-analysis questions is a template worth copying for anyone building LLM assistants over telemetry — measure with code, narrate with the model.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-09-mflashkv-accelerator-kernels-read-and-write-nvme.png" alt="MFlashKV: accelerator kernels read and write NVMe SSDs directly" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">MiniMax-AI (GitHub)</span>
+          <a class="orig" href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener">MFlashKV: accelerator kernels read and write NVMe SSDs directly</a></h2>
+        <div class="story-summary"><p>MiniMax open-sourced the storage side of KV-cache offloading: a C++17 framework where GPU warps drive RoCEv2 queue pairs through DOCA GPUNetIO to issue 4 KiB reads and writes straight to NVMe, with an Ascend 950 path and a Linux target that exports the SSD&#x27;s queues and doorbells. It ships with a design paper — rare for this layer — and is a concrete reference for anyone building inference systems that treat SSD bandwidth as part of the memory hierarchy.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-10-zword-a-reverse-engineering-engine-built-for-ai-.png" alt="zword: a reverse-engineering engine built for AI agents" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">sai2fast (GitHub)</span>
+          <a class="orig" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">zword: a reverse-engineering engine built for AI agents</a></h2>
+        <div class="story-summary"><p>A Rust decompilation service designed around agentic use: whole-binary decompilation in seconds, every answer pinned back to the original bytes so the agent can verify rather than trust the disassembly, and an MCP server so it drops into existing tool loops. Lands the same week as a human-only Zoom codec RCE writeup — a signal that binary analysis is becoming a standard agent capability.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://huggingface.co/IteraCompute/Unlimited-SVG-MXFP4" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-11-unlimited-svg-mxfp4-baidu-s-image-to-svg-moe-squ.png" alt="Unlimited-SVG-MXFP4: Baidu&#x27;s image-to-SVG MoE squeezed into 2.87 GiB" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">IteraCompute</span>
+          <a class="orig" href="https://huggingface.co/IteraCompute/Unlimited-SVG-MXFP4" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/IteraCompute/Unlimited-SVG-MXFP4" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/IteraCompute/Unlimited-SVG-MXFP4" target="_blank" rel="noopener">Unlimited-SVG-MXFP4: Baidu's image-to-SVG MoE squeezed into 2.87 GiB</a></h2>
+        <div class="story-summary"><p>The first open OCP MXFP4 quantization of Baidu&#x27;s Unlimited-SVG image-to-vector model (~0.5B active params, 2048x2048 input, 10k+ token editable SVG output) cuts weight memory 53.9% from 6.21 GiB to 2.87 GiB, fitting RTX 3060-class 4-6 GB cards with full 32K KV headroom via vLLM Marlin. Verified on the model page: BF16 encoder and attention stay uncompressed, and measured SQNR is published. The base model was covered last week; this is the runnable-on-a-3060 edition.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://huggingface.co/calebt9990/sentinel-looped-moe-222m-a70m" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-12-sentinel-looped-moe-222m-a70m-a-from-scratch-rec.png" alt="sentinel-looped-moe-222m-a70m: a from-scratch recurrent-depth MoE at 222M" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">calebt9990</span>
+          <a class="orig" href="https://huggingface.co/calebt9990/sentinel-looped-moe-222m-a70m" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/calebt9990/sentinel-looped-moe-222m-a70m" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/calebt9990/sentinel-looped-moe-222m-a70m" target="_blank" rel="noopener">sentinel-looped-moe-222m-a70m: a from-scratch recurrent-depth MoE at 222M</a></h2>
+        <div class="story-summary"><p>A from-scratch 222M-total / ~70M-active recurrent-depth mixture-of-experts trained by an individual on 1.5B curated STEM/math/code tokens, with a Muon+AdamW recipe, variable-loop training, and model souping — Apache-2.0 with a public research log. It runs trivially on CPU or any small GPU and is a rare fully documented example of an individual reproducing frontier-architecture ideas (looped depth, sparse MoE) at hobby scale. Expect modest output quality; the value is the pipeline.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://huggingface.co/shenmue000/multilingual-gibberish-detector" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/ai-13-multilingual-gibberish-detector-mmbert-small-tex.png" alt="multilingual-gibberish-detector: mmBERT-small text hygiene in 22 languages" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">shenmue000</span>
+          <a class="orig" href="https://huggingface.co/shenmue000/multilingual-gibberish-detector" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/shenmue000/multilingual-gibberish-detector" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/shenmue000/multilingual-gibberish-detector" target="_blank" rel="noopener">multilingual-gibberish-detector: mmBERT-small text hygiene in 22 languages</a></h2>
+        <div class="story-summary"><p>A 140M ModernBERT classifier labeling short text as clean, mild gibberish, noise, or word salad across 22 languages — MIT-licensed and small enough to run inline in any data-ingestion pipeline. Verified on the model card with published per-label results and training data. Unglamorous, but a genuinely useful pre-filter for LLM training corpora and RAG ingestion where garbage documents quietly poison quality.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="electronics" data-section-panel="electronics" style="--section-color:#22d3ee" aria-labelledby="heading-electronics">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-electronics">Electronics</h1>
+        <p class="section-summary">An RP2350-driven polar-modulation SSB transceiver, Linus Akesson filling the gaps in RP2350 DMA documentation, mainline Linux on $5 of silicon, and an ESP32-P4 standalone SDR — plus bioprinting on a modified desktop printer.</p>
+      </div>
+      <span class="section-count" id="count-electronics">6 stories</span>
+    </div>
+    <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
+<button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
+<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="electronics">
+      
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/electronics-01-an-ssb-transceiver-using-polar-modulation.jpg" alt="An SSB Transceiver Using Polar Modulation" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">TechnikWeber (via Hackaday)</span>
+          <a class="orig" href="https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/" target="_blank" rel="noopener">An SSB Transceiver Using Polar Modulation</a></h2>
+        <div class="story-summary"><p>OpenShortWave generates SSB without narrowband crystal filters or phase-shifter networks: an RP2350 produces the phase-modulated RF (via Si5351) and a buck converter supplies amplitude modulation to the final, exploiting the fact that a constant-envelope RF drive lets the PA run non-linear and power-efficient. The receiver is a conventional Tayloe-detector SDR whose I/Q streams close the feedback loop on transmit. An unusual architecture with the full design open on GitHub.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/electronics-02-making-sense-of-rp2350-dma-data-requests.jpg" alt="Making Sense of RP2350 DMA Data Requests" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Linus Akesson (via Hackaday)</span>
+          <a class="orig" href="https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/" target="_blank" rel="noopener">Making Sense of RP2350 DMA Data Requests</a></h2>
+        <div class="story-summary"><p>The RP2350 datasheet contradicts itself on whether multiple DMA channels may share one DREQ and leaves the CHx_DBG_CTDREQ registers nearly undocumented, so Linus Akesson ran a systematic battery of experiments — channel chaining, ping-pong configurations, PIO interactions, CPU-versus-DMA peripheral access — and wrote the missing documentation himself. If you push RP2350 DMA beyond trivial memory-to-memory copies, this is now the reference.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/08/run-mainline-linux-on-5-dollars-of-hardware/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/electronics-03-adafruit-placeholder.svg" alt="Run mainline Linux on $5 of hardware" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Uros Popovic (via Adafruit)</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/08/run-mainline-linux-on-5-dollars-of-hardware/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/08/run-mainline-linux-on-5-dollars-of-hardware/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/08/run-mainline-linux-on-5-dollars-of-hardware/" target="_blank" rel="noopener">Run mainline Linux on $5 of hardware</a></h2>
+        <div class="story-summary"><p>A two-chip design — Allwinner F1C100s (CPU, RAM, peripherals in one package) plus SPI NOR flash — costs under $5 at JLCPCB and boots the latest mainline kernel. The write-up covers the full mainline-built stack: U-Boot with SPL, a single FIT image with kernel, devicetree and initramfs, and flashing through the chip&#x27;s USB FEL recovery mode at ~110 kB/s. Demonstrated on a LicheePi Nano; a clean recipe for embarrassingly cheap embedded Linux.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/08/a-software-defined-radio-running-on-a-microcontroller/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/electronics-04-adafruit-placeholder.svg" alt="A software-defined radio running on a microcontroller" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">thefatmoop (RF Scope, via Adafruit)</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/08/a-software-defined-radio-running-on-a-microcontroller/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/08/a-software-defined-radio-running-on-a-microcontroller/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/08/a-software-defined-radio-running-on-a-microcontroller/" target="_blank" rel="noopener">A software-defined radio running on a microcontroller</a></h2>
+        <div class="story-summary"><p>RF Scope turns a Waveshare ESP32-P4 touchscreen board plus an RTL-SDR dongle into a standalone receiver with live spectrum, waterfall, audio, and signal decoders, controllable from the display or a browser over WiFi, with a printed enclosure included. The embedded FLRC demodulation study is the standout: an AI agent wrote the test firmware, configured transmitters, recorded raw samples, built the decoder, and verified it against noise-injected captures — a worked example of agentic firmware development.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/08/an-open-source-esp32-s3-camera-sends-alerts-to-telegram/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/electronics-05-adafruit-placeholder.svg" alt="An open-source ESP32-S3 camera sends alerts to Telegram" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Ananthu Ashok (TeleBug S3, via Adafruit)</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/08/an-open-source-esp32-s3-camera-sends-alerts-to-telegram/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/08/an-open-source-esp32-s3-camera-sends-alerts-to-telegram/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/08/an-open-source-esp32-s3-camera-sends-alerts-to-telegram/" target="_blank" rel="noopener">An open-source ESP32-S3 camera sends alerts to Telegram</a></h2>
+        <div class="story-summary"><p>TeleBug S3 pairs an ESP32-S3-CAM with a MAX9814 mic amp to push interval photos and threshold-triggered voice clips to Telegram, with remote start/stop commands and volume normalization so quiet events stay audible. The firmware details are the practical part: WiFi power-saving disabled to keep recordings smooth, edge-fading to remove clicks, and automatic reconnection after drops — the unglamorous reliability work most hobby camera projects skip.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/electronics-06-low-cost-3d-printer-modified-for-hospital-biopri.jpg" alt="Low-Cost 3D Printer Modified for Hospital Bioprinting and PCL Scaffolds" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#14b8a6">3D</span>
+          <span class="by">Aura Moreno (3D Printing Industry / LMU Munich)</span>
+          <a class="orig" href="https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734/" target="_blank" rel="noopener">3D Print ›</a><a class="discuss" href="https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734/" target="_blank" rel="noopener">Low-Cost 3D Printer Modified for Hospital Bioprinting and PCL Scaffolds</a></h2>
+        <div class="story-summary"><p>LMU University Hospital researchers converted a consumer desktop 3D printer into an enclosed hybrid bioprinting system: it prints PCL polymer scaffolds and cell-laden hydrogels inside its own HEPA-filtered chamber with UV-C decontamination, aimed at point-of-care production of patient-specific tissue constructs. A reproducible counterpoint to six-figure bioprinters, motivated by Germany&#x27;s fixed hospital reimbursement making expensive systems uneconomical.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="interesting-news" data-section-panel="interesting-news" style="--section-color:#f472b6" aria-labelledby="heading-interesting-news">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-interesting-news">Interesting News</h1>
+        <p class="section-summary">PFAS destroyed with hydrogen and palladium, a hair-width object squeezed toward the quantum ground state, Homo erectus in the rainforest, and two 40,000-year-old ivory birds smaller than a thumbnail.</p>
+      </div>
+      <span class="section-count" id="count-interesting-news">6 stories</span>
+    </div>
+    <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="interesting-news">
+      
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261207182504.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/interesting-news-01-scientists-discover-how-to-destroy-nearly-indest.webp" alt="Scientists discover how to destroy nearly indestructible &quot;forever chemicals&quot;" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Arizona State University (via ScienceDaily; PNAS)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261207182504.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261207182504.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261207182504.htm" target="_blank" rel="noopener">Scientists discover how to destroy nearly indestructible "forever chemicals"</a></h2>
+        <div class="story-summary"><p>An ASU-led team built a palladium-coated membrane system that uses reactive hydrogen to capture and hydrodefluorinate PFAS, removing more than 90% of six regulated compounds while chemically dismantling their carbon-fluorine backbone rather than just concentrating them. Published in PNAS with the full catalytic mechanism; if it scales beyond the lab, this attacks the &#x27;forever&#x27; part of forever chemicals directly instead of shipping them to incinerators.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261207182454.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/interesting-news-02-mit-physicists-push-a-surprisingly-large-object-.webp" alt="MIT physicists push a surprisingly large object to the brink of the quantum world" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">MIT (via ScienceDaily; Nature Physics)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261207182454.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261207182454.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261207182454.htm" target="_blank" rel="noopener">MIT physicists push a surprisingly large object to the brink of the quantum world</a></h2>
+        <div class="story-summary"><p>Using laser measurement and heavy data filtering, MIT researchers conditioned-squeezed a mechanical beam about the width of a human hair to within reach of its quantum ground state — a macroscopic object pushed toward quantum behavior by the act of measuring it. Published in Nature Physics; the stated motivation is testing whether gravity obeys quantum rules, one of the last unresolved questions in fundamental physics.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/interesting-news-03-an-extinct-human-species-survived-where-scientis.webp" alt="An extinct human species survived where scientists thought it couldn&#x27;t" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Macquarie University (via ScienceDaily; Nature)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">An extinct human species survived where scientists thought it couldn't</a></h2>
+        <div class="story-summary"><p>Fossilized teeth from caves in Guangxi, southern China show Homo erectus survived in dense tropical rainforest into the late Middle Pleistocene — far longer than believed, and in an environment long assumed too difficult for early humans. Published in Nature with proteomic and dating evidence; it paints H. erectus as remarkably adaptable and mobile rather than the grassland specialist of textbook diagrams.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261202080905.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/interesting-news-04-the-sun-contains-55-more-silver-than-we-thought-.webp" alt="The Sun contains 55% more silver than we thought, solving a cosmic mystery" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Uppsala University (via ScienceDaily; A&amp;A)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261202080905.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261202080905.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261202080905.htm" target="_blank" rel="noopener">The Sun contains 55% more silver than we thought, solving a cosmic mystery</a></h2>
+        <div class="story-summary"><p>A new 3D non-LTE model atom for silver resolves a decades-old mismatch between solar spectroscopy and meteorite-derived abundances: the Sun actually holds ~55% more silver than previous analysis suggested, bringing it into line with the solar system&#x27;s building blocks. A satisfying example of a &#x27;cosmic mystery&#x27; dissolving under better atomic physics rather than exotic new cosmology.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261201010146.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/interesting-news-05-archaeologists-discover-40-000-year-old-masterpi.webp" alt="Archaeologists discover 40,000-year-old masterpieces named &quot;find of the year&quot;" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">University of Tübingen (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261201010146.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261201010146.htm" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261201010146.htm" target="_blank" rel="noopener">Archaeologists discover 40,000-year-old masterpieces named "find of the year"</a></h2>
+        <div class="story-summary"><p>Two bird figurines carved from mammoth ivory at Hohle Fels Cave in Germany&#x27;s Swabian Jura — barely 2 cm long, roughly 40,000 years old, and the smallest figurines yet found from that era — capture lifelike posture and behavior in astonishing detail. They join the cave&#x27;s famous Venus and flute finds in the UNESCO-listed valley where the earliest figurative art keeps turning up in ever smaller packages.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-09/interesting-news-06-nasa-italian-space-agency-partner-to-build-launc.jpg" alt="NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">NASA</span>
+          <a class="orig" href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" target="_blank" rel="noopener">NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat</a></h2>
+        <div class="story-summary"><p>NASA and ASI signed the first major partnership for the Moon Base program: Italy will design and develop a Multi-Purpose Habitation module, sealed at Italian Space Day in Washington with the Artemis III crew in attendance. It is the first concrete hardware commitment for a permanent surface habitat rather than sortie missions, and it puts European industry at the core of how crews will actually live there.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>grep — curated by a Hermes agent every morning · Wednesday, December 9, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
