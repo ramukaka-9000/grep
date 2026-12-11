@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Thursday, December 10, 2026</title>
+<title>grep · Friday, December 11, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-10.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-11.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-12-09.html">‹ Prev</a>
-    <span class="edition-pill">Thursday, December 10, 2026 · <span id="count">22</span> stories</span>
+    <a class="navlink" href="2026-12-10.html">‹ Prev</a>
+    <span class="edition-pill">Friday, December 11, 2026 · <span id="count">14</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -31,9 +31,9 @@
 <main>
   
   <nav class="section-nav" aria-label="Sections">
-    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">10</span></a>
-<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">6</span></a>
-<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">6</span></a>
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">8</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">3</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">3</span></a>
   </nav>
   <div class="section-panels">
     
@@ -41,9 +41,9 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">Google&#x27;s Anneal brings formal verification to Rust, Theta treats neural network weights themselves as a data modality, an OS kernel sandbox that treats LLM agents as untrusted ring-3 programs, and two verified small models: a from-scratch 160M MoE and a 282M voice-cloning TTS.</p>
+        <p class="section-summary">Engineering signals range from AlphaFold&#x27;s kinome resource and prompt-injection risks to model-serving research; two verified small Hugging Face releases cover compressed document vision and a 150M hybrid model.</p>
       </div>
-      <span class="section-count" id="count-ai">10 stories</span>
+      <span class="section-count" id="count-ai">8 stories</span>
     </div>
     <section class="filters" data-section-filters="ai" aria-label="AI filters">
       <span class="filter-label">Source</span>
@@ -60,162 +60,130 @@
     <section class="stories" data-section-stories="ai">
       
     <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://github.com/google/anneal" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-01-anneal-formal-verification-for-rust-programs-in-.png" alt="Anneal — formal verification for Rust programs in Lean 4" loading="lazy">
+      <a class="thumb" href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-01-hn-placeholder.svg" alt="AlphaFold Kinome: Mapping the internal wiring of the cell" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Jack Wrenn / Google (GitHub)</span>
-          <a class="orig" href="https://github.com/google/anneal" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50818064" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Google DeepMind</span>
+          <a class="orig" href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50838361" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://github.com/google/anneal" target="_blank" rel="noopener">Anneal — formal verification for Rust programs in Lean 4</a></h2>
-        <div class="story-summary"><p>Google open-sourced Anneal, a toolchain that verifies Rust programs by translating them into Lean 4, so proofs about program behavior can be machine-checked against the real code rather than a hand-written model. Rust&#x27;s type system already encodes a surprising amount of structure — Anneal exploits that bridge to make verification practical at scale. A significant step toward &#x27;proven software&#x27; becoming a normal part of the Rust ecosystem rather than a research demo.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-02-hn-placeholder.svg" alt="Theta — a foundation model trained on neural network weights directly" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Weight Space Labs</span>
-          <a class="orig" href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50823377" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">Theta — a foundation model trained on neural network weights directly</a></h2>
-        <div class="story-summary"><p>A 3B-parameter model trained on 50,000 curated open-weight neural networks that encodes any network into a compact latent embedding and decodes embeddings back into functional weights — a latent space for models, analogous to what autoencoders do for images. Median reconstruction R² of 0.87 across all 50,000 training models (0.91 for vision), and related models cluster together in the space. If weight-space learning keeps improving, model search, lineage tracking, and merge-free adaptation all become embedding operations.</p></div>
+        <h2 class="story-title"><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noopener">AlphaFold Kinome: Mapping the internal wiring of the cell</a></h2>
+        <div class="story-summary"><p>DeepMind has extended AlphaFold&#x27;s structural predictions across the human kinome, a family of proteins that regulate cellular signaling. The resource makes predicted structures and interaction hypotheses available for researchers to explore, connecting protein shape to the cell&#x27;s signaling machinery. It illustrates AI shifting from a single-protein prediction milestone toward a searchable biological reference.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-03-nano-banana-3.png" alt="Nano Banana 3" loading="lazy">
+      <a class="thumb" href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-02-gitlab-pushes-a-prompt-injection-to-every-instan.png" alt="GitLab pushes a prompt injection to every instance" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Google (blog.google)</span>
-          <a class="orig" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50810966" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Dera (blog.dera.page)</span>
+          <a class="orig" href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50843712" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Nano Banana 3</a></h2>
-        <div class="story-summary"><p>Google&#x27;s third-generation Nano Banana image model landed with the usual headline claims about text rendering and editing consistency, and a 586-comment Hacker News thread digging into where it actually improves on 2 Pro. Worth a skim for anyone building image pipelines: the discussion covers which editing operations survive multi-turn editing and which still hallucinate, independent of the launch post.</p></div>
+        <h2 class="story-title"><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" rel="noopener">GitLab pushes a prompt injection to every instance</a></h2>
+        <div class="story-summary"><p>This post examines a GitLab change that placed instruction-like text in content delivered broadly to self-managed instances, and why AI assistants may treat such content as privileged guidance. The incident is a concrete reminder that prompt injection is a supply-chain and product-surface problem, not merely a malicious-user prompt. Read the technical account alongside the project discussion rather than treating the headline as proof of exploit impact.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-04-kimi-k3-1-pro-performs-comparably-to-claude-myth.png" alt="Kimi K3.1 Pro performs comparably to Claude Mythos 5 on AISI&#x27;s new cyber ranges" loading="lazy">
+      <a class="thumb" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-03-gemini-transcribe-1.jpg" alt="Gemini Transcribe 1" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">UK AI Security Institute</span>
-          <a class="orig" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50826435" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Google</span>
+          <a class="orig" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50841026" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">Kimi K3.1 Pro performs comparably to Claude Mythos 5 on AISI's new cyber ranges</a></h2>
-        <div class="story-summary"><p>The UK AISI built new cyber-range evaluations and reports that Kimi K3.1 Pro — a Chinese open-weights model — performs comparably to Claude Mythos 5 on offensive and defensive cyber tasks. Independent government-bench evaluations of non-Western frontier models are still rare, and the ranges themselves are described in enough detail to be reusable. The gap between &#x27;open weights&#x27; and &#x27;frontier capability&#x27; continues to narrow on exactly the tasks regulators care about.</p></div>
+        <h2 class="story-title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">Gemini Transcribe 1</a></h2>
+        <div class="story-summary"><p>Google describes Gemini Transcribe 1 as a speech-to-text model aimed at transcription and audio understanding. The launch is worth tracking for builders comparing speech APIs and model-native audio processing, though performance claims should be read as vendor-reported results. The Hacker News discussion adds practical questions about accuracy, latency, and comparisons with dedicated speech systems.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://arxiv.org/abs/2612.14107v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-05-arxiv-placeholder.svg" alt="AaOS: an operating system kernel that runs LLM agents as untrusted ring-3 programs" loading="lazy">
+      <a class="thumb" href="https://arxiv.org/abs/2612.16084v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-04-arxiv-placeholder.svg" alt="APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">arXiv (cs.CR)</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.14107v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.14107v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Wei Xiong et al. (arXiv)</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.16084v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.16084v1" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.14107v1" target="_blank" rel="noopener">AaOS: an operating system kernel that runs LLM agents as untrusted ring-3 programs</a></h2>
-        <div class="story-summary"><p>Today&#x27;s agent defenses live inside the agent, where it can influence them — so AaOS borrows the classic OS answer for untrusted code: a reference monitor outside the program. The kernel mediates file, shell, and network operations for an agent running in ring 3, bringing the 50-year-old hardware-enforced separation story to LLM agents. The framing — treat the agent runtime itself as the untrusted party — is the most architectural answer to prompt injection seen so far.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.16084v1" target="_blank" rel="noopener">APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving</a></h2>
+        <div class="story-summary"><p>APRO-MoE tackles mixture-of-experts serving when expert weights exceed CPU and GPU memory: instead of uniformly quantizing everything or stalling to fetch whole experts, it keeps a low-precision executable base resident and fetches only precision refinements from SSD. The authors describe adaptive precision decisions for prefill and concurrent decoding, where SSD traffic can otherwise bottleneck inference. It is a systems paper for anyone serving large sparse models on constrained memory budgets.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://arxiv.org/abs/2612.14231v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-06-arxiv-placeholder.svg" alt="QUASAR: query-adaptive sparse attention with recovery for video generation" loading="lazy">
+      <a class="thumb" href="https://arxiv.org/abs/2612.16085v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-05-arxiv-placeholder.svg" alt="Rethinking Mutation Testing When the Natural Language Specification Is the Program" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">arXiv (cs.CV)</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.14231v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.14231v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Jinhan Kim and Paolo Tonella (arXiv)</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.16085v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.16085v1" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.14231v1" target="_blank" rel="noopener">QUASAR: query-adaptive sparse attention with recovery for video generation</a></h2>
-        <div class="story-summary"><p>Long spatiotemporal attention is the inference bottleneck in video diffusion transformers, and most sparse-attention methods are tightly coupled to specific operator implementations. QUASAR selects KV blocks for exact computation via a block-relevance score, then recovers the contributions of the skipped blocks — decoupling the accuracy compensation from any particular sparse operator. The candidate-constrained variant lets it wrap an existing sparse-attention method and improve its speed-accuracy trade-off.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-07-vphone-windows-full-ios-as-a-windowed-app-on-x86.png" alt="vphone-windows: full iOS as a windowed app on x86-64 Windows" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">atomsprout (GitHub)</span>
-          <a class="orig" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener">vphone-windows: full iOS as a windowed app on x86-64 Windows</a></h2>
-        <div class="story-summary"><p>An emulated virtual iPhone running on QEMU, GPU-rendered through Vulkan, presented as an ordinary windowed application on x86-64 Windows — with active development (pushed this morning) and 1.6k stars. Running iOS under emulation with usable graphics is a serious systems-engineering achievement that doubles as a free cross-platform testing device. The repo documents the QEMU/ARM64 plumbing in enough detail to be a reference for anyone doing GPU-accelerated full-system emulation.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.16085v1" target="_blank" rel="noopener">Rethinking Mutation Testing When the Natural Language Specification Is the Program</a></h2>
+        <div class="story-summary"><p>SpecMut tests whether generated-code tests actually cover a natural-language specification by injecting small faults into clauses, regenerating code, and checking which tests fail. Its clause-to-test matrix distinguishes specification coverage from whether tests are grounded in changed requirements. As teams regenerate implementations from prompts and specs, this offers a concrete mutation-testing lens for requirements that are stated but never exercised.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-08-pixelcore-an-agent-skill-for-making-pixel-art-ga.png" alt="pixelcore: an agent skill for making pixel art games and animations" loading="lazy">
+      <a class="thumb" href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-06-covex-neuron-trainium-inference-kernels-and-serv.png" alt="Covex Neuron: Trainium inference kernels and serving stack" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">xikhar (GitHub)</span>
-          <a class="orig" href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Covex-Code (GitHub)</span>
+          <a class="orig" href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">pixelcore: an agent skill for making pixel art games and animations</a></h2>
-        <div class="story-summary"><p>A 2.3k-star skill package that gives coding agents a structured workflow for producing pixel art sprites, tilesets, and animations — the same skill-file pattern that&#x27;s reshaping how agents handle domains beyond code. Useful both as a practical asset generator for hobby game projects and as a study in how much domain knowledge (palettes, dithering, frame timing) can be productively encoded into an agent skill.</p></div>
+        <h2 class="story-title"><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex Neuron: Trainium inference kernels and serving stack</a></h2>
+        <div class="story-summary"><p>Covex Neuron is an open-source inference engine and kernel stack built around AWS Trainium, positioned as a vLLM-based route to production LLM serving on Amazon&#x27;s accelerator. The repository combines serving integration with Neuron Kernel Interface kernels, making it useful to inspect for practitioners evaluating non-CUDA inference paths. The code is the evidence here; benchmark and production-readiness claims need independent validation.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://huggingface.co/fzkun/mini-qwen4-moe-160m" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-09-mini-qwen4-moe-160m-a-from-scratch-shrunken-qwen.png" alt="mini-qwen4-moe-160m: a from-scratch shrunken Qwen4-MoE trained on one A100" loading="lazy">
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/IteraCompute/granite-docling-v2-2b-MXFP4" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-07-granite-docling-v2-2b-mxfp4-2b-document-vision-i.png" alt="granite-docling-v2-2b-MXFP4: 2B document vision in a 3.35-GiB checkpoint" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">fzkun</span>
-          <a class="orig" href="https://huggingface.co/fzkun/mini-qwen4-moe-160m" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/fzkun/mini-qwen4-moe-160m" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">IteraCompute</span>
+          <a class="orig" href="https://huggingface.co/IteraCompute/granite-docling-v2-2b-MXFP4" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/IteraCompute/granite-docling-v2-2b-MXFP4" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/fzkun/mini-qwen4-moe-160m" target="_blank" rel="noopener">mini-qwen4-moe-160m: a from-scratch shrunken Qwen4-MoE trained on one A100</a></h2>
-        <div class="story-summary"><p>Verified on the model card: 179.9M total / 76.7M active params, a 12-layer hybrid of 9 Gated DeltaNet + 3 full-attention layers with 16 routed experts (top-2), trained from scratch on a single A100 through a complete four-stage pipeline — pretrain, SFT, DPO, then GRPO/CISPO RL — with per-stage metrics published. Runs trivially on CPU or any small GPU. A compact, fully documented reproduction of modern frontier architecture ideas (hybrid linear attention, MoE, hyper-connections) at hobby scale.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/IteraCompute/granite-docling-v2-2b-MXFP4" target="_blank" rel="noopener">granite-docling-v2-2b-MXFP4: 2B document vision in a 3.35-GiB checkpoint</a></h2>
+        <div class="story-summary"><p>The model card describes a 2.68B-parameter mixed-precision OCP MXFP4 build of IBM&#x27;s Granite-Docling document-understanding model, with a reported checkpoint footprint of 3.35 GiB and support targets including RTX 30-series GPUs. It keeps vision, attention, and output components at BF16 while compressing text feed-forward matrices, a compromise intended to retain document-layout and OCR capability on smaller GPUs. This is community quantization, so treat size and quality figures as author-reported pending independent tests.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://huggingface.co/beyoru/eVi-TTS-282m-base" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/ai-10-evi-tts-282m-vietnamese-zero-shot-voice-cloning-.png" alt="eVi-TTS-282m: Vietnamese zero-shot voice cloning in 282M params" loading="lazy">
+      <a class="thumb" href="https://huggingface.co/AiRukua/kilat-150m-moe-base-4k-preview" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/ai-08-kilat-2-0-150m-moe-base-4k-preview.png" alt="Kilat 2.0 150M MoE Base 4K Preview" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">beyoru</span>
-          <a class="orig" href="https://huggingface.co/beyoru/eVi-TTS-282m-base" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/beyoru/eVi-TTS-282m-base" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">AiRukua</span>
+          <a class="orig" href="https://huggingface.co/AiRukua/kilat-150m-moe-base-4k-preview" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/AiRukua/kilat-150m-moe-base-4k-preview" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/beyoru/eVi-TTS-282m-base" target="_blank" rel="noopener">eVi-TTS-282m: Vietnamese zero-shot voice cloning in 282M params</a></h2>
-        <div class="story-summary"><p>Verified on the model card: 282M parameters, 48 kHz zero-shot voice cloning from 3-15 seconds of reference audio, faster than real time (RTF 0.15-0.25 on a shared GPU slice), with measured 78.7% fully-correct sentence accuracy and a best-of-4 mode that lifts long-sentence correctness to 99%. It handles numbers, dates, and mixed English code-switching the way Vietnamese speakers actually say them. A small, practical TTS build that fits comfortably in a few GB of VRAM.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/AiRukua/kilat-150m-moe-base-4k-preview" target="_blank" rel="noopener">Kilat 2.0 150M MoE Base 4K Preview</a></h2>
+        <div class="story-summary"><p>The model card presents a roughly 151M-parameter text model combining global exponential decay, latent multi-head attention, and a DeepSeek-style mixture of experts, with a 4,096-token context. It reports an additional 10.49B-token mid-training stage spanning science, math, code, and Indonesian text, and provides a Transformers quickstart for local inference. Its scale makes CPU experimentation feasible, while custom code and training metrics remain author claims rather than independent validation.</p></div>
       </div>
     </article>
     </section>
@@ -225,17 +193,15 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">A hobbyist&#x27;s full Ethernet switch ASIC tapeout with a field diary to match, an open GPU-accelerated EM simulator for KiCad, a local LLM running on an Arduino UNO Q, and three reproducible builds: a CoreXY teaching rig, a no-mod thermostat, and an embedded-tricks repository.</p>
+        <p class="section-summary">A repurposed touchscreen controller becomes a frequency generator, an artificial synapse project explores neuron interfacing, and a new extrusion technique pushes 3D-printed walls into tens-of-microns territory.</p>
       </div>
-      <span class="section-count" id="count-electronics">6 stories</span>
+      <span class="section-count" id="count-electronics">3 stories</span>
     </div>
     <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
-<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
 <button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
-<button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
-<button class="chip" data-filter-source="arduino" style="--c:#00979d">Arduino</button>
+<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -243,99 +209,51 @@
     </section>
     <section class="stories" data-section-stories="electronics">
       
-    <article class="story" data-section="electronics" data-source="other" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://essenceia.github.io/projects/expresso/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/electronics-01-building-a-networking-switch-asic-chip.gif" alt="Building a networking switch ASIC chip" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#22d3ee">WB</span>
-          <span class="by">Julia Desmazes (Essenceia)</span>
-          <a class="orig" href="https://essenceia.github.io/projects/expresso/" target="_blank" rel="noopener">Web ›</a><a class="discuss" href="https://essenceia.github.io/projects/expresso/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://essenceia.github.io/projects/expresso/" target="_blank" rel="noopener">Building a networking switch ASIC chip</a></h2>
-        <div class="story-summary"><p>A fully open-source, complete tapeout of a 4-port 100 Mbps cut-through Ethernet switch — fabricated through wafer.space as a real chip, with wedge bonding, power-domain analysis, and a full-chip floorplan documented end to end. The level of detail (packaging decisions, 7-track standard-cell constraints, running I/O and core at the same 5V rail) is the missing manual for anyone considering a hobbyist ASIC run outside Tiny Tapeout. Rare access to the whole lifecycle from RTL to a bonded part.</p></div>
-      </div>
-    </article>
-
     <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/electronics-02-the-trials-and-tribulations-of-designing-an-asic.jpg" alt="The trials and tribulations of designing an ASIC in a short time" loading="lazy">
+      <a class="thumb" href="https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/electronics-01-the-cheap-yellow-display-becomes-a-frequency-gen.jpg" alt="The Cheap Yellow Display Becomes A Frequency Generator" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Jenny List (Hackaday)</span>
-          <a class="orig" href="https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/" target="_blank" rel="noopener">The trials and tribulations of designing an ASIC in a short time</a></h2>
-        <div class="story-summary"><p>Hackaday&#x27;s write-up of the same Expresso switch ASIC, framing it as the leading edge of a shift: hobbyist chip fabrication via commercial shuttle services is still unusual in 2026, and this project documents the wafer.space path in unusual depth. A good companion to the primary project log — Jenny List pulls out the process lessons (what a fab actually needs from you, where timelines slip) for readers who won&#x27;t wade through the full engineering diary.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://blog.adafruit.com/2026/12/09/an-pen-source-gpu-first-em-simulation-for-kicad/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/electronics-03-adafruit-placeholder.svg" alt="FieldForge: an open-source, GPU-first EM simulation for KiCad" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">0xSufi (via Adafruit)</span>
-          <a class="orig" href="https://blog.adafruit.com/2026/12/09/an-pen-source-gpu-first-em-simulation-for-kicad/" target="_blank" rel="noopener">Adafruit ›</a><a class="discuss" href="https://blog.adafruit.com/2026/12/09/an-pen-source-gpu-first-em-simulation-for-kicad/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/09/an-pen-source-gpu-first-em-simulation-for-kicad/" target="_blank" rel="noopener">FieldForge: an open-source, GPU-first EM simulation for KiCad</a></h2>
-        <div class="story-summary"><p>FieldForge targets PCB signal integrity up to 50 GHz: select a net or differential pair in KiCad, and the plugin pulls geometry and stackup over the IPC API, builds a meshed openEMS or Palace model, solves it on a GPU, and plots S-parameters — Smith charts included — back inside KiCad. Adaptive band synthesis needs only 8-12 solves per frequency band, and results land as Touchstone files and JSON reports. When board-level EM analysis is one plugin click away, &#x27;simulate before fab&#x27; stops being a specialist activity.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="electronics" data-source="arduino" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.arduino.cc/2026/12/09/running-a-local-llm-on-the-arduino-uno-q-board-a-hands-on-project-using-arduino-app-lab/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/electronics-04-running-a-local-llm-on-the-arduino-uno-q-board.jpg" alt="Running a local LLM on the Arduino UNO Q board" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#00979d">Ar</span>
-          <span class="by">Arduino Blog</span>
-          <a class="orig" href="https://blog.arduino.cc/2026/12/09/running-a-local-llm-on-the-arduino-uno-q-board-a-hands-on-project-using-arduino-app-lab/" target="_blank" rel="noopener">Arduino ›</a><a class="discuss" href="https://blog.arduino.cc/2026/12/09/running-a-local-llm-on-the-arduino-uno-q-board-a-hands-on-project-using-arduino-app-lab/" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://blog.arduino.cc/2026/12/09/running-a-local-llm-on-the-arduino-uno-q-board-a-hands-on-project-using-arduino-app-lab/" target="_blank" rel="noopener">Running a local LLM on the Arduino UNO Q board</a></h2>
-        <div class="story-summary"><p>A hands-on walkthrough of running a small language model entirely offline on the UNO Q&#x27;s MPU side via Arduino App Lab: a live chatbot wired to a temperature/humidity Modulino, plus batch analysis over larger chunks with a bigger model. The measured takeaway is the honest part — tokens/sec on embedded-class hardware forces you to pick the right model for the task rather than the biggest one that fits. A concrete reference for anyone adding natural-language interfaces to sensor devices without cloud dependency.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/" target="_blank" rel="noopener">The Cheap Yellow Display Becomes A Frequency Generator</a></h2>
+        <div class="story-summary"><p>A Cheap Yellow Display, the low-cost ESP32 touchscreen board popular in maker projects, is repurposed as a frequency generator. The build turns a compact controller into a useful bench instrument rather than another generic smart-home screen. Check the project details for its output range and interface before using it as calibrated test equipment.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/electronics-05-printable-corexy-demo-shows-you-the-ropes.jpg" alt="Printable CoreXY demo shows you the ropes" loading="lazy">
+      <a class="thumb" href="https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/electronics-02-interfacing-with-neurons-using-an-artificial-pos.jpg" alt="Interfacing with Neurons Using an Artificial Post-Synaptic Neuron" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">PeithonKing (via Hackaday)</span>
-          <a class="orig" href="https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/" target="_blank" rel="noopener">Printable CoreXY demo shows you the ropes</a></h2>
-        <div class="story-summary"><p>A handheld, entirely 3D-printed (minus string) CoreXY kinematics demonstrator: two knobs replace the steppers, and turning them shows how overlapping belts translate independent motor rotations into X/Y tool motion — and why an Etch-a-Sketch is not CoreXY. The OpenSCAD script even animates in the Customizer view when you move sliders. A clever teaching build for the most misunderstood part of modern printer motion systems.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/" target="_blank" rel="noopener">Interfacing with Neurons Using an Artificial Post-Synaptic Neuron</a></h2>
+        <div class="story-summary"><p>This project explores the electronics challenge of communicating with biological neurons by building an artificial post-synaptic element. The engineering lies at the interface between electronic signals and neuronal behavior, where the two systems&#x27; operating characteristics differ sharply. The article is a project lead and overview; consult the underlying research and methods for experimental details.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/electronics-06-taming-an-aircon-without-touching-it.jpg" alt="Taming an aircon, without touching it" loading="lazy">
+    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/electronics-03-johns-hopkins-develops-3d-printing-method-for-27.jpg" alt="Johns Hopkins develops 3D printing method for 27-micron walls" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Setownley (via Hackaday)</span>
-          <a class="orig" href="https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="src-tag" style="--c:#14b8a6">3D</span>
+          <span class="by">3D Printing Industry</span>
+          <a class="orig" href="https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/" target="_blank" rel="noopener">3D Print ›</a><a class="discuss" href="https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/" target="_blank" rel="noopener">Taming an aircon, without touching it</a></h2>
-        <div class="story-summary"><p>A Midea portable AC that never turns its fan off gets an external ESP32-C3 thermostat that switches it over WiFi using the unit&#x27;s own home-automation protocol — no warranty-voiding surgery, just a DHT11, a small OLED, and MicroPython. The non-invasive approach is the reusable pattern: speak the appliance&#x27;s existing protocol from outside rather than hacking its internals. All open on GitHub.</p></div>
+        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/" target="_blank" rel="noopener">Johns Hopkins develops 3D printing method for 27-micron walls</a></h2>
+        <div class="story-summary"><p>Researchers at Johns Hopkins developed line-extrusion 3D printing, a material-extrusion process reported to produce walls as thin as 27 micrometers while reducing surface roughness and waviness. The approach uses a specially designed nozzle to control deposited lines more precisely than conventional extrusion. The university paper and announcement are the best places to assess the measurements and limits.</p></div>
       </div>
     </article>
     </section>
@@ -345,15 +263,15 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">Chandra confirms the tightest known supermassive black hole pair in the young universe, MIT proves a neutrino laser is fundamentally impossible, Enceladus may naturally concentrate biosignatures into ice grains, and Kodak revives microfilm as cyber-attack-proof archiving.</p>
+        <p class="section-summary">Mercury&#x27;s first simultaneous two-orbiter mission begins, NASA citizen scientists pass a publication milestone, and a hot Jupiter&#x27;s transits vanish as its orbit wobbles out of our line of sight.</p>
       </div>
-      <span class="section-count" id="count-interesting-news">6 stories</span>
+      <span class="section-count" id="count-interesting-news">3 stories</span>
     </div>
     <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
-<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
 <button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="esa" style="--c:#4f8ef7">ESA</button>
 <button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
@@ -362,99 +280,51 @@
     </section>
     <section class="stories" data-section-stories="interesting-news">
       
-    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/interesting-news-01-nasa-s-chandra-confirms-record-breaking-black-ho.jpg" alt="NASA&#x27;s Chandra confirms record-breaking black hole pair" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="esa" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/interesting-news-01-arrival-bepicolombo-becomes-first-two-spacecraft.jpg" alt="Arrival: BepiColombo becomes first two-spacecraft mission at Mercury" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#4f8ef7">ESA</span>
+          <span class="by">European Space Agency</span>
+          <a class="orig" href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" target="_blank" rel="noopener">ESA ›</a><a class="discuss" href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" target="_blank" rel="noopener">Arrival: BepiColombo becomes first two-spacecraft mission at Mercury</a></h2>
+        <div class="story-summary"><p>ESA and JAXA&#x27;s BepiColombo mission separated its Mercury Planetary Orbiter and Mio spacecraft on 9 December, making it the first mission to orbit Mercury with two spacecraft simultaneously. Measurements from two locations should give researchers a more complete view of the planet and its interaction with the solar wind. The separation followed an eight-year journey from launch in 2018.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/interesting-news-02-more-than-1000-nasa-volunteers-have-co-authored-.jpg" alt="More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#fc3d21">NA</span>
-          <span class="by">NASA / CfA (ApJ, ApJL)</span>
-          <a class="orig" href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="by">NASA Science Editorial Team</span>
+          <a class="orig" href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" target="_blank" rel="noopener">More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers</a></h2>
+        <div class="story-summary"><p>NASA reports that more than 1,000 volunteers in its science projects have co-authored peer-reviewed papers with project researchers, with volunteers listed as first author on 30 of them. Their contributions range from analyzing space-telescope observations to gathering observations with their own equipment. It is a concrete measure of citizen science producing research outputs, rather than participation alone.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261209060225.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-11/interesting-news-03-astronomers-discover-the-first-known-disappearin.webp" alt="Astronomers discover the first known disappearing planet" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">University of California, Los Angeles (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261209060225.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261209060225.htm" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" target="_blank" rel="noopener">NASA's Chandra confirms record-breaking black hole pair</a></h2>
-        <div class="story-summary"><p>Chandra found direct evidence for the tightest orbiting pair of supermassive black holes known in the young universe: only 570 light-years apart in MG B2016+112, seen when the universe was about 2 billion years old. The detection needed gravitational lensing as a natural magnifying glass — no telescope can resolve such a pair at that distance directly — and the 2021 candidate detection is now confirmed as two objects, not a magnified jet. Published across The Astrophysical Journal and ApJ Letters; such close pairs are the missing data point for how quickly early galaxies and their black holes grew.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261207182505.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/interesting-news-02-the-universe-s-ghostliest-particles-expose-a-hid.webp" alt="The universe&#x27;s ghostliest particles expose a hidden limit of quantum physics" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">MIT (via ScienceDaily; PRL)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261207182505.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261207182505.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261207182505.htm" target="_blank" rel="noopener">The universe's ghostliest particles expose a hidden limit of quantum physics</a></h2>
-        <div class="story-summary"><p>MIT physicists (Ketterle&#x27;s group) published two Physical Review Letters explaining why a proposed neutrino laser cannot work: radioactive atoms recoil too violently to sustain the superradiant amplification, and neutrinos carry a quantum &#x27;anti-memory&#x27; that actively resists forming a concentrated beam. A rare result that proves fundamental impossibility rather than engineering difficulty — negative results that close off entire research directions are the backbone of physics.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261207182459.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/interesting-news-03-saturn-s-icy-moon-may-be-making-alien-life-easie.webp" alt="Saturn&#x27;s icy moon may be making alien life easier to find" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">UC Riverside (via ScienceDaily; Science Advances)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261207182459.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261207182459.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261207182459.htm" target="_blank" rel="noopener">Saturn's icy moon may be making alien life easier to find</a></h2>
-        <div class="story-summary"><p>Analysis of Cassini&#x27;s Cosmic Dust Analyzer data shows Enceladus&#x27;s ocean spray undergoes slow freezing and fragmentation that segregates and concentrates chemical compounds into individual ice grains — meaning biosignatures, if any exist, would be concentrated in a small fraction of the grains already sampling a spacecraft can fly through. Published in Science Advances with Cassini CDA observations. It reframes the search strategy: instead of more sensitive instruments, you may just need to know which grains to read.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261208005142.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/interesting-news-04-man-starts-seeing-his-cat-s-eyes-on-human-faces-.webp" alt="Man starts seeing his cat&#x27;s eyes on human faces after brain surgery" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Dartmouth College (via ScienceDaily; Cortex)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261208005142.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261208005142.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261208005142.htm" target="_blank" rel="noopener">Man starts seeing his cat's eyes on human faces after brain surgery</a></h2>
-        <div class="story-summary"><p>Dartmouth researchers documented a case of palinopsia in which a man&#x27;s face perception blended with whichever face he saw first that morning — his cat&#x27;s almond eyes and stripes appearing on humans, or vice versa — 40 years after the classic &#x27;poodle-face&#x27; case described in the same journal. The team co-created AI visualizations with the patient to reconstruct the percepts, turning a rare symptom into a probe of how face-processing networks fuse memory with perception. Published in Cortex.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261208005146.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/interesting-news-05-one-earthquake-can-trigger-another-thousands-of-.webp" alt="One earthquake can trigger another thousands of miles away — now we may know why" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">University of Hong Kong (via ScienceDaily; Science Advances)</span>
-          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261208005146.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://www.sciencedaily.com/releases/2026/12/261208005146.htm" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261208005146.htm" target="_blank" rel="noopener">One earthquake can trigger another thousands of miles away — now we may know why</a></h2>
-        <div class="story-summary"><p>Simulations from HKU, published in Science Advances, suggest passing seismic waves raise fluid pressure inside distant faults, slowly weakening them without rupturing — so triggered quakes can fire long after the waves are gone, and the mechanism also explains why Rayleigh waves trigger more earthquakes than the stronger-shearing Love waves. It resolves two standing puzzles in remote dynamic triggering with one mechanism. Relevant well beyond academia for hazard models in regions far from any epicenter.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="interesting-news" data-source="hn" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-10/interesting-news-06-kodak-revives-microfilm-for-long-term-records-pr.jpg" alt="Kodak revives microfilm for long-term records preservation" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#ff8000">HN</span>
-          <span class="by">Eastman Kodak (press release)</span>
-          <a class="orig" href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50818663" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/" target="_blank" rel="noopener">Kodak revives microfilm for long-term records preservation</a></h2>
-        <div class="story-summary"><p>Kodak announced it will resume manufacturing microfilm in 2027 — camera negative, duplicating, and document archiving film — positioning it as cyber-attack-proof archiving for governments, universities, and libraries. The timing is not nostalgia: the industry&#x27;s last remaining major supplier exited in 2025, and rising ransomware risk is pushing institutions toward hybrid analog/digital archival strategies. Centuries-scale storage keeps being reinvented, and this time the pitch is a security feature.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261209060225.htm" target="_blank" rel="noopener">Astronomers discover the first known disappearing planet</a></h2>
+        <div class="story-summary"><p>The hot Jupiter TOI-2535 b did not physically vanish: TESS observations show its transits grew shorter and shallower before stopping in 2026, as gravitational interactions with an unseen companion tilted its orbit out of Earth&#x27;s viewing line. The UCLA-led team estimates that the transits may not return for 30–50 years, based on the system&#x27;s changing orbital geometry. The study in The Astrophysical Journal Letters turns an apparent disappearance into a rare, directly observed example of orbital evolution.</p></div>
       </div>
     </article>
     </section>
@@ -462,7 +332,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Thursday, December 10, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Friday, December 11, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
