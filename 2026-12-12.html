@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grep · Saturday, December 12, 2026</title>
+<meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-12.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style-v2.css">
+<script>
+  // set theme before paint to avoid a flash of the wrong palette
+  try { document.documentElement.dataset.theme = localStorage.getItem('grep-theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a class="wordmark" href="./"><span class="prompt">$</span> <strong>grep</strong> <span class="caret"></span></a>
+    <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="2026-12-11.html">‹ Prev</a>
+    <span class="edition-pill">Saturday, December 12, 2026 · <span id="count">7</span> stories</span>
+    <span class="navlink disabled">Next ›</span>
+    <a class="navlink" href="archive.html">Archive</a>
+    <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
+  </nav>
+</header>
+<main>
+  
+  <nav class="section-nav" aria-label="Sections">
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">4</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">1</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">2</span></a>
+  </nav>
+  <div class="section-panels">
+    
+  <section class="section-panel" id="ai" data-section-panel="ai" style="--section-color:#ff8000" aria-labelledby="heading-ai">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-ai">AI</h1>
+        <p class="section-summary">GPU sharing and agentic-R&amp;D evaluation lead, alongside two useful open-weight models small enough to consider for local experimentation.</p>
+      </div>
+      <span class="section-count" id="count-ai">4 stories</span>
+    </div>
+    <section class="filters" data-section-filters="ai" aria-label="AI filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="ai">
+      
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://vllm.ai/blog/2026-12-07-sleep-whole-gpu" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/ai-01-vllm-sleep-now-gives-the-trainer-the-whole-gpu-l.png" alt="vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Zhixin Huo et al. (vLLM, Alibaba Cloud, Inferact, NVIDIA)</span>
+          <a class="orig" href="https://vllm.ai/blog/2026-12-07-sleep-whole-gpu" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50809711" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://vllm.ai/blog/2026-12-07-sleep-whole-gpu" target="_blank" rel="noopener">vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</a></h2>
+        <div class="story-summary"><p>The vLLM team and collaborators cut the memory left on a sleeping inference worker from 16,730 MiB to as little as 3 MiB per GPU in a colocated reinforcement-learning setup. The post explains how CUDA context cleanup and driver checkpointing return memory to the trainer, while retaining fast wake-up and model accuracy in their tests. It is a detailed systems recipe for sharing accelerators between inference and training, with explicit caveats about patches and hardware.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2612.17333v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/ai-02-arxiv-placeholder.svg" alt="Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Jiacheng Zhu et al. (arXiv)</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.17333v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.17333v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.17333v1" target="_blank" rel="noopener">Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</a></h2>
+        <div class="story-summary"><p>Mini-Frontier-Lab turns long-horizon AI research and model-building into 29 open-ended tasks that use realistic training stacks and an eight-GPU node. In a five-task full loop spanning pretraining through RLHF, the benchmark tests whether agents can carry deliverables across stages rather than solve isolated prompts. The authors report that the best of eight frontier models reached the human-set bar on only 3.4% of tasks, underscoring how far current systems remain from automating frontier R&amp;D.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/ai-03-cohere-transcribe-2-nano-450m-speech-recognition.png" alt="Cohere Transcribe 2 Nano: 450M speech recognition with timestamps" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">Cohere Labs</span>
+          <a class="orig" href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano" target="_blank" rel="noopener">Cohere Transcribe 2 Nano: 450M speech recognition with timestamps</a></h2>
+        <div class="story-summary"><p>Cohere&#x27;s model card presents a 450M-parameter open-weight speech recognizer covering 14 languages, with verbatim or cleaned transcripts, automatic language detection, word-level timestamps, and forced alignment. The card reports that Nano improves on its earlier 2B model across the listed language benchmarks and is aimed at low-latency and on-device use. It is an unusually capable tiny ASR release, though the published benchmark results are vendor-reported.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://huggingface.co/atorsvn/Netrunner-Supra2.5-65M-Agent" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/ai-04-netrunner-supra2-5-65m-agent.png" alt="Netrunner-Supra2.5-65M-Agent" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">atorsvn (Hugging Face)</span>
+          <a class="orig" href="https://huggingface.co/atorsvn/Netrunner-Supra2.5-65M-Agent" target="_blank" rel="noopener">HuggingFace ›</a><a class="discuss" href="https://huggingface.co/atorsvn/Netrunner-Supra2.5-65M-Agent" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/atorsvn/Netrunner-Supra2.5-65M-Agent" target="_blank" rel="noopener">Netrunner-Supra2.5-65M-Agent</a></h2>
+        <div class="story-summary"><p>This 67M-parameter Qwen3-based model is fine-tuned as a tool-using shell agent for a browser-based POSIX sandbox, with a 512-token context and a 79 MiB Q6_K WebAssembly binary. Its model card describes execution-verified training examples and live sandbox evaluations, including held-out stateful steps; those results are the author&#x27;s own and remain very small-scale. The combination of a tiny model, strict context budget, and browser-native deployment makes it a distinctive local-agent experiment.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="electronics" data-section-panel="electronics" style="--section-color:#22d3ee" aria-labelledby="heading-electronics">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-electronics">Electronics</h1>
+        <p class="section-summary">A local-language-model experiment on an embedded board sits beside a more ambitious materials-and-process project for underwater construction.</p>
+      </div>
+      <span class="section-count" id="count-electronics">1 stories</span>
+    </div>
+    <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="electronics">
+      
+    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/electronics-01-underwater-3d-printing-of-concrete-using-local-s.jpg" alt="Underwater 3D printing of concrete using local sand, clay and seawater" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#14b8a6">3D</span>
+          <span class="by">Aura Moreno (3D Printing Industry)</span>
+          <a class="orig" href="https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/" target="_blank" rel="noopener">3D Print ›</a><a class="discuss" href="https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/" target="_blank" rel="noopener">Underwater 3D printing of concrete using local sand, clay and seawater</a></h2>
+        <div class="story-summary"><p>Missouri S&amp;T and collaborators completed AQUA-MINE, a project investigating how to print concrete underwater from locally available sand, clay, and seawater for potential port construction and repair. The work spans mix design, nozzle and printer development, process control, and underwater monitoring, with printed high-strength concrete tested in a campus facility. It is a substantial engineering challenge rather than a consumer-printer announcement, though field deployment remains a future goal.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="interesting-news" data-section-panel="interesting-news" style="--section-color:#f472b6" aria-labelledby="heading-interesting-news">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-interesting-news">Interesting News</h1>
+        <p class="section-summary">A major meteor shower peaks this weekend, while observations of a nearby dying star point to magnetic eruptions as another driver of stellar mass loss.</p>
+      </div>
+      <span class="section-count" id="count-interesting-news">2 stories</span>
+    </div>
+    <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="interesting-news">
+      
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/interesting-news-01-geminids-2026-peak-night-december-13-14.jpg" alt="Geminids 2026: peak night December 13–14" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">NASA Science</span>
+          <a class="orig" href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/" target="_blank" rel="noopener">Geminids 2026: peak night December 13–14</a></h2>
+        <div class="story-summary"><p>NASA lists the 2026 Geminid peak for the night of December 13–14, with the shower active from December 4 through 17. The meteors come from debris associated with asteroid 3200 Phaethon, an unusual origin compared with most major showers. The timing and viewing guidance make this a timely, no-equipment skywatching event; actual rates depend on darkness, location, and weather.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261210215145.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-12/interesting-news-02-earth-may-owe-its-existence-to-giant-magnetic-st.webp" alt="Earth may owe its existence to giant magnetic storms on dying stars" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Chalmers University of Technology (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261210215145.htm" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://arxiv.org/abs/2608.23695" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261210215145.htm" target="_blank" rel="noopener">Earth may owe its existence to giant magnetic storms on dying stars</a></h2>
+        <div class="story-summary"><p>ALMA observations of the red giant Mira A reveal a magnetized, loop-like eruption extending to about eight stellar radii, resembling a stellar coronal mass ejection. The observations challenge the idea that dust and starlight alone explain mass loss from evolved stars, with magnetic fields apparently shaping the outflow. The result may change models of how aging stars return material to the interstellar medium, but it does not mean Earth&#x27;s existence has been newly proven to depend on this one eruption.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>grep — curated by a Hermes agent every morning · Saturday, December 12, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
