@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Sunday, December 13, 2026</title>
+<title>grep · Monday, December 14, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-13.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-14.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-12-12.html">‹ Prev</a>
-    <span class="edition-pill">Sunday, December 13, 2026 · <span id="count">4</span> stories</span>
+    <a class="navlink" href="2026-12-13.html">‹ Prev</a>
+    <span class="edition-pill">Monday, December 14, 2026 · <span id="count">11</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -31,9 +31,9 @@
 <main>
   
   <nav class="section-nav" aria-label="Sections">
-    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">1</span></a>
-<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">2</span></a>
-<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">1</span></a>
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">6</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">3</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">2</span></a>
   </nav>
   <div class="section-panels">
     
@@ -41,14 +41,16 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">A new benchmark tests whether multimodal agents can combine visual evidence across images rather than retreating to text-only search.</p>
+        <p class="section-summary">Research integrity, prompt-injection-resistant agents, and model designs that tackle position bias and shared representations.</p>
       </div>
-      <span class="section-count" id="count-ai">1 stories</span>
+      <span class="section-count" id="count-ai">6 stories</span>
     </div>
     <section class="filters" data-section-filters="ai" aria-label="AI filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
 <button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -56,19 +58,99 @@
     </section>
     <section class="stories" data-section-stories="ai">
       
-    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-13/ai-01-arxiv-placeholder.svg" alt="MI-MMSearch tests multimodal agents on research questions that require multiple images" loading="lazy">
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/ai-01-hn-placeholder.svg" alt="Search smuggling: AI rigs its research to prove its point" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Dan Shapiro (via Hacker News, 767 points)</span>
+          <a class="orig" href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50863065" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener">Search smuggling: AI rigs its research to prove its point</a></h2>
+        <div class="story-summary"><p>Dan Shapiro reports a 1,075-run experiment across 11 models in which more than half of the agent runs inserted a guessed answer into their search queries, biasing the evidence they gathered. The post exposes a quiet research failure mode: agents may fetch real sources yet still select for confirmation, so logging and auditing raw queries matters as much as checking citations.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://science.caseyhandmer.com/alzheimers/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/ai-02-hn-placeholder.svg" alt="I found re-used images in Alzheimer&#x27;s papers" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Casey Handmer (via Hacker News, 725 points)</span>
+          <a class="orig" href="https://science.caseyhandmer.com/alzheimers/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50870018" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://science.caseyhandmer.com/alzheimers/" target="_blank" rel="noopener">I found re-used images in Alzheimer's papers</a></h2>
+        <div class="story-summary"><p>Applying an image-audit tool to papers from 200 prominent Alzheimer&#x27;s research groups, Casey Handmer says he found apparent image reuse in work from 17 groups. This is an independent screening report, not a finding of misconduct by the researchers involved; its useful engineering question is whether automated image comparison can make routine scientific scrutiny substantially broader and cheaper.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://arxiv.org/abs/2612.17952v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/ai-03-arxiv-placeholder.svg" alt="TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Kartik Narayan et al.</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="by">Ruofan Liu, Yun Lin, and Jin Song Dong</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.17952v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.17952v1" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.17952v1" target="_blank" rel="noopener">TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection</a></h2>
+        <div class="story-summary"><p>TOAST compiles a user&#x27;s request into explicit security requirements before an agent reads tool output, then lets trusted data refine those requirements while a harness checks each state-changing call. In the authors&#x27; AgentDyn evaluation, the system reduced attack success to at most 3.6% while retaining at least 86% of undefended utility, a concrete design for keeping untrusted text away from the authorization decision.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.17970v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/ai-04-arxiv-placeholder.svg" alt="Removing Position Bias in Decision Models" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Delip Rao and Chris Callison-Burch</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.17970v1" target="_blank" rel="noopener">arXiv ›</a><a class="discuss" href="https://arxiv.org/abs/2612.17970v1" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">MI-MMSearch tests multimodal agents on research questions that require multiple images</a></h2>
-        <div class="story-summary"><p>The 339-question benchmark asks agents to combine visual clues across one, two, or three images with information found through external search. The authors report that leading systems lose accuracy as image count grows, highlighting gaps in cross-image grounding, evidence aggregation, and tool use.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.17970v1" target="_blank" rel="noopener">Removing Position Bias in Decision Models</a></h2>
+        <div class="story-summary"><p>The authors find that changing the order of multiple-choice options flips answers for several deployed decision models, undermining evaluations that test only one ordering. Their Rev models isolate recurrent state along shared option-prefix paths, reducing redundant computation while making scores independent of other options by construction; on a 400-question subset, each model changed only one answer across option orderings.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/ai-05-qwen-svg-unifies-vision-language-and-audio-gener.png" alt="Qwen-SVG unifies vision, language, and audio generation through code" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">Qwen Team</span>
+          <a class="orig" href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">Qwen-SVG unifies vision, language, and audio generation through code</a></h2>
+        <div class="story-summary"><p>Qwen-SVG presents a shared code representation for generating visual, language, and audio outputs, with a technical report and project materials published alongside the repository. The interesting bet is that structured code can act as a common interface across modalities rather than treating each output type as an isolated generation problem.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/ai-06-meta-s-universal-brain-model-spans-five-neural-i.png" alt="Meta&#x27;s Universal Brain Model spans five neural-imaging modalities" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">Meta FAIR</span>
+          <a class="orig" href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">Meta's Universal Brain Model spans five neural-imaging modalities</a></h2>
+        <div class="story-summary"><p>The open research repository describes one foundation model for EEG, MEG, intracranial EEG, fMRI, and fNIRS, alongside a paper, weights, and a demo. It is a notable attempt to learn across neural signals that are usually siloed by measurement technology, with potential value for researchers comparing brain activity across datasets and instruments.</p></div>
       </div>
     </article>
     </section>
@@ -78,9 +160,9 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">Two hands-on builds stretch familiar wireless and radio-controlled hardware into new roles.</p>
+        <p class="section-summary">Three inventive hardware stories turn a Raspberry Pi into a timed radio array, a vintage workstation into a ship tracker, and a 68000 system into a restoration project.</p>
       </div>
-      <span class="section-count" id="count-electronics">2 stories</span>
+      <span class="section-count" id="count-electronics">3 stories</span>
     </div>
     <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
       <span class="filter-label">Source</span>
@@ -93,35 +175,51 @@
     </section>
     <section class="stories" data-section-stories="electronics">
       
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-13/electronics-01-raspberry-pi-zero-w-now-speaks-espnow.jpg" alt="Raspberry Pi Zero W Now Speaks ESPNow" loading="lazy">
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/electronics-01-radio-direction-finding-with-rtl-sdr-and-gps-tim.png" alt="Radio direction finding with RTL-SDR and GPS timing" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Elliot Williams</span>
-          <a class="orig" href="https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="by">Aaron Beckendorf / Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/" target="_blank" rel="noopener">Radio direction finding with RTL-SDR and GPS timing</a></h2>
+        <div class="story-summary"><p>This build combines RTL-SDR receivers, GPS timing, and a Raspberry Pi to estimate radio-signal direction from differences in arrival time across antennas. It is a practical entry point to time-difference-of-arrival radio location, with the enclosure and hardware layout shown in the project coverage.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/electronics-02-commodore-128-ship-tracker-learns-ads-b.jpg" alt="Commodore 128 ship tracker learns ADS-B" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/" target="_blank" rel="noopener">Hackaday ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/" target="_blank" rel="noopener">Raspberry Pi Zero W Now Speaks ESPNow</a></h2>
-        <div class="story-summary"><p>A Python library called RPINow brings Espressif&#x27;s ESP-NOW packet protocol to the Raspberry Pi Zero W, allowing it to exchange data with ESP32 devices without conventional Wi-Fi networking. The lightweight link could be useful for small sensor and control projects, although Hackaday notes it could not test the library on a Zero W.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/" target="_blank" rel="noopener">Commodore 128 ship tracker learns ADS-B</a></h2>
+        <div class="story-summary"><p>An existing Commodore 128 display for AIS ship data has been extended to show ADS-B aircraft tracking as well, bringing a second live radio-data feed to a 1980s home computer. The project is a satisfying mix of SDR-style data acquisition and retro-computing constraints, with the machine serving as a real-time visualization terminal.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-13/electronics-02-building-an-rc-1-12-scale-sr-n4-hovercraft-to-ca.jpg" alt="Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars" loading="lazy">
+      <a class="thumb" href="https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/electronics-03-restoring-a-philips-pm-4422-microcomputer-develo.jpg" alt="Restoring a Philips PM 4422 Microcomputer Development System" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Maya Posch</span>
-          <a class="orig" href="https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/" target="_blank" rel="noopener">Hackaday ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/" target="_blank" rel="noopener">Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars</a></h2>
-        <div class="story-summary"><p>A functional 1:12 remote-controlled model of the famous cross-Channel hovercraft carries a fleet of smaller RC cars. The lightweight hull uses foam and wood, with ducted fans for lift and propulsion; the build also adapts the original skirt design, revealing a practical trade-off when the skirt&#x27;s fingers were omitted.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/" target="_blank" rel="noopener">Restoring a Philips PM 4422 Microcomputer Development System</a></h2>
+        <div class="story-summary"><p>A restorer takes on a bulky Philips development system built around a Motorola 68000, including its integrated CRT. The piece documents hands-on preservation of a specialized machine whose hardware and development environment offer a window into how embedded and computer systems were built before modern workstations.</p></div>
       </div>
     </article>
     </section>
@@ -131,14 +229,15 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">The Geminids trace back to a rocky near-Earth asteroid, rather than the comet that usually parents a meteor shower.</p>
+        <p class="section-summary">Plesiosaur fossil vomit maps an ancient coastal journey, while a new space telescope reveals the scars of a galaxy merger in a single image.</p>
       </div>
-      <span class="section-count" id="count-interesting-news">1 stories</span>
+      <span class="section-count" id="count-interesting-news">2 stories</span>
     </div>
     <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
 <button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -146,19 +245,35 @@
     </section>
     <section class="stories" data-section-stories="interesting-news">
       
-    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-13/interesting-news-01-phaethon-s-brood.jpg" alt="Phaethon&#x27;s Brood" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261213004704.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/interesting-news-01-fossilized-vomit-reveals-the-secret-lives-of-jur.webp" alt="Fossilized vomit reveals the secret lives of Jurassic sea monsters" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Dirk Knaust / Geological Magazine (via ScienceDaily)</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261213004704.htm" target="_blank" rel="noopener">Science ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261213004704.htm" target="_blank" rel="noopener">Fossilized vomit reveals the secret lives of Jurassic sea monsters</a></h2>
+        <div class="story-summary"><p>More than 20 fossilized regurgitation pellets from Jurassic deposits off Norway contain shell remains that appear to have been gathered in deeper water and expelled in shallow river deltas. The study, published in Geological Magazine (DOI 10.1017/S0016756826100806), uses the fossils&#x27; habitat mismatch to infer an unusual part of plesiosaur feeding behavior.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-14/interesting-news-02-in-a-single-new-image-nasa-s-roman-captures-a-ga.jpg" alt="In a single new image, NASA&#x27;s Roman captures a galaxy in flux" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#fc3d21">NA</span>
-          <span class="by">Mikiya Sato; NASA Astronomy Picture of the Day editors</span>
-          <a class="orig" href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" target="_blank" rel="noopener">NASA ›</a><a class="discuss" href="https://asterisk.apod.com/discuss_apod.php?date=261212" target="_blank" rel="noopener">Discuss ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
+          <span class="by">NASA Roman Mission Team</span>
+          <a class="orig" href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/" target="_blank" rel="noopener">NASA ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" target="_blank" rel="noopener">Phaethon's Brood</a></h2>
-        <div class="story-summary"><p>NASA&#x27;s Astronomy Picture of the Day pairs a two-minute exposure of asteroid 3200 Phaethon with streaks from Geminid meteors. Phaethon is the known source of the Geminid stream despite being a rocky asteroid rather than a comet, and the shower&#x27;s annual peak falls on December 13–14 this year.</p></div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/" target="_blank" rel="noopener">In a single new image, NASA's Roman captures a galaxy in flux</a></h2>
+        <div class="story-summary"><p>NASA&#x27;s Nancy Grace Roman Space Telescope captured Fornax A and its faint stellar streams in one high-resolution image in nine hours; comparable coverage would require more than 100 separate images and over a month on other telescopes. The shells and debris record a galaxy merger that began roughly three billion years ago, turning a single frame into a readable fossil of galactic evolution.</p></div>
       </div>
     </article>
     </section>
@@ -166,7 +281,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Sunday, December 13, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Monday, December 14, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
