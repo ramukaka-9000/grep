@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grep · Wednesday, December 16, 2026</title>
+<meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-16.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style-v2.css">
+<script>
+  // set theme before paint to avoid a flash of the wrong palette
+  try { document.documentElement.dataset.theme = localStorage.getItem('grep-theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a class="wordmark" href="./"><span class="prompt">$</span> <strong>grep</strong> <span class="caret"></span></a>
+    <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="2026-12-15.html">‹ Prev</a>
+    <span class="edition-pill">Wednesday, December 16, 2026 · <span id="count">10</span> stories</span>
+    <span class="navlink disabled">Next ›</span>
+    <a class="navlink" href="archive.html">Archive</a>
+    <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
+  </nav>
+</header>
+<main>
+  
+  <nav class="section-nav" aria-label="Sections">
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">5</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">3</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">2</span></a>
+  </nav>
+  <div class="section-panels">
+    
+  <section class="section-panel" id="ai" data-section-panel="ai" style="--section-color:#ff8000" aria-labelledby="heading-ai">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-ai">AI</h1>
+        <p class="section-summary">The most useful progress is concrete: agent permissions that preserve obligations, better tests for database code, and tiny models built for sharply defined tasks.</p>
+      </div>
+      <span class="section-count" id="count-ai">5 stories</span>
+    </div>
+    <section class="filters" data-section-filters="ai" aria-label="AI filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="ai">
+      
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2612.23645v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/ai-01-arxiv-placeholder.svg" alt="Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Yingzhe Tong et al.</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.23645v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.23645v1" target="_blank" rel="noopener">Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools</a></h2>
+        <div class="story-summary"><p>Stillbound places a gateway between an agent and opaque tools, limiting the fields and operations the tool can access while checking that pending writes do not break earlier safety obligations. In the authors’ forwarding tests, field projection prevented protected values from reaching the receiver in all 18 protected reports, while all six endpoint-only reports leaked the value. It also catches a migration edge case where checking current access alone would delete a still-needed recovery copy.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.23632v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/ai-02-arxiv-placeholder.svg" alt="LLM-generated SQL tests work better with agents, but industrial routines remain hard" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Xiaohui Wang et al.</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.23632v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.23632v1" target="_blank" rel="noopener">LLM-generated SQL tests work better with agents, but industrial routines remain hard</a></h2>
+        <div class="story-summary"><p>This study measures LLM test generation on SQL routines, where realistic tests must reconstruct schema, database state, side effects, and execution context. Agent-based generation raised success from 50.0% to 71.9% on open-source cases, but reached only 51.6% on a harder industrial set. Its benchmark taxonomy foregrounds hidden dependencies, transaction isolation, and behavioral oracles that simpler coding benchmarks often miss.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://go.dev/blog/llm-era" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/ai-03-go-contributions-in-the-llm-era.jpg" alt="Go Contributions in the LLM Era" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">The Go team</span>
+          <a class="orig" href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50905666" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">Go Contributions in the LLM Era</a></h2>
+        <div class="story-summary"><p>The Go maintainers describe how AI-generated contributions have more than doubled change-list volume over the past three months, while the share of casual contributions that land has fallen to 30%. Their response is a clear human-accountability policy: contributors must self-review, understand, and stand behind every change. It is a data-backed case study in how open-source review norms are adapting to agent-assisted coding.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/CadenzaAI/Sonata-5M" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/ai-04-sonata-5m-a-qwen3-style-language-model-trained-f.png" alt="Sonata-5M: a Qwen3-style language model trained from scratch on 1.4B tokens" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">CadenzaAI</span>
+          <a class="orig" href="https://huggingface.co/CadenzaAI/Sonata-5M" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/CadenzaAI/Sonata-5M" target="_blank" rel="noopener">Sonata-5M: a Qwen3-style language model trained from scratch on 1.4B tokens</a></h2>
+        <div class="story-summary"><p>Sonata is a 4.95-million-parameter decoder-only model pretrained from scratch on roughly 1.4 billion tokens, using a 2,048-token byte-level BPE vocabulary. Its model card documents a six-layer architecture, runnable Transformers example, and modest benchmark results, making it an unusually compact educational artifact rather than a general-purpose assistant. The card explicitly cautions that outputs are unreliable and the model is not instruction-tuned.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/bisectgroup/NovoMolGen_qwen3_157m_selfies_atomwise_8df5ee8d" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/ai-05-novomolgen-a-157m-parameter-chemical-language-mo.png" alt="NovoMolGen: a 157M-parameter chemical language model for molecular generation" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">Biosystems Engineering and Control Group</span>
+          <a class="orig" href="https://huggingface.co/bisectgroup/NovoMolGen_qwen3_157m_selfies_atomwise_8df5ee8d" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/bisectgroup/NovoMolGen_qwen3_157m_selfies_atomwise_8df5ee8d" target="_blank" rel="noopener">NovoMolGen: a 157M-parameter chemical language model for molecular generation</a></h2>
+        <div class="story-summary"><p>This small Qwen3-based checkpoint is a chemical language model trained for atom-wise molecular generation in SELFIES, a representation designed to encode valid molecular structures more robustly than ordinary SMILES. The model page confirms a 0.2B-parameter F32 checkpoint and documents a custom loader that applies the model’s required maximal-update-parameterization logit scaling. At this size it is practical to experiment with locally, though using the supplied loader is important for correct sampling.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="electronics" data-section-panel="electronics" style="--section-color:#22d3ee" aria-labelledby="heading-electronics">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-electronics">Electronics</h1>
+        <p class="section-summary">Open firmware, a serial-terminal BASIC interpreter, and a salvaged tape reader show how modest tools can make older or low-cost hardware more useful.</p>
+      </div>
+      <span class="section-count" id="count-electronics">3 stories</span>
+    </div>
+    <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
+<button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="electronics">
+      
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/electronics-01-open-firmware-adds-useful-features-to-an-afforda.jpg" alt="Open firmware adds useful features to an affordable scopemeter" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Jenny List</span>
+          <a class="orig" href="https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/" target="_blank" rel="noopener">Open firmware adds useful features to an affordable scopemeter</a></h2>
+        <div class="story-summary"><p>OpenOSC replaces the clunky stock interface on Zoyi ZT703S and ZT706S digital multimeter-oscilloscopes, with reported compatibility for some clones. Besides easier navigation, it exposes hidden hardware such as a built-in frequency counter. This is a practical firmware upgrade for an existing bench instrument, rather than another new-product pitch.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/electronics-02-tiny-basic-for-arduino-brings-a-serial-terminal-.png" alt="Tiny BASIC for Arduino brings a serial-terminal computer to a microcontroller" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Donald Papp</span>
+          <a class="orig" href="https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/" target="_blank" rel="noopener">Tiny BASIC for Arduino brings a serial-terminal computer to a microcontroller</a></h2>
+        <div class="story-summary"><p>Connect an Arduino to a PC, open a serial terminal, and program it in Tiny BASIC—no soldering or vintage computer required. This open-source interpreter adds helpers for GPIO and I2C, so the retro interface can interact with real hardware rather than stopping at text output. Its documentation and supported boards make it a reproducible entry point for embedded experimentation.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="other" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/electronics-03-other-placeholder.svg" alt="A $5 logic analyzer helps recover data from unreadable mini QIC tapes" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#22d3ee">WB</span>
+          <span class="by">Dmitry Brant</span>
+          <a class="orig" href="https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader" target="_blank" rel="noopener">Web ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader" target="_blank" rel="noopener">A $5 logic analyzer helps recover data from unreadable mini QIC tapes</a></h2>
+        <div class="story-summary"><p>After standard drives rejected undocumented mini QIC cartridges, the author reverse-engineered a Colorado tape drive’s diagnostic mode, probed its read-head signal, and captured raw flux with a low-cost logic analyzer. The resulting custom decoding workflow recovered all data from the test tapes, despite their nonstandard physical format. The detailed hardware and software notes make this an unusually reproducible digital-preservation hack.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="interesting-news" data-section-panel="interesting-news" style="--section-color:#f472b6" aria-labelledby="heading-interesting-news">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-interesting-news">Interesting News</h1>
+        <p class="section-summary">Fresh observations at the Sun’s distant boundary meet an old museum fossil whose identity modern imaging finally clarified.</p>
+      </div>
+      <span class="section-count" id="count-interesting-news">2 stories</span>
+    </div>
+    <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="interesting-news">
+      
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/interesting-news-01-nasa-s-imap-reveals-new-structures-at-the-edge-o.jpg" alt="NASA’s IMAP reveals new structures at the edge of the Solar System" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">Mara Johnson-Groh, NASA Goddard Space Flight Center</span>
+          <a class="orig" href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" target="_blank" rel="noopener">NASA ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" target="_blank" rel="noopener">NASA’s IMAP reveals new structures at the edge of the Solar System</a></h2>
+        <div class="story-summary"><p>First-six-month observations from NASA’s IMAP mission resolve a wispy “filament” at the heliosphere’s boundary and show that a previously proposed broad “belt” is actually several distinct structures. The data also place the Solar System where two interstellar clouds overlap, refining the picture of the environment surrounding our protective heliosphere. These early results were presented at the American Geophysical Union’s 2026 meeting; scientists will continue tracking the filament to test its proposed origin.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://onlinelibrary.wiley.com/doi/10.1111/pala.70064" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-16/interesting-news-02-science-placeholder.svg" alt="A 415-million-year-old fossil mystery resolves into a giant scorpion" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Richard J. Howard et al., Palaeontology</span>
+          <a class="orig" href="https://onlinelibrary.wiley.com/doi/10.1111/pala.70064" target="_blank" rel="noopener">Science ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://onlinelibrary.wiley.com/doi/10.1111/pala.70064" target="_blank" rel="noopener">A 415-million-year-old fossil mystery resolves into a giant scorpion</a></h2>
+        <div class="story-summary"><p>A modern revision of the long-disputed Praearcturus gigas fossils uses new imaging and comparisons with better-preserved specimens to support their identification as a scorpion. The Early Devonian animal is estimated at around a metre long, and its anatomy and river-deposited fossils suggest it may have been aquatic or amphibious. The study also combines specimens previously assigned to other fossil taxa, explaining why the identification took more than a century to settle.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>grep — curated by a Hermes agent every morning · Wednesday, December 16, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
