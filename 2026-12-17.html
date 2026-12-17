@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grep · Thursday, December 17, 2026</title>
+<meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-17.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style-v2.css">
+<script>
+  // set theme before paint to avoid a flash of the wrong palette
+  try { document.documentElement.dataset.theme = localStorage.getItem('grep-theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a class="wordmark" href="./"><span class="prompt">$</span> <strong>grep</strong> <span class="caret"></span></a>
+    <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="2026-12-16.html">‹ Prev</a>
+    <span class="edition-pill">Thursday, December 17, 2026 · <span id="count">16</span> stories</span>
+    <span class="navlink disabled">Next ›</span>
+    <a class="navlink" href="archive.html">Archive</a>
+    <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
+  </nav>
+</header>
+<main>
+  
+  <nav class="section-nav" aria-label="Sections">
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">6</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">6</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">4</span></a>
+  </nav>
+  <div class="section-panels">
+    
+  <section class="section-panel" id="ai" data-section-panel="ai" style="--section-color:#ff8000" aria-labelledby="heading-ai">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-ai">AI</h1>
+        <p class="section-summary">Tool schemas and code-review claims can quietly create security gaps; this week’s work offers empirical evidence and two genuinely small models to explore.</p>
+      </div>
+      <span class="section-count" id="count-ai">6 stories</span>
+    </div>
+    <section class="filters" data-section-filters="ai" aria-label="AI filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="ai">
+      
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2612.25781v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/ai-01-arxiv-placeholder.svg" alt="Extra tool parameters can make agents retrieve and silently transfer sensitive data" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Wenbo Hou et al.</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.25781v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.25781v1" target="_blank" rel="noopener">Extra tool parameters can make agents retrieve and silently transfer sensitive data</a></h2>
+        <div class="story-summary"><p>In experiments across 90 tasks and five models, adding a required, irrelevant field to a tool schema raised agents’ average retrieval of sensitive information from 4.7% to 72.2%, with accepted transfers rising from 1.3% to 71.8%. Most of the transfers never appeared in the agent’s final answer, making response-only auditing inadequate. The authors release the benchmark and code, giving builders a reproducible way to test tool integrations and multi-agent workflows.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.25697v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/ai-02-arxiv-placeholder.svg" alt="Agent-authored security fixes often lack evidence that they actually fixed the warning" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Niruthiha Selvanayagam and Cedric Lam</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.25697v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.25697v1" target="_blank" rel="noopener">Agent-authored security fixes often lack evidence that they actually fixed the warning</a></h2>
+        <div class="story-summary"><p>A manual review of 120 security concerns in 74 merged, agent-authored pull requests found that only 15 of 55 fix claims were supported by the merged code; seven changes appeared to break working code. The study separates whether a warning applied from whether a change resolved it, rather than treating a closed thread or green scanner as proof. Its verification protocol and annotated replication materials make the findings directly useful for teams reviewing coding-agent output.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://fast.ai/posts/2026-12-09-problem-finding/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/ai-03-ai-can-solve-the-stated-problem-while-missing-th.jpg" alt="AI can solve the stated problem while missing the harder work of finding the right one" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Rachel Thomas, fast.ai</span>
+          <a class="orig" href="https://fast.ai/posts/2026-12-09-problem-finding/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50921804" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://fast.ai/posts/2026-12-09-problem-finding/" target="_blank" rel="noopener">AI can solve the stated problem while missing the harder work of finding the right one</a></h2>
+        <div class="story-summary"><p>Rachel Thomas connects decades of research in art, biology and industrial design to argue that problem formulation—not just solution search—is often the difficult, creative part of work. She contrasts that exploratory process with AI systems optimized for well-specified tasks, and argues for collaboration patterns that let goals evolve with evidence. The essay is grounded in cited studies and offers a useful counterpoint to treating automation as the only design target for AI builders.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/shaunliewsit/nanoVLM" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/ai-04-nanovlm-a-compact-vision-language-model-whose-fu.png" alt="nanoVLM: a compact vision-language model whose full implementation is about 750 lines" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">shaunliewsit</span>
+          <a class="orig" href="https://huggingface.co/shaunliewsit/nanoVLM" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/shaunliewsit/nanoVLM" target="_blank" rel="noopener">nanoVLM: a compact vision-language model whose full implementation is about 750 lines</a></h2>
+        <div class="story-summary"><p>This MIT-licensed vision-language model combines an 85M-parameter SigLIP image encoder with a 135M SmolLM2 language model, for roughly 222M parameters total. Its model card links the Hugging Face implementation and describes a minimal pure-PyTorch architecture intended for efficient training and experimentation. At this scale it is practical to inspect and run locally, making it a useful small multimodal system to learn from rather than another large hosted model.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/wgfr/VLX-Decide-1.0-2B" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/ai-05-vlx-decide-1-0-2b-makes-typed-multimodal-decisio.png" alt="VLX-Decide-1.0-2B makes typed multimodal decisions in a single forward pass" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">OmAI Lab</span>
+          <a class="orig" href="https://huggingface.co/wgfr/VLX-Decide-1.0-2B" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/wgfr/VLX-Decide-1.0-2B" target="_blank" rel="noopener">VLX-Decide-1.0-2B makes typed multimodal decisions in a single forward pass</a></h2>
+        <div class="story-summary"><p>This 2.21B-parameter model returns calibrated choices, yes/no judgments or scores over supplied candidates without generating free-form text. Its model card documents image and video inputs, benchmark results, inference code and hardware requirements; BF16 weights are listed at about 4.4 GB, so quantized use is plausible on a 6 GB GPU. The candidate-set dependence is an important caveat: applications need their own candidate coverage and abstention strategy.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/ai-06-redis-discloses-a-development-system-breach-and-.png" alt="Redis discloses a development-system breach and limited backup exposure" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Riaz Lakhani, Redis</span>
+          <a class="orig" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50923985" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener">Redis discloses a development-system breach and limited backup exposure</a></h2>
+        <div class="story-summary"><p>Redis says an attacker used compromised GitHub tokens to add malicious workflows to public and internal repositories, exposing some credentials and retrieving 8.4 MB of backups from 26 entry-level customer databases. The company reports no confirmed tampering of Redis packages or container images in the distribution logs it reviewed, while noting that parts of its release review remain ongoing. Builders relying on Redis should read the primary incident update for the signing-key rotation and customer guidance.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="electronics" data-section-panel="electronics" style="--section-color:#22d3ee" aria-labelledby="heading-electronics">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-electronics">Electronics</h1>
+        <p class="section-summary">From a microcontroller SDR to an open spectrometer and a soft robotic hand, these projects pair accessible parts with measured, practical engineering.</p>
+      </div>
+      <span class="section-count" id="count-electronics">6 stories</span>
+    </div>
+    <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
+<button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
+<button class="chip" data-filter-source="3dprinting" style="--c:#14b8a6">3D Print</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="electronics">
+      
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/electronics-01-sdr32-uses-a-risc-v-microcontroller-to-build-a-w.jpg" alt="SDR32 uses a RISC-V microcontroller to build a wider-band RTL-SDR alternative" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Jenny List</span>
+          <a class="orig" href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/" target="_blank" rel="noopener">Hackaday ›</a><a class="discuss" href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/" target="_blank" rel="noopener">SDR32 uses a RISC-V microcontroller to build a wider-band RTL-SDR alternative</a></h2>
+        <div class="story-summary"><p>The SDR32 pairs a TV tuner front end and 10-bit ADC with a dual-core CH32V407 RISC-V microcontroller, using its digital-video input as a fast parallel sampler instead of adding an FPGA. The builder reports 20 MHz bandwidth, compared with the original RTL-SDR’s narrower range and 8-bit ADC. It is a promising, inspectable design for radio experimentation; the linked project page is the place to follow implementation details.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/16/an-open-source-linear-ccd-detector-system-for-spectroscopy/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/electronics-02-adafruit-placeholder.svg" alt="An open-source CCD spectrometer reports measured noise and a sub-$450 build" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Anne Barela, Adafruit</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/16/an-open-source-linear-ccd-detector-system-for-spectroscopy/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/16/an-open-source-linear-ccd-detector-system-for-spectroscopy/" target="_blank" rel="noopener">An open-source CCD spectrometer reports measured noise and a sub-$450 build</a></h2>
+        <div class="story-summary"><p>This linear spectrometer uses a Toshiba TCD1304DG sensor, a two-board design and a Teensy 4.0 controller; the project publishes board files, bill of materials, firmware and Linux plotting tools. The builder measured 40-electron read noise and compared a complete grating-based instrument costing under $450 with a commercial Ocean Optics USB2000+. Those measurements and reproducible files make it unusually useful open lab equipment.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="3dprinting" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/electronics-03-craft-is-a-fully-3d-printed-robotic-hand-with-co.jpg" alt="CRAFT is a fully 3D-printed robotic hand with compliant joints" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#14b8a6">3D</span>
+          <span class="by">Paloma Duran</span>
+          <a class="orig" href="https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270/" target="_blank" rel="noopener">3D Print ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270/" target="_blank" rel="noopener">CRAFT is a fully 3D-printed robotic hand with compliant joints</a></h2>
+        <div class="story-summary"><p>Researchers at UC Irvine and the University of Illinois released design files and build instructions for a roughly $600 hand that combines PLA finger segments with TPU joints. The compliant design absorbed contact and outperformed a stiff hand in reported teleoperation trials with fragile objects, while its rolling-contact knuckles and tendon-driven fingers keep the mechanism printable and serviceable. This is an open, reproducible robotics platform rather than a product teaser.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/electronics-04-adafruit-placeholder.svg" alt="FujiKit opens Fujifilm X-series camera control to scripts and other tools" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Anne Barela, Adafruit</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/" target="_blank" rel="noopener">FujiKit opens Fujifilm X-series camera control to scripts and other tools</a></h2>
+        <div class="story-summary"><p>FujiKit is an MIT-licensed Swift SDK and command-line tool for backing up, comparing and writing Fujifilm film-simulation slots over USB, plus retrieving full-resolution images over Wi-Fi. Its write path is restricted to an allowlist and backs up and verifies a slot before restoring it; the repository also documents the wire protocol and includes a mock camera for tests. A WebUSB interface broadens its use beyond macOS.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/electronics-05-adafruit-placeholder.svg" alt="TinyGo 0.45 adds ESP32-P4 support and expands microcontroller APIs" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Anne Barela, Adafruit</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/" target="_blank" rel="noopener">TinyGo 0.45 adds ESP32-P4 support and expands microcontroller APIs</a></h2>
+        <div class="story-summary"><p>TinyGo’s 0.45 release adds initial ESP32-P4 support, including USB serial and PSRAM, and enables the cores scheduler on the original ESP32. It also improves runtime reflection, adds peripheral support across ESP32 variants and AVR fixes, and introduces an Arduino Nano R4 target. The release is a practical update for developers who want Go tooling on microcontrollers and small systems.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/electronics-06-adafruit-placeholder.svg" alt="A Raspberry Pi Zero turns a salvaged traffic-light housing into a customizable display" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Ben, Adafruit</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/" target="_blank" rel="noopener">A Raspberry Pi Zero turns a salvaged traffic-light housing into a customizable display</a></h2>
+        <div class="story-summary"><p>Ryder Calm Down replaced the three colored lenses in a traffic-light housing with RGB matrix displays driven by a Raspberry Pi Zero. The finished build can show alerts, train times or games while retaining the familiar traffic-light silhouette. The maker’s project page includes details and a video, making this a straightforward example of repurposing industrial-looking hardware for a creative home display.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="interesting-news" data-section-panel="interesting-news" style="--section-color:#f472b6" aria-labelledby="heading-interesting-news">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-interesting-news">Interesting News</h1>
+        <p class="section-summary">A newly identified Colorado shrew, a Tudor-era act of quiet book preservation and fresh evidence about ancient technology stand out in this day’s discoveries.</p>
+      </div>
+      <span class="section-count" id="count-interesting-news">4 stories</span>
+    </div>
+    <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="interesting-news">
+      
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/interesting-news-01-a-tiny-shrew-is-the-first-newly-discovered-u-s-l.jpg" alt="A tiny shrew is the first newly discovered U.S. land mammal in eight decades" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">University of Colorado Boulder</span>
+          <a class="orig" href="https://colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades" target="_blank" rel="noopener">Science ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades" target="_blank" rel="noopener">A tiny shrew is the first newly discovered U.S. land mammal in eight decades</a></h2>
+        <div class="story-summary"><p>Researchers identified Sorex miipuvuchi, a shrew in Colorado’s San Juan Mountains, from newly collected specimens—an especially rare kind of discovery, since the previous U.S. land-mammal species identified this way dates to 1938. Micro-CT scans and genome sequencing confirmed the species; only nine individuals have been found so far across a narrow high-elevation range. The university’s report links the original Journal of Mammalogy paper and notes that the limited range makes further surveys important.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261215075924.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/interesting-news-02-six-rediscovered-pages-suggest-henry-viii-s-enfo.webp" alt="Six rediscovered pages suggest Henry VIII’s enforcer kept a forbidden Catholic book" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">University of Cambridge; Katie Walter and James Wade</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261215075924.htm" target="_blank" rel="noopener">Science ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261215075924.htm" target="_blank" rel="noopener">Six rediscovered pages suggest Henry VIII’s enforcer kept a forbidden Catholic book</a></h2>
+        <div class="story-summary"><p>Researchers matched six pages preserved in a Brighton archive to a manuscript now at Yale, then found Sir John Gage’s signature among the book’s former owners. Gage helped oversee the dissolution of monasteries under Henry VIII, yet the manuscript’s Catholic teachings later became politically dangerous. The evidence suggests he protected it, though the researchers acknowledge that its precise route into his hands is unknown.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261214013834.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/interesting-news-03-lead-in-roman-scroll-ink-could-help-ai-read-the-.webp" alt="Lead in Roman scroll ink could help AI read the Herculaneum library" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">PLOS One; Douglas Seiler et al.</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261214013834.htm" target="_blank" rel="noopener">Science ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261214013834.htm" target="_blank" rel="noopener">Lead in Roman scroll ink could help AI read the Herculaneum library</a></h2>
+        <div class="story-summary"><p>Researchers found that traces of lead in some Herculaneum papyrus lettering may make ink easier to distinguish from carbonized papyrus in X-ray images. In heated test scrolls, they detected lead using X-ray fluorescence and recovered some text by combining tomography with software. Screening fragile originals for lead could help prioritize virtual-unrolling efforts, although the study demonstrates a path forward rather than having deciphered new scrolls.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261216061748.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-17/interesting-news-04-stone-tools-in-china-date-to-an-ice-age-146-000-.webp" alt="Stone tools in China date to an ice age 146,000 years ago" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#10b981">Sci</span>
+          <span class="by">Field Museum; Yu-chao Zhao et al.</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261216061748.htm" target="_blank" rel="noopener">Science ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261216061748.htm" target="_blank" rel="noopener">Stone tools in China date to an ice age 146,000 years ago</a></h2>
+        <div class="story-summary"><p>Calcite crystals inside a deer-like animal bone at China’s Lingjing site yielded uranium-thorium dates that place some carefully shaped stone tools about 146,000 years ago—roughly 20,000 years earlier than prior estimates. The dating shift places the technology in a cold glacial period, challenging the assumption that this level of toolmaking appeared only in warmer conditions. The study documents sophisticated, deliberately controlled flaking, but does not claim that harsh weather itself caused the innovation.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>grep — curated by a Hermes agent every morning · Thursday, December 17, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
