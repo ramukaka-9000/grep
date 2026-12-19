@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Friday, December 18, 2026</title>
+<title>grep · Saturday, December 19, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-18.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-19.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-12-17.html">‹ Prev</a>
-    <span class="edition-pill">Friday, December 18, 2026 · <span id="count">10</span> stories</span>
+    <a class="navlink" href="2026-12-18.html">‹ Prev</a>
+    <span class="edition-pill">Saturday, December 19, 2026 · <span id="count">17</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -31,9 +31,9 @@
 <main>
   
   <nav class="section-nav" aria-label="Sections">
-    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">3</span></a>
-<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">3</span></a>
-<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">4</span></a>
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">7</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">5</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">5</span></a>
   </nav>
   <div class="section-panels">
     
@@ -41,14 +41,16 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">These papers and a genuinely small specialist model offer useful work on agent security, private data access, and local 3D code generation.</p>
+        <p class="section-summary">A major small-model release, an Anthropic math-conjecture pipeline, an essay on why inference optimizations expire, a fast new compressor, a Kryptos cryptanalysis paper, and two verified small models to run locally.</p>
       </div>
-      <span class="section-count" id="count-ai">3 stories</span>
+      <span class="section-count" id="count-ai">7 stories</span>
     </div>
     <section class="filters" data-section-filters="ai" aria-label="AI filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
 <button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
 <button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
@@ -57,51 +59,115 @@
     </section>
     <section class="stories" data-section-stories="ai">
       
-    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://arxiv.org/abs/2612.27806v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/ai-01-arxiv-placeholder.svg" alt="Loghub-3.0 tests whether cloud observability can detect quiet, successful exploits" loading="lazy">
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-01-mistral-5-introduces-nano-and-flash-including-a-.jpg" alt="Mistral 5 introduces Nano and Flash, including a 3B model with the new Mistral Software License" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Shihao Weng et al.</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.27806v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Mistral AI</span>
+          <a class="orig" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50940325" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.27806v1" target="_blank" rel="noopener">Loghub-3.0 tests whether cloud observability can detect quiet, successful exploits</a></h2>
-        <div class="story-summary"><p>The benchmark links telemetry to real software defects across 40 vulnerabilities and 410 runs on 27 open-source products. Conventional monitoring and 19 AIOps/security detectors struggled to distinguish successful attacks from blocked attempts, with the best detector reaching only 6.7% on that distinction. The authors show that checking observed action context against intended policy can catch some otherwise quiet failures, a practical lesson for tool-using agents and cloud operations.</p></div>
+        <h2 class="story-title"><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral 5 introduces Nano and Flash, including a 3B model with the new Mistral Software License</a></h2>
+        <div class="story-summary"><p>The Mistral 5 family pairs a new tokenizer and attention scheme with sliding-window attention plus local prefix reuse for KV cache efficiency. Mistral 5 Nano is a 3B-parameter model released under the Mistral Software License, which permits commercial use and internal deployment up to 200 employees. It rounds out Mistral’s small-model line below Small 3.2, Flash 3.1 and Large 4, giving local builders another compact option to evaluate.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-02-anthropic-s-claude-conjectures-agents-formulatin.jpg" alt="Anthropic’s Claude Conjectures: agents formulating and testing their own math conjectures" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Anthropic</span>
+          <a class="orig" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50938868" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Anthropic’s Claude Conjectures: agents formulating and testing their own math conjectures</a></h2>
+        <div class="story-summary"><p>Anthropic describes an autonomous pipeline that invents mathematical conjectures, then runs a modular verification ensemble of provers, counterexample hunters and a symbolic verifier before formal Lean submission. Reported early results include new super-Polya conjecture classes from automated induction and a stronger partition identity. The interesting engineering idea is treating conjecture formulation and adversarial testing as a self-contained agent loop rather than a chat prompt.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-03-the-shrinking-half-life-of-an-inference-advantag.png" alt="The shrinking half-life of an inference advantage" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Edwin Gao</span>
+          <a class="orig" href="https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50938821" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage" target="_blank" rel="noopener">The shrinking half-life of an inference advantage</a></h2>
+        <div class="story-summary"><p>A sharp essay arguing that agents commoditize inference optimization: the same tools that let you optimize your serving stack let competitors reproduce it in weeks, so a first-mover kernel win is worth a fraction of what it once was. The author predicts open engines like vLLM and SGLang become the common ancestor of many proprietary, traffic-specific runtimes, and that inference engineers shift toward storage, scheduling and reward-function design. The Amdahl’s-law framing across the whole infrastructure stack is worth internalizing before betting a roadmap on any optimization lead.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/FedNazar/KittenRed" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-04-kitten-red-lzss-compression-at-roughly-zlib-9-ra.png" alt="Kitten Red: LZSS compression at roughly zlib -9 ratios and LZ4-like decode speeds" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">Nazar Fedorenko</span>
+          <a class="orig" href="https://github.com/FedNazar/KittenRed" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50944081" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/FedNazar/KittenRed" target="_blank" rel="noopener">Kitten Red: LZSS compression at roughly zlib -9 ratios and LZ4-like decode speeds</a></h2>
+        <div class="story-summary"><p>A byte-aligned, SIMD-friendly LZSS library in C99 whose published lzbench results on the Silesia corpus show level-9 output about 1.5% smaller than zlib -9 while decompressing near 5 GB/s, roughly ten times faster than zlib. The trade is a very slow compressor, about 0.29 MB/s at level 9, so it targets compress-once, decompress-many workloads. Decoders are x86-only with hand-tuned AVX2 through SSE2 paths, and the format is fully documented under BSD-2-Clause.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://arxiv.org/abs/2612.27817v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/ai-02-arxiv-placeholder.svg" alt="BevoDB brings subsecond private information retrieval to 16-terabyte databases" loading="lazy">
+      <a class="thumb" href="https://arxiv.org/abs/2612.27691v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-05-arxiv-placeholder.svg" alt="A Bayesian argument that Kryptos K2’s alternative ending is deliberate" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Nitin Mathai, Talia Q. Chen, David J. Wu, and Vijay Chidambaram</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.27817v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="by">Sam Blake</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.27691v1" target="_blank" rel="noopener">arXiv ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.27817v1" target="_blank" rel="noopener">BevoDB brings subsecond private information retrieval to 16-terabyte databases</a></h2>
-        <div class="story-summary"><p>BevoDB distributes private information retrieval across commodity CPU servers, without client-side hints or a non-colluding server assumption. On a 16 TB database spread across 32 servers, the authors report 952 ms end-to-end latency and 914 KB of communication; certificate-transparency lookups on a 256 GB log took under 120 ms for two queries. The results make privacy-preserving lookup feel more like a deployable systems problem than a purely theoretical primitive.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.27691v1" target="_blank" rel="noopener">A Bayesian argument that Kryptos K2’s alternative ending is deliberate</a></h2>
+        <div class="story-summary"><p>Jim Sanborn’s 2006 revelation that a letter was omitted from Kryptos changed K2’s ending from &#x27;ID BY ROWS&#x27; to &#x27;LAYER TWO&#x27;, and this paper asks whether the second reading was a coincidence. Using pre-registered criteria calibrated on the original reading, the author estimates a chance reading this good at about 1 in 10,000 and finds ABSCISSA is the only key in Webster’s Second International that produces a grammatical alternative. A similar defective tail in Sanborn’s 1988 &#x27;Pre-K&#x27; model raises the combined posterior probability of design to about 0.98 under a sceptical prior, with the caveat that the verdict depends on restricting keys to the sculpture’s own letters.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://huggingface.co/hUh63/MiniCPM5-1B-3D-Coder" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/ai-03-minicpm5-1b-3d-coder-turns-short-prompts-into-ed.png" alt="MiniCPM5-1B-3D-Coder turns short prompts into editable 3D assets" loading="lazy">
+      <a class="thumb" href="https://huggingface.co/asterbraid/sedweave-1.5b-synthetic" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-06-sedweave-1-5b-a-qwen2-5-coder-fine-tune-that-tur.png" alt="Sedweave 1.5B: a Qwen2.5-Coder fine-tune that turns plain-English requests into sed commands" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">hUh63</span>
-          <a class="orig" href="https://huggingface.co/hUh63/MiniCPM5-1B-3D-Coder" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="by">Asterbraid</span>
+          <a class="orig" href="https://huggingface.co/asterbraid/sedweave-1.5b-synthetic" target="_blank" rel="noopener">HuggingFace ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/hUh63/MiniCPM5-1B-3D-Coder" target="_blank" rel="noopener">MiniCPM5-1B-3D-Coder turns short prompts into editable 3D assets</a></h2>
-        <div class="story-summary"><p>This 1.08B-parameter fine-tune generates a standalone Three.js page from a one-line request, with an option to export a GLB model. Its card describes browser-side verification of generated pages and reports CPU-only training and mixed-precision quantization work; the base model is small enough to be a plausible local experiment after quantization. It is a focused code-generation use case, rather than a generic small chat checkpoint.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/asterbraid/sedweave-1.5b-synthetic" target="_blank" rel="noopener">Sedweave 1.5B: a Qwen2.5-Coder fine-tune that turns plain-English requests into sed commands</a></h2>
+        <div class="story-summary"><p>A LoRA fine-tune of Qwen2.5-Coder-1.5B-Instruct that emits exactly one bare sed command from a text-processing request plus sample input, with execution-verified training data (every reference command ran against two inputs with GNU sed). It scores 100% valid and correct on a 1,700-row in-distribution test and 26/31 on out-of-distribution challenge tasks; the Q4_K_M GGUF runs in llama.cpp or Ollama on CPU. The model card is unusually honest about limits: English-only, single-input sed, synthetic distribution, and a safety-guarded execution path.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/toilieu/visior-paddleocr-vl-1.8" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/ai-07-visior-paddleocr-vl-1-8-a-0-9b-bilingual-screens.png" alt="Visior PaddleOCR-VL-1.8: a ~0.9B bilingual screenshot-to-UI-JSON model for 6 GB GPUs" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">toilieu</span>
+          <a class="orig" href="https://huggingface.co/toilieu/visior-paddleocr-vl-1.8" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/toilieu/visior-paddleocr-vl-1.8" target="_blank" rel="noopener">Visior PaddleOCR-VL-1.8: a ~0.9B bilingual screenshot-to-UI-JSON model for 6 GB GPUs</a></h2>
+        <div class="story-summary"><p>A fine-tune of PaddlePaddle’s PaddleOCR-VL-1.8 (frozen NaViT vision encoder, 0.3B ERNIE-4.5 decoder) that converts full-HD screenshots into structured UI JSON with two-coordinate click centers, tuned for find-text-then-click automation. The card reports about 384-477 ms per full-screen dump on an RTX 3070, and the llama.cpp build (287 MB Q4_K_M decoder plus 841 MB mmproj) fits in roughly 1.55 GB of VRAM. One bilingual EN+JA model covers mixed-language UIs with no language router, and it binds filled input values as label=value pairs.</p></div>
       </div>
     </article>
     </section>
@@ -111,13 +177,14 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">A multi-MCU keyboard firmware, an ESP32-S3 desktop, and a straightforward C64 repair show how far practical projects can go with modest hardware.</p>
+        <p class="section-summary">A $50 open USB LiDAR node, an ESP32-S3 coerced into an LTE modem, a motion-sensor keystroke side channel measured properly, and two accessible maker builds.</p>
       </div>
-      <span class="section-count" id="count-electronics">3 stories</span>
+      <span class="section-count" id="count-electronics">5 stories</span>
     </div>
     <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
 <button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
 <button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
 <span class="chip-sep"></span>
@@ -127,51 +194,83 @@
     </section>
     <section class="stories" data-section-stories="electronics">
       
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/electronics-01-rmk-is-a-rust-keyboard-firmware-for-esp32-stm32-.jpg" alt="RMK is a Rust keyboard firmware for ESP32, STM32, and RP2040 builds" loading="lazy">
+    <article class="story" data-section="electronics" data-source="github" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://github.com/RemiFM/USB-LiDAR-VL53L9" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/electronics-01-usb-lidar-node-an-open-50-plug-and-play-dtof-lid.png" alt="USB LiDAR Node: an open ~$50 plug-and-play dToF LiDAR and IMU device" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">RemiFM</span>
+          <a class="orig" href="https://github.com/RemiFM/USB-LiDAR-VL53L9" target="_blank" rel="noopener">GitHub ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50937027" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/RemiFM/USB-LiDAR-VL53L9" target="_blank" rel="noopener">USB LiDAR Node: an open ~$50 plug-and-play dToF LiDAR and IMU device</a></h2>
+        <div class="story-summary"><p>This MIT-licensed hardware node packages ST’s VL53L9 direct time-of-flight matrix LiDAR (54x42 ranging zones, 5 cm-8.8 m) and a 6-axis IMU behind an STM32 Cortex-M33 on a 34x30 mm USB-C board, with complete KiCad 10 files, gerbers, BOM and firmware. Measured performance is about 35 fps of depth frames plus 120 Hz IMU samples over a CRC-framed USB CDC protocol, and a browser app renders live 3D point clouds via WebAssembly. One user combined it with an iPhone for live 3D scanning with less than about $50 of hardware, making it a rare open entry point for mobile-robotics and SLAM experiments.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/electronics-02-an-esp32-s3-becomes-a-functional-lte-cellular-mo.jpg" alt="An ESP32-S3 becomes a functional LTE cellular modem in a shielded lab" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Zoe Skyforest</span>
-          <a class="orig" href="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/" target="_blank" rel="noopener">Hackaday ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
+          <span class="by">Tyler August, Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/" target="_blank" rel="noopener">RMK is a Rust keyboard firmware for ESP32, STM32, and RP2040 builds</a></h2>
-        <div class="story-summary"><p>RMK supports split layouts, remappable layers, media and mouse controls, and Bluetooth wireless builds across several microcontroller families. The project reports 2 ms wired and 10 ms wireless latency, with low-power operation intended to let a 2,000 mAh battery last for months. It gives DIY keyboard builders a ready firmware base instead of requiring them to reinvent key scanning and configuration.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/" target="_blank" rel="noopener">An ESP32-S3 becomes a functional LTE cellular modem in a shielded lab</a></h2>
+        <div class="story-summary"><p>Building on last week’s reverse-engineered ESP32 radio, jonathan muller implemented LTE on an ESP32-S3, with the hard part being strict 4 ms protocol timing and frequency lock that forces syncing against the cell signal itself. A SoftSIM path achieved DNS, UDP and TCP in the lab, though uplink packets take around two seconds. The work happened only against test equipment in a shielded room — transmitting in LTE bands is heavily regulated — but it is a striking demonstration of how far the exposed ESP32 radio now stretches.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://volosprojects.net/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/electronics-02-adafruit-placeholder.svg" alt="V OS turns an ESP32-S3 touchscreen into a tiny retro desktop" loading="lazy">
+    <article class="story" data-section="electronics" data-source="github" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://github.com/ds-kimi/keytremor" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/electronics-03-keytremor-reads-macbook-keystrokes-from-the-buil.png" alt="keytremor reads MacBook keystrokes from the built-in motion sensor — and measures the risk honestly" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Volos Projects</span>
-          <a class="orig" href="https://volosprojects.net/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">ds-kimi</span>
+          <a class="orig" href="https://github.com/ds-kimi/keytremor" target="_blank" rel="noopener">GitHub ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://volosprojects.net/" target="_blank" rel="noopener">V OS turns an ESP32-S3 touchscreen into a tiny retro desktop</a></h2>
-        <div class="story-summary"><p>V OS gives supported ESP32-S3 boards a mouse-driven desktop with windows, games, a spreadsheet, file manager, music player, Wi-Fi radio, and a built-in scripting language. It installs over USB from a browser, and its simulator can send VScript apps to the board. The project’s board list, installation instructions, and tested features make this an unusually complete small-screen platform rather than a single-purpose demo.</p></div>
+        <h2 class="story-title"><a href="https://github.com/ds-kimi/keytremor" target="_blank" rel="noopener">keytremor reads MacBook keystrokes from the built-in motion sensor — and measures the risk honestly</a></h2>
+        <div class="story-summary"><p>An independent implementation of the BRUTUS attack: any unprivileged macOS app can read the Apple Silicon accelerometer and gyroscope at 800 Hz with no permission prompt, and a small residual network trained on a few minutes of your typing recovers 87.9% of characters (93% after decoding improvements) on sessions it never saw, using only 130 ms of vibration per keystroke. The repo ships the full leave-one-session-out evaluation, a live demo game, a sensor-access audit tool, and an experimental haptic-jamming defense. It is a model of how to publish embedded side-channel research: measured numbers, disclosed limits, and working defenses.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/electronics-04-a-useful-usb-knob-rebuilt-inside-an-old-industri.jpg" alt="A useful USB knob rebuilt inside an old industrial housing" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/" target="_blank" rel="noopener">A useful USB knob rebuilt inside an old industrial housing</a></h2>
+        <div class="story-summary"><p>Alessandro Morandi’s USB media knob came out of a teardown-and-rebuild: he determined the original controller was dead, then fitted a new RP2040-based USB-HID board behind the existing aluminium dial and switch, reusing the industrial enclosure’s solid detent feel. The firmware presents the knob as a standard volume/scroll HID device so it works without drivers. It is a tidy example of rescuing good mechanical hardware with a few dollars of modern silicon.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://wolfgang-ziegler.com/blog/c64-fix" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/electronics-03-a-faulty-commodore-64-comes-back-to-life-with-a-.jpg" alt="A faulty Commodore 64 comes back to life with a repaired keyboard cable" loading="lazy">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/17/a-3-esp32-acting-as-an-airtag-style-tracker/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/electronics-05-adafruit-placeholder.svg" alt="A $3 ESP32 acts as an AirTag-style tracker" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Wolfgang Ziegler</span>
-          <a class="orig" href="https://wolfgang-ziegler.com/blog/c64-fix" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="by">Adafruit</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/17/a-3-esp32-acting-as-an-airtag-style-tracker/" target="_blank" rel="noopener">Adafruit ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://wolfgang-ziegler.com/blog/c64-fix" target="_blank" rel="noopener">A faulty Commodore 64 comes back to life with a repaired keyboard cable</a></h2>
-        <div class="story-summary"><p>After a salvaged C64 arrived with its keyboard ribbon cut, Ziegler first confirmed that the board still booted to the READY prompt on a CRT. He rebuilt the connection using two 10-pin headers, soldered wire extensions, and heat-shrink, then verified keyboard input with a short BASIC test. It is a clear, reproducible repair story built around diagnosis before replacing parts.</p></div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/17/a-3-esp32-acting-as-an-airtag-style-tracker/" target="_blank" rel="noopener">A $3 ESP32 acts as an AirTag-style tracker</a></h2>
+        <div class="story-summary"><p>Adafruit highlights a build that uses a bare $3 ESP32 to broadcast Apple Find My-style BLE advertisements, letting it appear in Apple’s network of nearby devices. The writeup covers the advertising payload format, power considerations, and how it compares with commercial trackers. It is a good weekend-scale project for learning how crowd-sourced finding networks actually work at the packet level.</p></div>
       </div>
     </article>
     </section>
@@ -181,13 +280,14 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">A near-pristine early galaxy, an ice-age toolmaking site, an Arctic carbon pathway, and ancient worm genomes each revise a piece of the natural-history picture.</p>
+        <p class="section-summary">Reproducible superconductivity near the freezing point, a bacterium that eats like an animal and fixes carbon like a plant, a cheap amino acid against Alzheimer’s pathology in mice, a fundamental limit on clock precision, and a speculative Beethoven operaglass.</p>
       </div>
-      <span class="section-count" id="count-interesting-news">4 stories</span>
+      <span class="section-count" id="count-interesting-news">5 stories</span>
     </div>
     <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="other" style="--c:#22d3ee">Web</button>
 <button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
@@ -197,66 +297,82 @@
     <section class="stories" data-section-stories="interesting-news">
       
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://www.gemini.edu/news/press-releases/noirlab2632" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/interesting-news-01-science-placeholder.svg" alt="Astronomers find a nearly pristine galaxy from when the universe was 1.1 billion years old" loading="lazy">
+      <a class="thumb" href="https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/interesting-news-01-superconductivity-in-high-pressure-hydrides-conf.jpg" alt="Superconductivity in high-pressure hydrides confirmed near the ice point — reproducibly" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">NSF NOIRLab / Gemini Observatory</span>
-          <a class="orig" href="https://www.gemini.edu/news/press-releases/noirlab2632" target="_blank" rel="noopener">Science ›</a>
+          <span class="by">Max Planck Institute for Chemistry; Feng Du et al., Nature</span>
+          <a class="orig" href="https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides" target="_blank" rel="noopener">Science ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50927911" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://www.gemini.edu/news/press-releases/noirlab2632" target="_blank" rel="noopener">Astronomers find a nearly pristine galaxy from when the universe was 1.1 billion years old</a></h2>
-        <div class="story-summary"><p>Gemini South observations identified UMP-DLA-1, a galaxy whose gas has the lowest metallicity yet measured in a galaxy, with carbon about 11,000 times rarer than in the Solar System. The discovery, reported in Nature, offers a direct way to study star formation in a chemically primitive environment when the universe was only 1.1 billion years old. The research team says the low carbon and oxygen abundance points toward a population dominated by massive stars.</p></div>
+        <h2 class="story-title"><a href="https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides" target="_blank" rel="noopener">Superconductivity in high-pressure hydrides confirmed near the ice point — reproducibly</a></h2>
+        <div class="story-summary"><p>Max Planck researchers report in Nature that four lanthanum-scandium hydride samples became superconducting between 258 and 267 K — approaching 273 K, the freezing point of water — using a new workflow that loads micron-scale precursor pieces onto diamond anvils with a focused ion beam under computer control. The significance is reproducibility: the field has been plagued by irreproducible near-room-temperature claims, and this standardized fabrication route is explicitly designed so other labs can check the results. Reference samples without scandium only superconduct below 250 K, and the team also observed magnetoresistance oscillations attributed to superconducting phase coherence near 260 K.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.fieldmuseum.org/about/press/ice-age-butchers-tools-are-a-sign-of-ancient-humans-creativity-during-hard-times" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/interesting-news-02-science-placeholder.svg" alt="146,000-year-old stone tools put sophisticated East Asian technology in an ice age" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261216074049.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/interesting-news-02-an-arctic-bacterium-appears-to-eat-like-an-anima.webp" alt="An Arctic bacterium appears to eat like an animal and fix carbon like a plant" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Yuchao Zhao et al.; Field Museum</span>
-          <a class="orig" href="https://www.fieldmuseum.org/about/press/ice-age-butchers-tools-are-a-sign-of-ancient-humans-creativity-during-hard-times" target="_blank" rel="noopener">Science ›</a>
+          <span class="by">Concordia University; Susan McLatchie et al., Nature Communications</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261216074049.htm" target="_blank" rel="noopener">Science ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.fieldmuseum.org/about/press/ice-age-butchers-tools-are-a-sign-of-ancient-humans-creativity-during-hard-times" target="_blank" rel="noopener">146,000-year-old stone tools put sophisticated East Asian technology in an ice age</a></h2>
-        <div class="story-summary"><p>Uranium-thorium dating of crystals inside an animal bone revised the age of Lingjing’s stone tools to about 146,000 years, roughly 20,000 years older than earlier estimates. The researchers describe systematic, carefully maintained stone-core reduction, evidence of planning and technical skill among the site’s ancient inhabitants. The new date places this work in a cold glacial period, not the warmer interval previously associated with it.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261216074049.htm" target="_blank" rel="noopener">An Arctic bacterium appears to eat like an animal and fix carbon like a plant</a></h2>
+        <div class="story-summary"><p>Genomic analysis of Porticoccus arcticus, a bacterium from the Beaufort Sea, found evidence of acetone carboxylation — combining acetone with CO2 into usable cellular compounds — alongside proteorhodopsin light-harvesting genes, a rare pairing of animal-style consumption and plant-style carbon fixation. In some samples the bacterium made up as much as 9% of all detected bacteria in nutrient-poor Arctic waters. The authors stress this is a gene-supported pathway reconstruction rather than a full lab demonstration, and they plan to look for the same strategy in other oceans.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.concordia.ca/news/stories/2026/11/03/a-type-of-arctic-ocean-bacteria-may-be-using-acetone-to-turn-carbon-into-food.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/interesting-news-03-an-arctic-bacterium-may-use-acetone-to-turn-carb.png" alt="An Arctic bacterium may use acetone to turn carbon dioxide into cellular building blocks" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261214203101.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/interesting-news-03-oral-arginine-suppresses-amyloid-pathology-in-al.webp" alt="Oral arginine suppresses amyloid pathology in Alzheimer’s animal models" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Patrick Lejtenyi, Concordia University</span>
-          <a class="orig" href="https://www.concordia.ca/news/stories/2026/11/03/a-type-of-arctic-ocean-bacteria-may-be-using-acetone-to-turn-carbon-into-food.html" target="_blank" rel="noopener">Science ›</a>
+          <span class="by">Kindai University; Kanako Fujii, Yoshitaka Nagai et al., Neurochemistry International</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261214203101.htm" target="_blank" rel="noopener">Science ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.concordia.ca/news/stories/2026/11/03/a-type-of-arctic-ocean-bacteria-may-be-using-acetone-to-turn-carbon-into-food.html" target="_blank" rel="noopener">An Arctic bacterium may use acetone to turn carbon dioxide into cellular building blocks</a></h2>
-        <div class="story-summary"><p>Genomic and activity analyses of Porticoccus arcticus suggest it can use acetone carboxylation to incorporate carbon dioxide, while light-sensitive proteins provide an additional energy source. The bacterium was found in nutrient-poor Arctic waters, where it has at times represented a notable share of detected microbes. The researchers describe this as a proposed metabolic pathway supported by genetic evidence, not a lab demonstration of the whole ecological process.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261214203101.htm" target="_blank" rel="noopener">Oral arginine suppresses amyloid pathology in Alzheimer’s animal models</a></h2>
+        <div class="story-summary"><p>Kindai University researchers found that the cheap, clinically common amino acid arginine acts as a chemical chaperone: in test tubes it inhibited aggregation of the Aβ42 peptide, and orally dosed arginine reduced amyloid plaques, lowered inflammatory cytokine gene activity, and improved behavioral scores in both fly and mouse Alzheimer’s models. The team frames it as a drug-repositioning candidate because arginine already has an established safety profile and crosses into the brain. Important caveats: the doses were research-specific, human trials have not been done, and the result does not mean over-the-counter supplements prevent or treat Alzheimer’s.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/dune-sandworms-real-life-counterparts-are-amazing-genetic-vaults.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-18/interesting-news-04-priapulid-worm-genomes-preserve-clues-to-animal-.png" alt="Priapulid worm genomes preserve clues to animal evolution across hundreds of millions of years" loading="lazy">
+      <a class="thumb" href="https://www.sciencedaily.com/releases/2026/12/261212222916.htm" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/interesting-news-04-quantum-collapse-models-imply-a-fundamental-unce.webp" alt="Quantum collapse models imply a fundamental uncertainty in time that no clock can beat" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Queen Mary University of London</span>
-          <a class="orig" href="https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/dune-sandworms-real-life-counterparts-are-amazing-genetic-vaults.html" target="_blank" rel="noopener">Science ›</a>
+          <span class="by">FQXi; Nicola Bortolotti et al., Physical Review Research</span>
+          <a class="orig" href="https://www.sciencedaily.com/releases/2026/12/261212222916.htm" target="_blank" rel="noopener">Science ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/dune-sandworms-real-life-counterparts-are-amazing-genetic-vaults.html" target="_blank" rel="noopener">Priapulid worm genomes preserve clues to animal evolution across hundreds of millions of years</a></h2>
-        <div class="story-summary"><p>Researchers produced the first chromosome-scale genome assemblies for two priapulid species, finding 13 chromosomes in one and 14 in the other. Despite about 450 million years of independent evolution, eight chromosomes correspond one-to-one, and the genomes show comparatively little rearrangement. The Nature study uses these marine worms to investigate how chromosome changes and ecological opportunity shaped the diversification of ecdysozoan animals.</p></div>
+        <h2 class="story-title"><a href="https://www.sciencedaily.com/releases/2026/12/261212222916.htm" target="_blank" rel="noopener">Quantum collapse models imply a fundamental uncertainty in time that no clock can beat</a></h2>
+        <div class="story-summary"><p>Physicists studying spontaneous quantum collapse models — including the Diósi-Penrose gravitational proposal — calculated that if collapse is linked to spacetime fluctuations, then time itself must carry an intrinsic uncertainty that imposes a fundamental limit on clock precision. The predicted effect is many orders of magnitude below what any existing or foreseeable atomic clock can detect, so timekeeping technology is entirely unaffected. The value is foundational: the work offers a possible experimental route to distinguish collapse models from standard quantum mechanics, bridging quantum theory and gravity.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="other" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://www.beethoven.de/en/media/8184cba3-a3ca-499f-bb46-7854239a5a16/press/Broschuere_Blick_durchs_Fernrohr_web_EN.pdf" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-19/interesting-news-05-other-placeholder.svg" alt="Did Beethoven sketch a stage effect for Fidelio using mirrored operaglasses?" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#22d3ee">WB</span>
+          <span class="by">Beethoven-Haus Bonn; Christine Siegert</span>
+          <a class="orig" href="https://www.beethoven.de/en/media/8184cba3-a3ca-499f-bb46-7854239a5a16/press/Broschuere_Blick_durchs_Fernrohr_web_EN.pdf" target="_blank" rel="noopener">Web ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://www.beethoven.de/en/media/8184cba3-a3ca-499f-bb46-7854239a5a16/press/Broschuere_Blick_durchs_Fernrohr_web_EN.pdf" target="_blank" rel="noopener">Did Beethoven sketch a stage effect for Fidelio using mirrored operaglasses?</a></h2>
+        <div class="story-summary"><p>The Beethoven-Haus sketches an intriguing hypothesis from Fidelio’s manuscript sources: a sketch with upside-down written text may represent mirrored text, which would work if it was read through an optical device — plausibly the reversed Galilean opera glasses fashionable around 1800, producing the magnified ghost of the dead king in the opera’s finale. If correct, it would attribute an early cinematographic stage effect to Beethoven himself. The brochure presents this explicitly as speculation from the primary sources, with the facsimiles shown so readers can weigh the evidence.</p></div>
       </div>
     </article>
     </section>
@@ -264,7 +380,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Friday, December 18, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Saturday, December 19, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
