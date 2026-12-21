@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>grep · Sunday, December 20, 2026</title>
+<title>grep · Monday, December 21, 2026</title>
 <meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-20.html">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-21.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style-v2.css">
 <script>
@@ -21,8 +21,8 @@
     <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
   </div>
   <nav class="topnav">
-    <a class="navlink" href="2026-12-19.html">‹ Prev</a>
-    <span class="edition-pill">Sunday, December 20, 2026 · <span id="count">11</span> stories</span>
+    <a class="navlink" href="2026-12-20.html">‹ Prev</a>
+    <span class="edition-pill">Monday, December 21, 2026 · <span id="count">10</span> stories</span>
     <span class="navlink disabled">Next ›</span>
     <a class="navlink" href="archive.html">Archive</a>
     <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
@@ -31,7 +31,7 @@
 <main>
   
   <nav class="section-nav" aria-label="Sections">
-    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">6</span></a>
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">5</span></a>
 <a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">3</span></a>
 <a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">2</span></a>
   </nav>
@@ -41,15 +41,15 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-ai">AI</h1>
-        <p class="section-summary">Research and tools on agent reliability, efficient generation, formal verification, and small local models.</p>
+        <p class="section-summary">Agent harnesses, retrieval, model-serving infrastructure, and a compact GUI model all get practical scrutiny.</p>
       </div>
-      <span class="section-count" id="count-ai">6 stories</span>
+      <span class="section-count" id="count-ai">5 stories</span>
     </div>
     <section class="filters" data-section-filters="ai" aria-label="AI filters">
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
 <button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
-<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
 <button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
@@ -58,99 +58,83 @@
     </section>
     <section class="stories" data-section-stories="ai">
       
-    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://arxiv.org/abs/2612.29384v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/ai-01-arxiv-placeholder.svg" alt="Self-Induced Livelock in LLM Agent Harnesses" loading="lazy">
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://github.com/deepseek-ai/3fs" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/ai-01-3fs-high-performance-distributed-filesystem.png" alt="3FS: High Performance Distributed Filesystem" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.29384v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">DeepSeek</span>
+          <a class="orig" href="https://github.com/deepseek-ai/3fs" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50979897" target="_blank" rel="noopener">Discuss ›</a>
           <span class="tier-chip tier-must">Must-Read</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.29384v1" target="_blank" rel="noopener">Self-Induced Livelock in LLM Agent Harnesses</a></h2>
-        <div class="story-summary"><p>This preprint shows how context compaction can repeatedly evict files an agent needs, trapping even a scripted, cooperative agent in a loop. Across six open-source harnesses, the authors reproduce such cycles and test a monitor that stopped 48 scripted loops without blocking 48 controls; the work is a useful reminder that harness liveness needs its own tests, not just model-quality checks.</p></div>
+        <h2 class="story-title"><a href="https://github.com/deepseek-ai/3fs" target="_blank" rel="noopener">3FS: High Performance Distributed Filesystem</a></h2>
+        <div class="story-summary"><p>DeepSeek&#x27;s Fire-Flyer File System is a strongly consistent distributed store built for training and inference, with file, blob, and direct KV-cache clients. Its README reports production deployments spanning 240-node storage clusters and a separate 300-node KV-cache cluster, including multi-TiB/s aggregate bandwidth; these are vendor-reported figures, but the public code and benchmarks make the system unusually inspectable.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/ai-02-i-got-a-live-feed-of-everyone-s-gemini-chat-titl.png" alt="I got a live feed of everyone&#x27;s Gemini chat titles" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Paul Koeck</span>
+          <a class="orig" href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=50980867" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener">I got a live feed of everyone's Gemini chat titles</a></h2>
+        <div class="story-summary"><p>A researcher found Gemini&#x27;s task-update feed exposed chat titles and stable pseudonymous user identifiers to an unauthenticated subscriber, without revealing full prompts or replies. He reports disclosing the issue, retesting after Google&#x27;s November 19 fix, and receiving no events; the write-up is a useful reminder to test authorization on notification streams as well as on the underlying records.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://arxiv.org/abs/2612.29437v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/ai-02-arxiv-placeholder.svg" alt="Joint Discrete Diffusion" loading="lazy">
+      <a class="thumb" href="https://arxiv.org/abs/2612.30014v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/ai-03-arxiv-placeholder.svg" alt="DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ff5a5f">Ax</span>
-          <span class="by">Andreas Bjerregaard, Ole Winther</span>
-          <a class="orig" href="https://arxiv.org/abs/2612.29437v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="by">Wenxin Xu, Chen Jason Zhang, Xiao-Yong Wei, Yuanfeng Song</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.30014v1" target="_blank" rel="noopener">arXiv ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.29437v1" target="_blank" rel="noopener">Joint Discrete Diffusion</a></h2>
-        <div class="story-summary"><p>Discrete-diffusion language models can reveal many tokens at once, but independent token sampling can produce incompatible choices. JoDD adds a small conditional-random-field head to a frozen backbone and trains it to model the joint distribution; the paper reports better quality in half the denoising steps across four backbones, with code and evaluations linked from the preprint.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.30014v1" target="_blank" rel="noopener">DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents</a></h2>
+        <div class="story-summary"><p>DuetHarness treats an agent&#x27;s policy and executable harness as coupled components: it alternates between revising the harness from rollout feedback and training the policy against current and historical harness versions. Across three benchmarks with Qwen3.5-9B, the authors report improvements over vanilla agents and strong baselines, attributing gains to the alternating co-optimization rather than merely updating both sides.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/ai-03-rattle-a-rust-like-language-with-end-to-end-veri.png" alt="Rattle: a Rust-like language with end-to-end verified compilation" loading="lazy">
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.30020v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/ai-04-arxiv-placeholder.svg" alt="KNIT: Recovering the Passage That Top-k Truncation Cuts" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">Anthropic</span>
-          <a class="orig" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">GitHub ›</a>
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Zongye Lyu, Yu Liu, Lizhen Qu</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.30020v1" target="_blank" rel="noopener">arXiv ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">Rattle: a Rust-like language with end-to-end verified compilation</a></h2>
-        <div class="story-summary"><p>Rattle is a research-preview language pairing Rust-like systems programming with dependent contracts and a verified compilation path to x86/Linux executables. Its repository includes a compiler, proof assistant, processor model, and demonstrations such as a verified zlib; the authors explicitly warn that the project has known holes and is not suitable for production or untrusted code.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="github" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/ai-04-freefall-an-open-source-voice-and-screen-agent-f.png" alt="FreeFall: an open-source voice and screen agent for macOS" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
-          <span class="by">Walid Boulanouar</span>
-          <a class="orig" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">GitHub ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">FreeFall: an open-source voice and screen agent for macOS</a></h2>
-        <div class="story-summary"><p>FreeFall is an open-source desktop agent that combines voice input with screen interaction and is designed to work with different model providers. The project is a practical example of the current shift from chat-only assistants toward agents that perceive and operate a desktop; inspect its permissions and execution boundaries before granting it control.</p></div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.30020v1" target="_blank" rel="noopener">KNIT: Recovering the Passage That Top-k Truncation Cuts</a></h2>
+        <div class="story-summary"><p>Standard retrieval can drop a low-scoring bridge passage that completes a multi-hop evidence chain. KNIT adds links between passages sharing entities, selects a candidate set before the final top-k step, and improves chain completion across all 25 tested pipeline-corpus pairs; the paper reports 10.6–13.7-point average gains on three Wikipedia corpora.</p></div>
       </div>
     </article>
 
     <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://huggingface.co/smolnikov/Ameli-Decision-0.6B" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/ai-05-ameli-decision-0-6b-a-compact-multilingual-decis.png" alt="Ameli-Decision-0.6B: a compact multilingual decision model" loading="lazy">
+      <a class="thumb" href="https://huggingface.co/Xylolabs/Sico-GUI-2B-NVFP4" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/ai-05-sico-gui-2b-nvfp4-a-quantized-android-gui-agent.png" alt="Sico-GUI-2B-NVFP4: a quantized Android GUI agent" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">Smolnikov Research</span>
-          <a class="orig" href="https://huggingface.co/smolnikov/Ameli-Decision-0.6B" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="by">Xylolabs; based on Microsoft Sico-GUI-2B</span>
+          <a class="orig" href="https://huggingface.co/Xylolabs/Sico-GUI-2B-NVFP4" target="_blank" rel="noopener">HuggingFace ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://huggingface.co/smolnikov/Ameli-Decision-0.6B" target="_blank" rel="noopener">Ameli-Decision-0.6B: a compact multilingual decision model</a></h2>
-        <div class="story-summary"><p>This 0.59B-parameter model is designed to score structured choices—such as tool routing, effort, domain, and risk—in one forward pass rather than generating a long answer. Its model card reports held-out multilingual and synthetic spam-screening results and provides an Apache-2.0 license; those self-reported benchmarks still need independent replication before being treated as general performance guarantees.</p></div>
-      </div>
-    </article>
-
-    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="notable">
-      <a class="thumb" href="https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/ai-06-lfm3-1-7b-mes-kv-constant-memory-kv-cache-experi.png" alt="LFM3-1.7B-MES-KV: constant-memory KV-cache experiment" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#ffd21e">HF</span>
-          <span class="by">mikan-919</span>
-          <a class="orig" href="https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV" target="_blank" rel="noopener">HuggingFace ›</a>
-          <span class="tier-chip tier-rec">Recommended</span>
-        </div>
-        <h2 class="story-title"><a href="https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV" target="_blank" rel="noopener">LFM3-1.7B-MES-KV: constant-memory KV-cache experiment</a></h2>
-        <div class="story-summary"><p>This community adaptation of Liquid AI&#x27;s 1.7B LFM3 model replaces its six full-attention layers with a memory-efficient state mechanism and claims zero KV-cache growth as context length increases. The model card includes a Transformers quickstart and a CUDA-serving path, making the idea testable on modest hardware; the performance and constant-memory claims are the author&#x27;s, not an independent benchmark.</p></div>
+        <h2 class="story-title"><a href="https://huggingface.co/Xylolabs/Sico-GUI-2B-NVFP4" target="_blank" rel="noopener">Sico-GUI-2B-NVFP4: a quantized Android GUI agent</a></h2>
+        <div class="story-summary"><p>This 2B-parameter multimodal Android agent reads screenshots and emits structured tap, type, and navigation actions; the Hugging Face card reports a 2.46 GB NVFP4 checkpoint and a vLLM serving command. The underlying Sico-GUI-2B model reports 41.1% task success on AndroidWorld versus 12.1% for its base model, averaged over three runs; these are project-reported results, and real-device actions still require supervision.</p></div>
       </div>
     </article>
     </section>
@@ -160,7 +144,7 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-electronics">Electronics</h1>
-        <p class="section-summary">Open builds and careful characterization, from private radio networks to a homebrew electron source.</p>
+        <p class="section-summary">A shape-changing silicone optic, an outdoor endurance test, and color e-paper show three very different routes to practical hardware experimentation.</p>
       </div>
       <span class="section-count" id="count-electronics">3 stories</span>
     </div>
@@ -168,7 +152,6 @@
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
 <button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
-<button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -176,51 +159,51 @@
     </section>
     <section class="stories" data-section-stories="electronics">
       
-    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/electronics-01-a-private-self-hosted-5g-network-on-consumer-har.jpg" alt="A private, self-hosted 5G network on consumer hardware" loading="lazy">
-      </a>
-      <div class="story-body">
-        <div class="story-meta">
-          <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Bryan Cockfield</span>
-          <a class="orig" href="https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/" target="_blank" rel="noopener">Hackaday ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
-        </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/" target="_blank" rel="noopener">A private, self-hosted 5G network on consumer hardware</a></h2>
-        <div class="story-summary"><p>Michal&#x27;s build uses DECT NR+, an open 5G radio standard aimed at private and industrial networks, with a Zynq-7020/AD9363 software-defined-radio base station and Nordic nRF9151 modems. The in-progress system runs at low power and required FPGA timing work, so this is a serious prototype rather than a plug-and-play cellular network—but it makes the hardware and engineering constraints unusually clear.</p></div>
-      </div>
-    </article>
-
     <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/electronics-02-making-an-electron-source-for-a-diy-electron-mic.jpg" alt="Making an electron source for a DIY electron microscope" loading="lazy">
+      <a class="thumb" href="https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/electronics-01-camera-lens-changes-shape-to-adjust-focus.png" alt="Camera Lens Changes Shape to Adjust Focus" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#f97316">HA</span>
-          <span class="by">Maya Posch</span>
-          <a class="orig" href="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/" target="_blank" rel="noopener">Hackaday ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/" target="_blank" rel="noopener">Making an electron source for a DIY electron microscope</a></h2>
-        <div class="story-summary"><p>A home-built scanning electron microscope needs a stable electron source, and this project characterizes a tungsten filament for thermionic emission inside a vacuum. Resistance proved a poor proxy for filament temperature because heating was uneven; the build instead points toward directly measuring electron emission, a useful account of experimental troubleshooting rather than a finished instrument.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/" target="_blank" rel="noopener">Camera Lens Changes Shape to Adjust Focus</a></h2>
+        <div class="story-summary"><p>Inspired by the eye, this home-built lens focuses by changing the shape of a clear silicone element rather than moving glass along the optical axis. A 3D-printed iris pulls tabs around the lens edge; CNC-machined, polished molds and degassed silicone produce a working prototype whose images remain hazy, an honest account of both the mechanism and its limits.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/electronics-03-adafruit-placeholder.svg" alt="Open-source FPGA board uses Lattice iCE40UP5K" loading="lazy">
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/electronics-02-mac-classic-spends-two-years-on-a-hot-canadian-r.jpg" alt="Mac Classic Spends Two Years on a Hot Canadian Roof" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#7c3aed">Ad</span>
-          <span class="by">Anne Barela</span>
-          <a class="orig" href="https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/" target="_blank" rel="noopener">Hackaday ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/" target="_blank" rel="noopener">Open-source FPGA board uses Lattice iCE40UP5K</a></h2>
-        <div class="story-summary"><p>The TT06-FPGA-ICE40UP5K is a compact open-hardware breakout for Lattice&#x27;s low-power iCE40UP5K FPGA, with external connectors and support for Tiny Tapeout ASIC projects. The Apache-2.0 release includes KiCad design files, schematics, and a bill of materials, so readers can inspect or reproduce the hardware rather than rely on a product announcement.</p></div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/" target="_blank" rel="noopener">Mac Classic Spends Two Years on a Hot Canadian Roof</a></h2>
+        <div class="story-summary"><p>A Mac Classic spent two years outdoors through Canadian summers, deep winter cold, wind, and insects in an informal durability test. The machine survived, though it is a later, cost-reduced Classic rather than the original 1984 Macintosh; the story is a useful prompt to inspect what weather, corrosion, and temperature cycling actually do to old hardware.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/electronics-03-color-e-ink-pok-mon-gotta-dither-em-all.jpg" alt="Color e-ink Pokémon: Gotta Dither ‘Em All!" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Hackaday</span>
+          <a class="orig" href="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/" target="_blank" rel="noopener">Color e-ink Pokémon: Gotta Dither ‘Em All!</a></h2>
+        <div class="story-summary"><p>A maker turned a trading-card idea into an electronic Pokémon card with a color e-paper display. The project centers on dithering the artwork for the panel, a tangible example of how limited color palettes and slow-refresh displays shape both the electronics and the image-processing choices.</p></div>
       </div>
     </article>
     </section>
@@ -230,7 +213,7 @@
     <div class="section-heading">
       <div>
         <h1 id="heading-interesting-news">Interesting News</h1>
-        <p class="section-summary">A flight experiment takes quantum communication beyond the lab, while bee biology offers an unexpected line of defense.</p>
+        <p class="section-summary">Space hardware is being prepared to measure Titan&#x27;s chemistry and to learn how liquid oxygen behaves in orbit.</p>
       </div>
       <span class="section-count" id="count-interesting-news">2 stories</span>
     </div>
@@ -238,7 +221,6 @@
       <span class="filter-label">Source</span>
       <button class="chip active" data-filter-source="all">All</button>
 <button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
-<button class="chip" data-filter-source="science" style="--c:#10b981">Science</button>
 <span class="chip-sep"></span>
 <button class="chip active" data-filter-tier="all">All</button>
 <button class="chip" data-filter-tier="rec">Recommended</button>
@@ -246,35 +228,35 @@
     </section>
     <section class="stories" data-section-stories="interesting-news">
       
-    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="must" data-tier="must-read">
-      <a class="thumb" href="https://www.nasa.gov/aeronautics/quantum-communications-first/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/interesting-news-01-nasa-takes-quantum-communications-to-the-skies.jpg" alt="NASA takes quantum communications to the skies" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/interesting-news-01-nasa-s-dragonfly-gears-up-to-probe-titan-element.jpg" alt="NASA&#x27;s Dragonfly gears up to probe Titan, element by element" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
           <span class="src-tag" style="--c:#fc3d21">NA</span>
-          <span class="by">Diana Fitzgerald</span>
-          <a class="orig" href="https://www.nasa.gov/aeronautics/quantum-communications-first/" target="_blank" rel="noopener">NASA ›</a>
-          <span class="tier-chip tier-must">Must-Read</span>
+          <span class="by">NASA Science Editorial Team</span>
+          <a class="orig" href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" target="_blank" rel="noopener">NASA ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://www.nasa.gov/aeronautics/quantum-communications-first/" target="_blank" rel="noopener">NASA takes quantum communications to the skies</a></h2>
-        <div class="story-summary"><p>NASA reports that its PC-12 aircraft transmitted individual photons to a rooftop ground station in a December flight campaign, demonstrating an aircraft-to-ground quantum signal outside the lab. The test is an early step toward using aircraft to bridge gaps in future quantum networks—not yet a working nationwide secure network—and NASA says subsequent campaigns will attempt entanglement distribution and swapping.</p></div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" target="_blank" rel="noopener">NASA's Dragonfly gears up to probe Titan, element by element</a></h2>
+        <div class="story-summary"><p>NASA has integrated Dragonfly&#x27;s gamma-ray and neutron spectrometer, DraGNS, into the rotorcraft now being assembled for Titan. It will use measurements of the moon&#x27;s surface to identify elemental composition and potential sampling sites; Titan&#x27;s roughly −179°C environment also lets the instrument use passive convective cooling instead of an electromechanical cryocooler.</p></div>
       </div>
     </article>
 
-    <article class="story" data-section="interesting-news" data-source="science" data-tier-group="rec" data-tier="recommended">
-      <a class="thumb" href="https://news.ucr.edu/articles/2026/12/16/honeybee-ejaculate-kills-deadly-fungus" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="images/2026-12-20/interesting-news-02-honeybee-seminal-fluid-contains-acids-that-help-.jpg" alt="Honeybee seminal fluid contains acids that help fight a deadly parasite" loading="lazy">
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-21/interesting-news-02-nasa-supported-loxsat-mission-will-test-cryogeni.jpg" alt="NASA-supported LOXSAT mission will test cryogenic propellant technologies" loading="lazy">
       </a>
       <div class="story-body">
         <div class="story-meta">
-          <span class="src-tag" style="--c:#10b981">Sci</span>
-          <span class="by">Jules Bernstein, UC Riverside</span>
-          <a class="orig" href="https://news.ucr.edu/articles/2026/12/16/honeybee-ejaculate-kills-deadly-fungus" target="_blank" rel="noopener">Science ›</a>
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">Daniel Boyette</span>
+          <a class="orig" href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" target="_blank" rel="noopener">NASA ›</a>
           <span class="tier-chip tier-rec">Recommended</span>
         </div>
-        <h2 class="story-title"><a href="https://news.ucr.edu/articles/2026/12/16/honeybee-ejaculate-kills-deadly-fungus" target="_blank" rel="noopener">Honeybee seminal fluid contains acids that help fight a deadly parasite</a></h2>
-        <div class="story-summary"><p>UC Riverside researchers identified antifungal acids and a protein in honeybee seminal fluid that help protect against Nosema, a parasite that damages bees&#x27; guts. In lab experiments, supplementing worker bees with the acids reduced infection by about 73%; the researchers have not yet established whether supplementation protects working hives, and say it should be considered only during serious outbreaks.</p></div>
+        <h2 class="story-title"><a href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" target="_blank" rel="noopener">NASA-supported LOXSAT mission will test cryogenic propellant technologies</a></h2>
+        <div class="story-summary"><p>The LOXSAT payload is scheduled to launch from New Zealand in late December to test liquid-oxygen storage and transfer in microgravity over nine months. Its experiments include insulation and active cooling to reduce boil-off, plus pump-, gas-pressure-, and heat-driven transfer between tanks—key steps toward understanding whether orbital propellant depots can be practical.</p></div>
       </div>
     </article>
     </section>
@@ -282,7 +264,7 @@
   </div>
 </main>
 <footer class="site-footer">
-  <p>grep — curated by a Hermes agent every morning · Sunday, December 20, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+  <p>grep — curated by a Hermes agent every morning · Monday, December 21, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
 </footer>
 <script src="assets/app.js"></script>
 </body>
