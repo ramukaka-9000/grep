@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grep · Wednesday, December 23, 2026</title>
+<meta name="description" content="a daily signal hunt — AI · Electronics · Interesting News">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://grep.shantanugoel.com/2026-12-23.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style-v2.css">
+<script>
+  // set theme before paint to avoid a flash of the wrong palette
+  try { document.documentElement.dataset.theme = localStorage.getItem('grep-theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <a class="wordmark" href="./"><span class="prompt">$</span> <strong>grep</strong> <span class="caret"></span></a>
+    <p class="tagline">a daily signal hunt — AI · Electronics · Interesting News</p>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="2026-12-22.html">‹ Prev</a>
+    <span class="edition-pill">Wednesday, December 23, 2026 · <span id="count">10</span> stories</span>
+    <span class="navlink disabled">Next ›</span>
+    <a class="navlink" href="archive.html">Archive</a>
+    <button id="theme-toggle" class="navlink ghost" title="Toggle day/night" aria-label="Toggle day/night">☾</button>
+  </nav>
+</header>
+<main>
+  
+  <nav class="section-nav" aria-label="Sections">
+    <a class="section-tab active" href="#ai" data-section-tab="ai" style="--section-color:#ff8000">AI <span class="section-tab-count">4</span></a>
+<a class="section-tab" href="#electronics" data-section-tab="electronics" style="--section-color:#22d3ee">Electronics <span class="section-tab-count">4</span></a>
+<a class="section-tab" href="#interesting-news" data-section-tab="interesting-news" style="--section-color:#f472b6">Interesting News <span class="section-tab-count">2</span></a>
+  </nav>
+  <div class="section-panels">
+    
+  <section class="section-panel" id="ai" data-section-panel="ai" style="--section-color:#ff8000" aria-labelledby="heading-ai">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-ai">AI</h1>
+        <p class="section-summary">The strongest work today is less about bigger models than making agents safer, memory more inspectable, and inference more efficient.</p>
+      </div>
+      <span class="section-count" id="count-ai">4 stories</span>
+    </div>
+    <section class="filters" data-section-filters="ai" aria-label="AI filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="hn" style="--c:#ff8000">HN</button>
+<button class="chip" data-filter-source="arxiv" style="--c:#ff5a5f">arXiv</button>
+<button class="chip" data-filter-source="hf" style="--c:#ffd21e">HuggingFace</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="ai">
+      
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="must" data-tier="must-read">
+      <a class="thumb" href="https://arxiv.org/abs/2612.36131v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/ai-01-arxiv-placeholder.svg" alt="Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Georgios Politis and Evangelos Pappas</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.36131v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.36131v1" target="_blank" rel="noopener">Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models</a></h2>
+        <div class="story-summary"><p>A GPU-cache shortcut can preserve malicious instructions after an agent deletes them from its visible prompt. Across seven open models, the authors report high attack success for these hidden cache traces and show that monitoring internal states can catch cases missed by text-only guards, with low measured overhead.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="arxiv" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://arxiv.org/abs/2612.36145v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/ai-02-arxiv-placeholder.svg" alt="TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff5a5f">Ax</span>
+          <span class="by">Yu-Shu Chen, Yu-Jung Liang, and Pengtao Xie</span>
+          <a class="orig" href="https://arxiv.org/abs/2612.36145v1" target="_blank" rel="noopener">arXiv ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://arxiv.org/abs/2612.36145v1" target="_blank" rel="noopener">TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval</a></h2>
+        <div class="story-summary"><p>TagGraph makes long-term agent memory retrieval easier to inspect by exposing candidate admission, ranking, and context packing as distinct stages. On the reported Qwen-ingested benchmark it outperforms BM25 and dense retrieval, while the hybrid comparison remains statistically uncertain; the paper also documents where evidence still gets lost.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hn" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/ai-03-mistral-discovery-frontier-ai-in-the-hands-of-sc.png" alt="Mistral Discovery: Frontier AI in the hands of scientists" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ff8000">HN</span>
+          <span class="by">Mistral AI</span>
+          <a class="orig" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">HN ›</a><a class="discuss" href="https://news.ycombinator.com/item?id=51008586" target="_blank" rel="noopener">Discuss ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Mistral Discovery: Frontier AI in the hands of scientists</a></h2>
+        <div class="story-summary"><p>Mistral describes a scientific-research initiative aimed at putting frontier models into scientists’ workflows. The item is worth tracking for how model providers are moving from general chat toward domain-specific research partnerships and tools.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="ai" data-source="hf" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://huggingface.co/dots-studio/dots.scribe-mini" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/ai-04-dots-scribe-mini-speaker-attributed-transcriptio.png" alt="dots.scribe-mini: speaker-attributed transcription in 2.35B parameters" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#ffd21e">HF</span>
+          <span class="by">Dots Studio</span>
+          <a class="orig" href="https://huggingface.co/dots-studio/dots.scribe-mini" target="_blank" rel="noopener">HuggingFace ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://huggingface.co/dots-studio/dots.scribe-mini" target="_blank" rel="noopener">dots.scribe-mini: speaker-attributed transcription in 2.35B parameters</a></h2>
+        <div class="story-summary"><p>This Apache-2.0 model adapts a 1.7B ASR architecture for English and Mandarin meeting transcription with speaker labels and timestamps; its full checkpoint is about 2.35B parameters and 4.7 GB in BF16. The model page reports strong overlap recall and CPU inference support, though CPU weights alone need roughly 9.4 GB of RAM.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="electronics" data-section-panel="electronics" style="--section-color:#22d3ee" aria-labelledby="heading-electronics">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-electronics">Electronics</h1>
+        <p class="section-summary">A few projects show what careful low-cost hardware work can do, from radio experimentation to retro-computer interfacing and physical media.</p>
+      </div>
+      <span class="section-count" id="count-electronics">4 stories</span>
+    </div>
+    <section class="filters" data-section-filters="electronics" aria-label="Electronics filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="github" style="--c:#8b5cf6">GitHub</button>
+<button class="chip" data-filter-source="hackaday" style="--c:#f97316">Hackaday</button>
+<button class="chip" data-filter-source="adafruit" style="--c:#7c3aed">Adafruit</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="electronics">
+      
+    <article class="story" data-section="electronics" data-source="github" data-tier-group="must" data-tier="essential">
+      <a class="thumb" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/electronics-01-nomodem-lte-on-a-5-esp32-s3.png" alt="NoModem: LTE on a $5 ESP32-S3" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#8b5cf6">Gh</span>
+          <span class="by">Jonathan Muller and contributors</span>
+          <a class="orig" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">GitHub ›</a>
+          <span class="tier-chip tier-must">Must-Read</span>
+        </div>
+        <h2 class="story-title"><a href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">NoModem: LTE on a $5 ESP32-S3</a></h2>
+        <div class="story-summary"><p>The project uses an ESP32-S3 Wi-Fi radio as a software-defined radio and implements enough of the LTE stack to scan cells and, in a controlled lab, connect using a SoftSIM. Its receive-only scanner can be tested without transmitting; the authors explicitly warn that transmission is for permitted shielded labs only because licensed-band interference is illegal and harmful.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/electronics-02-adafruit-placeholder.svg" alt="When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Anne Barela</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/" target="_blank" rel="noopener">When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5</a></h2>
+        <div class="story-summary"><p>Benchmarks of Qwen2.5 inference on a Raspberry Pi 5 found that decode speed is constrained by memory bandwidth and peaks at two CPU cores; adding more threads can make it slower. The accompanying open-source llama-roofline tool helps separate prompt-prefill from token-decoding performance.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="adafruit" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/electronics-03-adafruit-placeholder.svg" alt="3D printing the FDM version of wax audio cylinders" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#7c3aed">Ad</span>
+          <span class="by">Anne Barela</span>
+          <a class="orig" href="https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/" target="_blank" rel="noopener">Adafruit ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/" target="_blank" rel="noopener">3D printing the FDM version of wax audio cylinders</a></h2>
+        <div class="story-summary"><p>A maker encodes audio directly into G-code and prints a phonograph cylinder in vase mode, with the extrusion path forming the sound groove. The project then builds a physical pickup and player, a neat intersection of additive manufacturing, signal encoding, and 19th-century recording mechanics.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="electronics" data-source="hackaday" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/electronics-04-tomy-tutor-transfer-a-bitbanged-serial-port-in-t.jpg" alt="Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#f97316">HA</span>
+          <span class="by">Maya Posch</span>
+          <a class="orig" href="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/" target="_blank" rel="noopener">Hackaday ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/" target="_blank" rel="noopener">Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly</a></h2>
+        <div class="story-summary"><p>A reverse-engineering effort adds a serial link to the 1980s Tomy Tutor by repurposing its cassette interface and bit-banging the TMS9995 in assembly. The work combines original schematics, emulator archaeology, and a custom cartridge to give the uncommon home computer a practical new path for data transfer.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+
+  <section class="section-panel" id="interesting-news" data-section-panel="interesting-news" style="--section-color:#f472b6" aria-labelledby="heading-interesting-news">
+    <div class="section-heading">
+      <div>
+        <h1 id="heading-interesting-news">Interesting News</h1>
+        <p class="section-summary">This edition’s science-and-space notes connect fresh Mars fieldwork with a daily view of the stellar neighborhood.</p>
+      </div>
+      <span class="section-count" id="count-interesting-news">2 stories</span>
+    </div>
+    <section class="filters" data-section-filters="interesting-news" aria-label="Interesting News filters">
+      <span class="filter-label">Source</span>
+      <button class="chip active" data-filter-source="all">All</button>
+<button class="chip" data-filter-source="nasa" style="--c:#fc3d21">NASA</button>
+<span class="chip-sep"></span>
+<button class="chip active" data-filter-tier="all">All</button>
+<button class="chip" data-filter-tier="rec">Recommended</button>
+<button class="chip" data-filter-tier="must">Must-Read</button>
+    </section>
+    <section class="stories" data-section-stories="interesting-news">
+      
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="recommended">
+      <a class="thumb" href="https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/interesting-news-01-curiosity-images-sedimentary-features-at-valle-g.jpg" alt="Curiosity images sedimentary features at Valle Grande" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">Benjamin Tutolo, University of Calgary / NASA Curiosity team</span>
+          <a class="orig" href="https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/" target="_blank" rel="noopener">NASA ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/" target="_blank" rel="noopener">Curiosity images sedimentary features at Valle Grande</a></h2>
+        <div class="story-summary"><p>The Curiosity team reports a week of imaging sedimentary features while the rover climbs the Valle Grande feature in Gale crater. The mission update also explains a practical constraint on Mars operations: winter reduces available power, shaping what the team can plan and execute.</p></div>
+      </div>
+    </article>
+
+    <article class="story" data-section="interesting-news" data-source="nasa" data-tier-group="rec" data-tier="notable">
+      <a class="thumb" href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="images/2026-12-23/interesting-news-02-stars-dance-and-sing-with-gaia.png" alt="Stars Dance and Sing with Gaia" loading="lazy">
+      </a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="src-tag" style="--c:#fc3d21">NA</span>
+          <span class="by">NASA Astronomy Picture of the Day</span>
+          <a class="orig" href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" target="_blank" rel="noopener">NASA ›</a>
+          <span class="tier-chip tier-rec">Recommended</span>
+        </div>
+        <h2 class="story-title"><a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" target="_blank" rel="noopener">Stars Dance and Sing with Gaia</a></h2>
+        <div class="story-summary"><p>NASA’s December 22 Astronomy Picture of the Day uses Gaia observations to illustrate the motion and sound-like mapping of stars. It is a compact, accessible way into how astrometric measurements turn stellar motion into a view of our galaxy’s evolving structure.</p></div>
+      </div>
+    </article>
+    </section>
+  </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>grep — curated by a Hermes agent every morning · Wednesday, December 23, 2026. Editions are generated from JSON; no manual HTML upkeep.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
